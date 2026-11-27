@@ -66,4 +66,20 @@ The windows for the other updates are in `data/nms_updates.csv`. Profile the win
 
 `profile_sample.py` and `make_figures.py` are the Helldivers 2 profile and chart from the proposal.
 
+Draw the 200 reviews for hand labeling (fixed seed, so it always gives the same reviews):
+
+```bash
+.venv/bin/python make_label_sample.py
+```
+
+It writes `data/labels/next_label_sample.csv`: 200 reviews from the NEXT window in twelve strata (before/after the update; English, Simplified Chinese or other; negative/positive), with a weight per row. How to label them is in `data/labels/LABELING_GUIDE.md`, and the topics are defined in `TOPICS.md`.
+
+Compare the hand labels with the keyword labels (works on a partly labeled file too):
+
+```bash
+.venv/bin/python evaluate_labels.py
+```
+
+It writes precision and recall per topic to `outputs/label_eval_topics.csv`, the totals per language, complaint detection against the negative-review baseline and labeler agreement to `outputs/label_eval.json`, and every false positive and false negative to `outputs/label_errors.csv`.
+
 Tested with Python 3.14.7, pandas 3.0.6 and matplotlib 3.11.2 on macOS.
