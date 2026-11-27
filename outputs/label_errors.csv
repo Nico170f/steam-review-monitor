@@ -1,0 +1,776 @@
+label_id,language,verdict,topic,error,hand_topics,keyword_topics,notes,review
+L002,english,positive,price_value,false_positive,,price_value,,"Its a good game, have a nice look and a lot of things to do.
+
+For a good price, I recommend"
+L005,english,negative,content_depth,false_positive,controls_ui,content_depth;controls_ui;grind,,"I dont like this game i find it incredibly boring but the most annoying part of this game is the god damn useless UI.
+
+Why do I have to click on some things, while having to hold-click on others? Why do I activate some things with E and others with a click? Why do I have to press X to add material to the refiner, while adding fuel requires a click? Why do I have to take material manually out of the refiner before disassembling it, except for fuel, which gets added to my inventory automatically? Why can't I bloody scroll with my mouse wheel in menus? Why does my inventory show how many items of a unit I will use up to recharge my life system, while the X-menu shows the total amounts of that unit I have instead?"
+L005,english,negative,grind,false_positive,controls_ui,content_depth;controls_ui;grind,,"I dont like this game i find it incredibly boring but the most annoying part of this game is the god damn useless UI.
+
+Why do I have to click on some things, while having to hold-click on others? Why do I activate some things with E and others with a click? Why do I have to press X to add material to the refiner, while adding fuel requires a click? Why do I have to take material manually out of the refiner before disassembling it, except for fuel, which gets added to my inventory automatically? Why can't I bloody scroll with my mouse wheel in menus? Why does my inventory show how many items of a unit I will use up to recharge my life system, while the X-menu shows the total amounts of that unit I have instead?"
+L006,english,positive,price_value,false_positive,content_depth;grind;multiplayer,grind;multiplayer;price_value,,"I got this game in sale and so far it is a good indie game. I don't know about its launch but in current state it is enjoyable if you know what you are getting. This is a scifi themed grinding and exploring game. You will grind a lot and explore in a universe that offers a little variety. To like this game you must like the style of it and setup of it. The game is like Apple of gaming. Highly stylised with little choice. Oncoming multiplayer can be a good addition also. Get it on a sale and enjoy.
+
+Edit after completing main quest-line: I expected nothing, still disappointed. Grind never improves in this game. You'd thought you can gather and grind faster and more as you ""progress"" but nothing ever changes. Buy a new ship, build a base even a farm, build rovers but you still gotta mine that plutonium manually from the start of the game and by plutonium I mean everything. As there is no sense of exploration in a galaxy full of clone planets, there is also no sense of progress. And as a final fuck you [spoiler]game restarts after you complete the main quest[/spoiler]. I will change my review as ""not recommended"" because even there are people enjoy this game, I believe most people will feel tricked after playing a few hours and won't even finish it.
+
+Edit after numerous features added: the game is good now."
+L006,english,positive,content_depth,false_negative,content_depth;grind;multiplayer,grind;multiplayer;price_value,,"I got this game in sale and so far it is a good indie game. I don't know about its launch but in current state it is enjoyable if you know what you are getting. This is a scifi themed grinding and exploring game. You will grind a lot and explore in a universe that offers a little variety. To like this game you must like the style of it and setup of it. The game is like Apple of gaming. Highly stylised with little choice. Oncoming multiplayer can be a good addition also. Get it on a sale and enjoy.
+
+Edit after completing main quest-line: I expected nothing, still disappointed. Grind never improves in this game. You'd thought you can gather and grind faster and more as you ""progress"" but nothing ever changes. Buy a new ship, build a base even a farm, build rovers but you still gotta mine that plutonium manually from the start of the game and by plutonium I mean everything. As there is no sense of exploration in a galaxy full of clone planets, there is also no sense of progress. And as a final fuck you [spoiler]game restarts after you complete the main quest[/spoiler]. I will change my review as ""not recommended"" because even there are people enjoy this game, I believe most people will feel tricked after playing a few hours and won't even finish it.
+
+Edit after numerous features added: the game is good now."
+L007,english,negative,grind,false_positive,bugs;performance,bugs;grind;performance;survival_onboarding,,"wow just wow.  2 years later, a gigantic update, a re-done story and complete graphics revamp and this game still blows so much.  It is trully still the greatest let down of any game i have ever played in my life.  The game is buggy, lags averywhere, is slow and has so many critical problems that it is almost impossible to play correctly.  The texture mapping in this game is very bad, and has been since the game came out.  Since the update, everything looks a lot nicer but you still experience the same player box problems regarding tunnels, caves, and randomly spawning you into the ground while exiting your space craft.  the results of this are accidental deaths the occur quite frequently, all the while losing all your inventory and having to start over. A great game for sure"
+L007,english,negative,survival_onboarding,false_positive,bugs;performance,bugs;grind;performance;survival_onboarding,,"wow just wow.  2 years later, a gigantic update, a re-done story and complete graphics revamp and this game still blows so much.  It is trully still the greatest let down of any game i have ever played in my life.  The game is buggy, lags averywhere, is slow and has so many critical problems that it is almost impossible to play correctly.  The texture mapping in this game is very bad, and has been since the game came out.  Since the update, everything looks a lot nicer but you still experience the same player box problems regarding tunnels, caves, and randomly spawning you into the ground while exiting your space craft.  the results of this are accidental deaths the occur quite frequently, all the while losing all your inventory and having to start over. A great game for sure"
+L008,english,negative,price_value,false_positive,content_depth;trust_hype,price_value;trust_hype,,"After almost 2 years of post-launch development and it being half-off I figured it was worth a try. The game play dynamics are pretty cool and it looks good. However after 11 hours, crafting, launching, landing, crafting, launching, etc... the thrill is gone. Haven't seen enough visual variety in the planets  to keep me curious about what else is out there and the thrill of discovery is kind of ruined by the fact that every single place I've been to, aliens have already been or still are, and left behind their machines to annoy me. And every planet so far is surrounded by a metor belt which adds to the feeling of sameness. Does it change? Have I just had bad luck with the planets I've run across so far?
+
+One thing is for sure, even if I were enjoying this more, this game in absolutely no way even comes close to matching any of the hype. 
+
+Not bad. Could be your thing, I can see the appeal for some players. If curiousity is bugging you, wait for a sale."
+L008,english,negative,content_depth,false_negative,content_depth;trust_hype,price_value;trust_hype,,"After almost 2 years of post-launch development and it being half-off I figured it was worth a try. The game play dynamics are pretty cool and it looks good. However after 11 hours, crafting, launching, landing, crafting, launching, etc... the thrill is gone. Haven't seen enough visual variety in the planets  to keep me curious about what else is out there and the thrill of discovery is kind of ruined by the fact that every single place I've been to, aliens have already been or still are, and left behind their machines to annoy me. And every planet so far is surrounded by a metor belt which adds to the feeling of sameness. Does it change? Have I just had bad luck with the planets I've run across so far?
+
+One thing is for sure, even if I were enjoying this more, this game in absolutely no way even comes close to matching any of the hype. 
+
+Not bad. Could be your thing, I can see the appeal for some players. If curiousity is bugging you, wait for a sale."
+L009,english,negative,price_value,false_positive,content_depth;multiplayer;trust_hype,content_depth;multiplayer;price_value;survival_onboarding;trust_hype,,"No man's sky is a fun game for the first 10 hours of gameplay. After that you notice you are doing the same and the same over and over again. I will not denie the fact that the game was too overhyped but i will not ignore the fact that Sean lied to us. Sean told us we would be able to play multiplayer and meet/play with friends this never happend. This was not the only thing Sean lied about but i will not go into that right now. 
+
+New updates are getting pushed out to the game each month but the updates cannot fix it. The game will still be the same boring singleplayer game it was at launch. Yeah you might be able to build a base now, but for what use? You don't need to survive in any way. You can only store your items in there but that is really unneccesary considering the fact that you keep traveling further on so you can get to the middle of the universe of whatever, so you would basically just leave your items there for all eternity.
+
+Alot of other comments tell people to try to give it a go again. I tried playing it again. I was even less amussed that i were first time playing the game. The game is not getting better. It's still the old piece of shit garbage it's always been. Unless they announce multiplayer i probably won't change the facts/opinion [For those who denie what im saying] i have about this trash game. Do everything in your power to stay as faaaaar away from this game as you possibly can. There are games for 5 euro that you will find 20,000 times more enjoyable than this piece of unfinished garbage. 
+
+Thanks for reading. Stay safe. Stay away from this game."
+L009,english,negative,survival_onboarding,false_positive,content_depth;multiplayer;trust_hype,content_depth;multiplayer;price_value;survival_onboarding;trust_hype,,"No man's sky is a fun game for the first 10 hours of gameplay. After that you notice you are doing the same and the same over and over again. I will not denie the fact that the game was too overhyped but i will not ignore the fact that Sean lied to us. Sean told us we would be able to play multiplayer and meet/play with friends this never happend. This was not the only thing Sean lied about but i will not go into that right now. 
+
+New updates are getting pushed out to the game each month but the updates cannot fix it. The game will still be the same boring singleplayer game it was at launch. Yeah you might be able to build a base now, but for what use? You don't need to survive in any way. You can only store your items in there but that is really unneccesary considering the fact that you keep traveling further on so you can get to the middle of the universe of whatever, so you would basically just leave your items there for all eternity.
+
+Alot of other comments tell people to try to give it a go again. I tried playing it again. I was even less amussed that i were first time playing the game. The game is not getting better. It's still the old piece of shit garbage it's always been. Unless they announce multiplayer i probably won't change the facts/opinion [For those who denie what im saying] i have about this trash game. Do everything in your power to stay as faaaaar away from this game as you possibly can. There are games for 5 euro that you will find 20,000 times more enjoyable than this piece of unfinished garbage. 
+
+Thanks for reading. Stay safe. Stay away from this game."
+L010,schinese,positive,multiplayer,false_positive,,multiplayer,,团队的不断努力，让我看到了希望，很期待真正的多人，好评你值得拥有！！！
+L011,english,negative,multiplayer,false_positive,performance;trust_hype,multiplayer;performance;trust_hype,,"don't live with the hype. if you don't have any friends to play with, this game isn't for you. probably popular in the urban environment like in US or Europe which has a high consumer in electronic entertainment (just imagine, they put the highest budget on their rigs (i7 and 1080Ti at minimum). the minimum specs are inaccurate. you think an i3 will get you 60 fps? nope, because this game is a CPU-centric game (those 18 quintillion planets are calculated in your CPU real time, not on your GPU. that what makes the loading time takes an age)."
+L013,english,negative,grind,false_positive,bugs;content_depth,bugs;content_depth;grind,,3 hours into the game I have a game breaking bug with no other option but to start the game from scratch. Aside from the game breaking bugs this game is boring and tedious.
+L017,english,positive,combat,false_positive,,combat;content_depth;grind;multiplayer;price_value;trust_hype,,"After Reveiwing the Game quite Recently i feel like it needs a Re Review after the Next Update dropped.
+
+Despite the game had a bad launch with most of the features that weren't added and the derail and hate it got after the release.
+Regardless of the bad launch, since that time the Devs AKA Hello Games, have kept their heads down and kept working on this game till their hands were worked to the bone. with all the Free DLC they have given us, i felt hope was returning again for the game. I loved the game on release but it was boring i will admit but since all the DLC's the game became Better with each DLC, Hello Games never gave up! and thats something not allot of devs do these days and i am proud of Hello Games for sticking to their guns and Pushing out updates to make this game what it's suppose to be. Dont get me wrong there's still room for improvment and to have added features but this game right now is AMAZING.
+
+now the game itself now has been redeemed, with Multiplayer, the new Refinery System, some new creatures, more features in base construction and the changes on stations with side quests along with the updated Story line quest.
+while people contemplate, is it worth getting this game? yes, yes it is worth getting right now and the time i post this review the game being on Steam sale for 50% off it's totally worth it. Multiplayer allowing 3 of your friends to play with you in a party to explore the system with each other, what a great feature.
+
+As of the NEXT update, it made the game worth playing again and i've loved every minute of it! so i suggest giving this game another chance and i would buy it while it's on offer, totally worth the price! and more free DLC in the future to bring the game to what Sean Murray dreamt it to be! 
+
+I look forward to the future for more updates on this game"
+L017,english,positive,content_depth,false_positive,,combat;content_depth;grind;multiplayer;price_value;trust_hype,,"After Reveiwing the Game quite Recently i feel like it needs a Re Review after the Next Update dropped.
+
+Despite the game had a bad launch with most of the features that weren't added and the derail and hate it got after the release.
+Regardless of the bad launch, since that time the Devs AKA Hello Games, have kept their heads down and kept working on this game till their hands were worked to the bone. with all the Free DLC they have given us, i felt hope was returning again for the game. I loved the game on release but it was boring i will admit but since all the DLC's the game became Better with each DLC, Hello Games never gave up! and thats something not allot of devs do these days and i am proud of Hello Games for sticking to their guns and Pushing out updates to make this game what it's suppose to be. Dont get me wrong there's still room for improvment and to have added features but this game right now is AMAZING.
+
+now the game itself now has been redeemed, with Multiplayer, the new Refinery System, some new creatures, more features in base construction and the changes on stations with side quests along with the updated Story line quest.
+while people contemplate, is it worth getting this game? yes, yes it is worth getting right now and the time i post this review the game being on Steam sale for 50% off it's totally worth it. Multiplayer allowing 3 of your friends to play with you in a party to explore the system with each other, what a great feature.
+
+As of the NEXT update, it made the game worth playing again and i've loved every minute of it! so i suggest giving this game another chance and i would buy it while it's on offer, totally worth the price! and more free DLC in the future to bring the game to what Sean Murray dreamt it to be! 
+
+I look forward to the future for more updates on this game"
+L017,english,positive,grind,false_positive,,combat;content_depth;grind;multiplayer;price_value;trust_hype,,"After Reveiwing the Game quite Recently i feel like it needs a Re Review after the Next Update dropped.
+
+Despite the game had a bad launch with most of the features that weren't added and the derail and hate it got after the release.
+Regardless of the bad launch, since that time the Devs AKA Hello Games, have kept their heads down and kept working on this game till their hands were worked to the bone. with all the Free DLC they have given us, i felt hope was returning again for the game. I loved the game on release but it was boring i will admit but since all the DLC's the game became Better with each DLC, Hello Games never gave up! and thats something not allot of devs do these days and i am proud of Hello Games for sticking to their guns and Pushing out updates to make this game what it's suppose to be. Dont get me wrong there's still room for improvment and to have added features but this game right now is AMAZING.
+
+now the game itself now has been redeemed, with Multiplayer, the new Refinery System, some new creatures, more features in base construction and the changes on stations with side quests along with the updated Story line quest.
+while people contemplate, is it worth getting this game? yes, yes it is worth getting right now and the time i post this review the game being on Steam sale for 50% off it's totally worth it. Multiplayer allowing 3 of your friends to play with you in a party to explore the system with each other, what a great feature.
+
+As of the NEXT update, it made the game worth playing again and i've loved every minute of it! so i suggest giving this game another chance and i would buy it while it's on offer, totally worth the price! and more free DLC in the future to bring the game to what Sean Murray dreamt it to be! 
+
+I look forward to the future for more updates on this game"
+L017,english,positive,multiplayer,false_positive,,combat;content_depth;grind;multiplayer;price_value;trust_hype,,"After Reveiwing the Game quite Recently i feel like it needs a Re Review after the Next Update dropped.
+
+Despite the game had a bad launch with most of the features that weren't added and the derail and hate it got after the release.
+Regardless of the bad launch, since that time the Devs AKA Hello Games, have kept their heads down and kept working on this game till their hands were worked to the bone. with all the Free DLC they have given us, i felt hope was returning again for the game. I loved the game on release but it was boring i will admit but since all the DLC's the game became Better with each DLC, Hello Games never gave up! and thats something not allot of devs do these days and i am proud of Hello Games for sticking to their guns and Pushing out updates to make this game what it's suppose to be. Dont get me wrong there's still room for improvment and to have added features but this game right now is AMAZING.
+
+now the game itself now has been redeemed, with Multiplayer, the new Refinery System, some new creatures, more features in base construction and the changes on stations with side quests along with the updated Story line quest.
+while people contemplate, is it worth getting this game? yes, yes it is worth getting right now and the time i post this review the game being on Steam sale for 50% off it's totally worth it. Multiplayer allowing 3 of your friends to play with you in a party to explore the system with each other, what a great feature.
+
+As of the NEXT update, it made the game worth playing again and i've loved every minute of it! so i suggest giving this game another chance and i would buy it while it's on offer, totally worth the price! and more free DLC in the future to bring the game to what Sean Murray dreamt it to be! 
+
+I look forward to the future for more updates on this game"
+L017,english,positive,price_value,false_positive,,combat;content_depth;grind;multiplayer;price_value;trust_hype,,"After Reveiwing the Game quite Recently i feel like it needs a Re Review after the Next Update dropped.
+
+Despite the game had a bad launch with most of the features that weren't added and the derail and hate it got after the release.
+Regardless of the bad launch, since that time the Devs AKA Hello Games, have kept their heads down and kept working on this game till their hands were worked to the bone. with all the Free DLC they have given us, i felt hope was returning again for the game. I loved the game on release but it was boring i will admit but since all the DLC's the game became Better with each DLC, Hello Games never gave up! and thats something not allot of devs do these days and i am proud of Hello Games for sticking to their guns and Pushing out updates to make this game what it's suppose to be. Dont get me wrong there's still room for improvment and to have added features but this game right now is AMAZING.
+
+now the game itself now has been redeemed, with Multiplayer, the new Refinery System, some new creatures, more features in base construction and the changes on stations with side quests along with the updated Story line quest.
+while people contemplate, is it worth getting this game? yes, yes it is worth getting right now and the time i post this review the game being on Steam sale for 50% off it's totally worth it. Multiplayer allowing 3 of your friends to play with you in a party to explore the system with each other, what a great feature.
+
+As of the NEXT update, it made the game worth playing again and i've loved every minute of it! so i suggest giving this game another chance and i would buy it while it's on offer, totally worth the price! and more free DLC in the future to bring the game to what Sean Murray dreamt it to be! 
+
+I look forward to the future for more updates on this game"
+L017,english,positive,trust_hype,false_positive,,combat;content_depth;grind;multiplayer;price_value;trust_hype,,"After Reveiwing the Game quite Recently i feel like it needs a Re Review after the Next Update dropped.
+
+Despite the game had a bad launch with most of the features that weren't added and the derail and hate it got after the release.
+Regardless of the bad launch, since that time the Devs AKA Hello Games, have kept their heads down and kept working on this game till their hands were worked to the bone. with all the Free DLC they have given us, i felt hope was returning again for the game. I loved the game on release but it was boring i will admit but since all the DLC's the game became Better with each DLC, Hello Games never gave up! and thats something not allot of devs do these days and i am proud of Hello Games for sticking to their guns and Pushing out updates to make this game what it's suppose to be. Dont get me wrong there's still room for improvment and to have added features but this game right now is AMAZING.
+
+now the game itself now has been redeemed, with Multiplayer, the new Refinery System, some new creatures, more features in base construction and the changes on stations with side quests along with the updated Story line quest.
+while people contemplate, is it worth getting this game? yes, yes it is worth getting right now and the time i post this review the game being on Steam sale for 50% off it's totally worth it. Multiplayer allowing 3 of your friends to play with you in a party to explore the system with each other, what a great feature.
+
+As of the NEXT update, it made the game worth playing again and i've loved every minute of it! so i suggest giving this game another chance and i would buy it while it's on offer, totally worth the price! and more free DLC in the future to bring the game to what Sean Murray dreamt it to be! 
+
+I look forward to the future for more updates on this game"
+L023,english,negative,crashes,false_positive,bugs;content_depth;grind,bugs;content_depth;crashes;grind;multiplayer;survival_onboarding,,"Okay i've given this game 2 chances and the latest one was after the Beyond update. First chance i gave it I was playing with my friend and his freighter literally got stuck inside a planet which made him unable to proceed in the story and after that he stopped playing and so did I. That was after playing this game for 20 hours. The second chance I gave it was because of this MEGA UPDATE WITH NOTHING NEW (Farming) and i was doing the missions/tutorial in the beginning of the game. After 2 hours of just doing this boring shit tutorial/missions my mission got stuck and i couldn't proceed in any kind of way so in conclusion this game is literally poopoo and you shouldnt buy it if you dont want to start over because of god damn bugs.
+(Redid everything and still experiencing mission bugs that makes you unable to proceed, and the god damn game crashes all the time. Had 3 crashes within 20 minutes.)
+
+EDIT: I GAVE THE GAME ANOTHER GOD DAMN CHANCE AND IT STILL F -ED UP :)"
+L023,english,negative,multiplayer,false_positive,bugs;content_depth;grind,bugs;content_depth;crashes;grind;multiplayer;survival_onboarding,,"Okay i've given this game 2 chances and the latest one was after the Beyond update. First chance i gave it I was playing with my friend and his freighter literally got stuck inside a planet which made him unable to proceed in the story and after that he stopped playing and so did I. That was after playing this game for 20 hours. The second chance I gave it was because of this MEGA UPDATE WITH NOTHING NEW (Farming) and i was doing the missions/tutorial in the beginning of the game. After 2 hours of just doing this boring shit tutorial/missions my mission got stuck and i couldn't proceed in any kind of way so in conclusion this game is literally poopoo and you shouldnt buy it if you dont want to start over because of god damn bugs.
+(Redid everything and still experiencing mission bugs that makes you unable to proceed, and the god damn game crashes all the time. Had 3 crashes within 20 minutes.)
+
+EDIT: I GAVE THE GAME ANOTHER GOD DAMN CHANCE AND IT STILL F -ED UP :)"
+L023,english,negative,survival_onboarding,false_positive,bugs;content_depth;grind,bugs;content_depth;crashes;grind;multiplayer;survival_onboarding,,"Okay i've given this game 2 chances and the latest one was after the Beyond update. First chance i gave it I was playing with my friend and his freighter literally got stuck inside a planet which made him unable to proceed in the story and after that he stopped playing and so did I. That was after playing this game for 20 hours. The second chance I gave it was because of this MEGA UPDATE WITH NOTHING NEW (Farming) and i was doing the missions/tutorial in the beginning of the game. After 2 hours of just doing this boring shit tutorial/missions my mission got stuck and i couldn't proceed in any kind of way so in conclusion this game is literally poopoo and you shouldnt buy it if you dont want to start over because of god damn bugs.
+(Redid everything and still experiencing mission bugs that makes you unable to proceed, and the god damn game crashes all the time. Had 3 crashes within 20 minutes.)
+
+EDIT: I GAVE THE GAME ANOTHER GOD DAMN CHANCE AND IT STILL F -ED UP :)"
+L024,english,positive,price_value,false_positive,,price_value,,"Great game im having a ton of fun, exploring and discovering new planets, def worth the buy, nothing like it used to be."
+L026,english,positive,price_value,false_positive,,price_value;trust_hype,,"I bought this game after it came out and was dissapointed, but I still enjoyed the game for what it was. Every update since the game has gotten better and better. Now with what the NEXT update is bringing I can say that even though the game wasn't what it was promised to be, it definately is now. Is it worth the money? Well given the quality of the updates this game gets for free and the relentless determination and enthusiasm the developers seem to have, Yes. I've played much worse games for the same amount."
+L026,english,positive,trust_hype,false_positive,,price_value;trust_hype,,"I bought this game after it came out and was dissapointed, but I still enjoyed the game for what it was. Every update since the game has gotten better and better. Now with what the NEXT update is bringing I can say that even though the game wasn't what it was promised to be, it definately is now. Is it worth the money? Well given the quality of the updates this game gets for free and the relentless determination and enthusiasm the developers seem to have, Yes. I've played much worse games for the same amount."
+L027,english,positive,multiplayer,false_positive,,multiplayer,,So I usually dont do this but No Man Sky Next is everything I wanted out of a open galaxy space game. Now I never played it when it first came out but I have played Elite Dangerous and some Star Citzen beta moments. I can say at this current time No Man Sky Next had easy multplayer with such beautiful graphics and easy to use mechanics. Im loving it so far and playing with friends makes this amazing. I trully recommend No Man Sky Next for the sci fi enthusiast out there.
+L031,english,positive,multiplayer,false_positive,,multiplayer,,"Only 34 hours in, but having a ton of fun. Huge NEXT upate added today which adds proper multiplayer. The developers havent abandoned the game, and it is extremely fun."
+L032,english,positive,price_value,false_positive,,price_value,,"It's worth it now. Though I still would recommend getting it for $30 MAXIMUM. If you really want to support the tiny dev team who is horrible at communicating but seems to honestly want to make a massive game then by all means give them $60, but only if you can afford it bc you are basically handing them an extra $30, you are not getting more than $30 worth of content even now."
+L033,schinese,negative,content_depth,false_negative,bugs;content_depth;grind;multiplayer,bugs;multiplayer,,"垃圾游戏！
+联机模式一堆BUG！
+卡任务！
+任务顺序混乱！
+说好的联机模式根本做不到正常联机！
+玩了好几个小时卡了任务重新进个游戏直接掉进里世界东西全爆光了！
+反反复复卡任务！
+对话按E无限转圈！
+从头暴躁到尾的游戏居然有人说它站起来了！
+补充一点就是我现在玩了二十多个小时发现联机模式根本就是一团渣渣！
+一个房除了房主其他人各种bug各种卡！好友间基本没有什么可以互动的地方！
+那些奔着联机模式来的人我真心说一句算了吧！如果你觉得各自挖矿也算联机那随你。"
+L033,schinese,negative,grind,false_negative,bugs;content_depth;grind;multiplayer,bugs;multiplayer,,"垃圾游戏！
+联机模式一堆BUG！
+卡任务！
+任务顺序混乱！
+说好的联机模式根本做不到正常联机！
+玩了好几个小时卡了任务重新进个游戏直接掉进里世界东西全爆光了！
+反反复复卡任务！
+对话按E无限转圈！
+从头暴躁到尾的游戏居然有人说它站起来了！
+补充一点就是我现在玩了二十多个小时发现联机模式根本就是一团渣渣！
+一个房除了房主其他人各种bug各种卡！好友间基本没有什么可以互动的地方！
+那些奔着联机模式来的人我真心说一句算了吧！如果你觉得各自挖矿也算联机那随你。"
+L034,english,negative,content_depth,false_negative,content_depth;grind,grind,,"It's not too bad for the first couple hours, but then you realize it's just the same handful of planet types with some very similar structures, plants and animals. The rest of the game is just grinding to get more effcient items to grind with. Also all my play time is AFTER the NEXT update, which everyone said made the game good."
+L036,english,positive,grind,false_positive,content_depth,grind;survival_onboarding;trust_hype,,"It can get tedious but its charming. It came from a terrible place of lies and deception (which im not qualified to explain why) But its playable now and ""CAN"" be a fun experience. Somtimes.. Recommend for people who like calm adventure games or brutal survival challanges"
+L036,english,positive,survival_onboarding,false_positive,content_depth,grind;survival_onboarding;trust_hype,,"It can get tedious but its charming. It came from a terrible place of lies and deception (which im not qualified to explain why) But its playable now and ""CAN"" be a fun experience. Somtimes.. Recommend for people who like calm adventure games or brutal survival challanges"
+L036,english,positive,trust_hype,false_positive,content_depth,grind;survival_onboarding;trust_hype,,"It can get tedious but its charming. It came from a terrible place of lies and deception (which im not qualified to explain why) But its playable now and ""CAN"" be a fun experience. Somtimes.. Recommend for people who like calm adventure games or brutal survival challanges"
+L036,english,positive,content_depth,false_negative,content_depth,grind;survival_onboarding;trust_hype,,"It can get tedious but its charming. It came from a terrible place of lies and deception (which im not qualified to explain why) But its playable now and ""CAN"" be a fun experience. Somtimes.. Recommend for people who like calm adventure games or brutal survival challanges"
+L037,english,positive,price_value,false_positive,,price_value,,"I'll keep this simple, it's worth your money, buy it!"
+L038,schinese,negative,price_value,false_positive,bugs;content_depth;localisation,bugs;content_depth;localisation;price_value,,"bug多，我还没玩多长时间遇到好几个，包括基地电脑总是定位在货船，护卫舰受损无法修复等等，都很严重影响游戏体验，更不用说还有一些其他随机出现随机消失的bug
+汉化也不太充分但不影响游玩
+最后整体流程设计也有问题，四五个小时新鲜劲之后玩家很容易感到空洞疲倦，感觉许多数值不合理设定让新人玩家不能一直得到成就感。游戏剧情在宇宙大舞台上却没有几个可以互动的npc（我说的是互动，买东西卖东西不算），剧情党也可以放弃入手了。
+打折79元买的感觉刚刚回本，但是开发组更新速度不慢，可以看到游戏升值潜力很大"
+L041,english,negative,grind,false_positive,bugs,bugs;grind,,"There's still some core bugs that will drive you absolutely mad with this game.  The one I just ran into and, I think I'm done with this game because of it, is a bug in resource gathering.  Specifically the Auto Miner bug that messes up what resource it's suppose to be mining and provide.  It doesn't take long playing No Man's Sky to get tired of the resoruce gathering mechanics.  So auto miners being broken?  yeah... no fun.  All done here."
+L042,schinese,negative,controls_ui,false_positive,content_depth;performance,content_depth;controls_ui,,没有第三人称视角，晕3D的我实在玩不了太长时间，买回来之后基本没怎么碰过。生物重复，不管怎么走都是一个人，无线的孤独感，简直让人窒息。
+L042,schinese,negative,performance,false_negative,content_depth;performance,content_depth;controls_ui,,没有第三人称视角，晕3D的我实在玩不了太长时间，买回来之后基本没怎么碰过。生物重复，不管怎么走都是一个人，无线的孤独感，简直让人窒息。
+L043,schinese,negative,combat,false_positive,bugs;crashes,bugs;combat;controls_ui;grind,,"仍然有bug，而且是主线，我超光速到一个新星系打退一群海盗，货船舰长送我一艘货船。这时候系统提示我进入舰队管理界面。可是这个界面我一进就崩。而且随机，有时候界面刚打开就崩，有时候鼠标移到船名上崩。。。让人怎么玩？
+另外在货舰里我接银河啥的给的打什么船的任务，鼠标刚读完条我居然非出船了，暴露在太空里。。。莫名其妙的死了。。。
+请问任务做不了，舰队没法管，这游戏除了收集资源买大船还有啥可玩的嘛？？？？"
+L043,schinese,negative,controls_ui,false_positive,bugs;crashes,bugs;combat;controls_ui;grind,,"仍然有bug，而且是主线，我超光速到一个新星系打退一群海盗，货船舰长送我一艘货船。这时候系统提示我进入舰队管理界面。可是这个界面我一进就崩。而且随机，有时候界面刚打开就崩，有时候鼠标移到船名上崩。。。让人怎么玩？
+另外在货舰里我接银河啥的给的打什么船的任务，鼠标刚读完条我居然非出船了，暴露在太空里。。。莫名其妙的死了。。。
+请问任务做不了，舰队没法管，这游戏除了收集资源买大船还有啥可玩的嘛？？？？"
+L043,schinese,negative,grind,false_positive,bugs;crashes,bugs;combat;controls_ui;grind,,"仍然有bug，而且是主线，我超光速到一个新星系打退一群海盗，货船舰长送我一艘货船。这时候系统提示我进入舰队管理界面。可是这个界面我一进就崩。而且随机，有时候界面刚打开就崩，有时候鼠标移到船名上崩。。。让人怎么玩？
+另外在货舰里我接银河啥的给的打什么船的任务，鼠标刚读完条我居然非出船了，暴露在太空里。。。莫名其妙的死了。。。
+请问任务做不了，舰队没法管，这游戏除了收集资源买大船还有啥可玩的嘛？？？？"
+L043,schinese,negative,crashes,false_negative,bugs;crashes,bugs;combat;controls_ui;grind,,"仍然有bug，而且是主线，我超光速到一个新星系打退一群海盗，货船舰长送我一艘货船。这时候系统提示我进入舰队管理界面。可是这个界面我一进就崩。而且随机，有时候界面刚打开就崩，有时候鼠标移到船名上崩。。。让人怎么玩？
+另外在货舰里我接银河啥的给的打什么船的任务，鼠标刚读完条我居然非出船了，暴露在太空里。。。莫名其妙的死了。。。
+请问任务做不了，舰队没法管，这游戏除了收集资源买大船还有啥可玩的嘛？？？？"
+L048,english,positive,multiplayer,false_positive,,multiplayer;trust_hype,,"Long promised improvements and multiplayer, delivered, and done well."
+L048,english,positive,trust_hype,false_positive,,multiplayer;trust_hype,,"Long promised improvements and multiplayer, delivered, and done well."
+L051,schinese,negative,bugs,false_negative,bugs,,,目前真的很遭心，动不动就卡那里不会动了，在飞船边上，愣是卡在那里被冻死
+L052,english,negative,price_value,false_positive,bugs;controls_ui;save_progress;trust_hype,bugs;controls_ui;price_value;save_progress;trust_hype,,"I decided to re-install, having played it a fair bit at release and sometimes last year. I enjoyed the game and had no real opinion regarding their scam-release. This review is 100% based on the fact that I am still unable to properly rebind my controls the way I see fit, 2 years after release.
+
+Edit: Re-re-installed after the new update, and they reset all my progress, all my discovered systems, all my research, eeeverything. I can live with them removing my tech 'n some silly names on asteral bodies, but they removed all the words of the alien languages I'd discovered. I spent aaaages collecting that knowledge, and they just wipe it. But I suppose they never expected to fool people THREE times. I'm an idiot.
+
+An extra thought; if a game is more frustrating than fun (seriously, the designer who thought flying is the same as roller-skating in an oil-spill should find a completely different profession), then it's ultimately not worth our time. The frustrating aspect being that they have such a fantastic idea, and after 2 years of patching they are pretty close to having a solid game, but it just seems beyond repair with all these fundamentally broken game mechanics."
+L053,english,positive,multiplayer,false_positive,bugs,multiplayer,,"After the release of the ""NEXT"" update, I can finally fall through planets with my friends"
+L053,english,positive,bugs,false_negative,bugs,multiplayer,,"After the release of the ""NEXT"" update, I can finally fall through planets with my friends"
+L054,schinese,negative,combat,false_positive,bugs,bugs;combat,,这个游戏很不错，但bug太多了，我26个小时遇到4，5个bug，主线任务做完东西人也找不到，武器研究一离开基地直接把你的任务卡bug，打完护卫飞船无法完成任务，建议规规矩矩的一个一个任务完成
+L059,english,negative,bugs,false_positive,crashes,bugs,,This game is broken i cant even start the game
+L059,english,negative,crashes,false_negative,crashes,bugs,,This game is broken i cant even start the game
+L063,schinese,negative,performance,false_negative,performance,,,24分钟无限载入 打扰了
+L064,english,negative,trust_hype,false_positive,crashes;performance,trust_hype,,"this game is still a complete piece of shit
+
+jul 25th ** Now the game wont work at all. Sean got me all excited again, and now I can't even play offline let alone join a match. Why do I care. Why does anyone care about this game?"
+L064,english,negative,crashes,false_negative,crashes;performance,trust_hype,,"this game is still a complete piece of shit
+
+jul 25th ** Now the game wont work at all. Sean got me all excited again, and now I can't even play offline let alone join a match. Why do I care. Why does anyone care about this game?"
+L064,english,negative,performance,false_negative,crashes;performance,trust_hype,,"this game is still a complete piece of shit
+
+jul 25th ** Now the game wont work at all. Sean got me all excited again, and now I can't even play offline let alone join a match. Why do I care. Why does anyone care about this game?"
+L066,schinese,positive,combat,false_positive,content_depth,combat,,"推荐一下，这个游戏前期虽然烂但是next更新改的还可以。不管是不是营销手段吧，但为制作组这么久还在努力改善玩家体验点个赞。
+美丽的星球和星际迷航一样的感觉很赞，哪个小孩子没幻想过在宇宙里驾驶一艘飞船成为海贼王呢？
+游戏仍需要改善：
+1、枯燥的旅行，建议在飞船里加一个宇宙电台。播放播放本地音乐什么的。
+2、降低碳的需求。方便玩家在星球建房子。
+3、回收地下装置的定位当玩家在上面的时候会消失，建议改一下，一直可以看到。
+4、定位去过的地点，建议把图标上面加个标示。
+5、在玩家探索一定星系之后，增加S级飞船遇到的概率
+6、可以学习暗黑3的装备系统，增加玩家二周目对飞船和武器的升级欲望。"
+L066,schinese,positive,content_depth,false_negative,content_depth,combat,,"推荐一下，这个游戏前期虽然烂但是next更新改的还可以。不管是不是营销手段吧，但为制作组这么久还在努力改善玩家体验点个赞。
+美丽的星球和星际迷航一样的感觉很赞，哪个小孩子没幻想过在宇宙里驾驶一艘飞船成为海贼王呢？
+游戏仍需要改善：
+1、枯燥的旅行，建议在飞船里加一个宇宙电台。播放播放本地音乐什么的。
+2、降低碳的需求。方便玩家在星球建房子。
+3、回收地下装置的定位当玩家在上面的时候会消失，建议改一下，一直可以看到。
+4、定位去过的地点，建议把图标上面加个标示。
+5、在玩家探索一定星系之后，增加S级飞船遇到的概率
+6、可以学习暗黑3的装备系统，增加玩家二周目对飞船和武器的升级欲望。"
+L067,english,positive,trust_hype,false_positive,,trust_hype,,This game is awesome. Good work @hello games !! <3
+L068,schinese,negative,grind,false_positive,content_depth;survival_onboarding,grind;survival_onboarding,,更新了很多内容，但是感觉越来越复杂，有了移动的贸易中心天体异象，但是完全不知道其存在的价值，只是看到了宏大的场景，对于游戏本身而言还是无线的飞啊飞啊飞，猪脚的来历是什么，游戏的宗旨如果只是无线的收集资源探索宇宙的话，那至少也要把星球多元化，比如气态行星，双恒星系统，液态行星等等，而不是每个都下去收集资源，游戏中的彩蛋也比较少，宇宙的广袤是不可想象的，但是你TM每个星球都有交易中心是什么鬼？难道所有星球都适合生存并且建立基地了吗？不如多加入一些过程的玩法，比如在一些不可登录的星球我们可以借助机器的帮助去探索远古高级文明留下的遗迹或者获取强力的资源遗迹未知的材料和元素，又或者在一些气候危险的星球发现了罕见的外星人，也会触发随机事件，比如协助他们防守这个星球生物的攻击，再或者遇见了星球被虫族入侵，遗迹大型的舰队战，让玩家的探索多样化，而不是永远的收集电池然后飞啊飞，飞到差不多最后连来一艘生物飞船，生物飞船这种高端产品难道不应该是俘获了重组母皇之后根据科技改造出来的么，科技在哪完全不知道
+L068,schinese,negative,content_depth,false_negative,content_depth;survival_onboarding,grind;survival_onboarding,,更新了很多内容，但是感觉越来越复杂，有了移动的贸易中心天体异象，但是完全不知道其存在的价值，只是看到了宏大的场景，对于游戏本身而言还是无线的飞啊飞啊飞，猪脚的来历是什么，游戏的宗旨如果只是无线的收集资源探索宇宙的话，那至少也要把星球多元化，比如气态行星，双恒星系统，液态行星等等，而不是每个都下去收集资源，游戏中的彩蛋也比较少，宇宙的广袤是不可想象的，但是你TM每个星球都有交易中心是什么鬼？难道所有星球都适合生存并且建立基地了吗？不如多加入一些过程的玩法，比如在一些不可登录的星球我们可以借助机器的帮助去探索远古高级文明留下的遗迹或者获取强力的资源遗迹未知的材料和元素，又或者在一些气候危险的星球发现了罕见的外星人，也会触发随机事件，比如协助他们防守这个星球生物的攻击，再或者遇见了星球被虫族入侵，遗迹大型的舰队战，让玩家的探索多样化，而不是永远的收集电池然后飞啊飞，飞到差不多最后连来一艘生物飞船，生物飞船这种高端产品难道不应该是俘获了重组母皇之后根据科技改造出来的么，科技在哪完全不知道
+L069,english,negative,price_value,false_positive,performance,performance;price_value,,"Runs very poor @ 4K, even with a 1080ti SLI (No Man's Sky Next). You need to lower specs and switch to 1440p, or even less ,in order to get 30 FPS...Yes, 30 FPS. Forget about 60 FPS.
+
+All the updates to the game look good, but it needs serious optimisation.
+
+Refund the game."
+L073,english,negative,controls_ui,false_positive,performance;price_value,controls_ui;price_value,,complete waste of $60 game will not even run properly after changing settings in its menu
+L073,english,negative,performance,false_negative,performance;price_value,controls_ui;price_value,,complete waste of $60 game will not even run properly after changing settings in its menu
+L074,english,negative,grind,false_positive,bugs;crashes;save_progress,bugs;crashes;grind,,"Game has a lot of potential. Sadly vanishing missions, and resetting completed quest objectives have broken this game for me. It was a great feeling to get a frieghter. Horrible feeling finding out my quest was broken and i could never use said frieghter.
+
+Update 2.0
+Game is still broken beyond playable. Vanishing refiners, constant crashes, and teleporting to host system no matter where/how you save. Still unplayable, Still can't recommend.
+
+Update 3.0 Game just crashes out of nowhere now. sad."
+L074,english,negative,save_progress,false_negative,bugs;crashes;save_progress,bugs;crashes;grind,,"Game has a lot of potential. Sadly vanishing missions, and resetting completed quest objectives have broken this game for me. It was a great feeling to get a frieghter. Horrible feeling finding out my quest was broken and i could never use said frieghter.
+
+Update 2.0
+Game is still broken beyond playable. Vanishing refiners, constant crashes, and teleporting to host system no matter where/how you save. Still unplayable, Still can't recommend.
+
+Update 3.0 Game just crashes out of nowhere now. sad."
+L075,english,positive,bugs,false_positive,multiplayer;performance,bugs;combat;content_depth;performance;price_value,,"""WHY YOU SHOULD BUY NO MAN'S SKY?"" you asked.
+
+Because it manage to turn the table from MOSTLY NEGATIVE to VERY POSITIVE.
+I think that reason is enough for you. But, of course not. You're greedy and want full review, right?
+
+You can easily pull 20 hours imediately after you bought the game, and you'll think that there, still, so much things to do and contents to explore.
+
+If you ever play Creativerse, the got the same feel about it. Explore, craft, and explore again. But in term of content, I wish Creativerse has as much content as NMS, including the combat.
+
+It also feel as lonely as Subnautica. You're alone on your journey. The aliens you met play no significant role. If only it got NPC that act and do things, and as memorable as like NPC in The Witcher 3, I'm sure this also become the best game of the decade. So much potential, and so much room to improve. NMS prove that future open world games will be so much advanced, a big ass of data to download, and a Nasa's super computer to really escape the real world.
+
+There are still many player out there who don't like NMS, by saying it repetitive, laggy, bugs everywhere, etc etc. For casual gaming, I'd say this game is good enough to purchase on sale. I bought it for about USD $9 (50% disc. on my region) and not a single regret.
+
+I Love it and play it a lot."
+L075,english,positive,combat,false_positive,multiplayer;performance,bugs;combat;content_depth;performance;price_value,,"""WHY YOU SHOULD BUY NO MAN'S SKY?"" you asked.
+
+Because it manage to turn the table from MOSTLY NEGATIVE to VERY POSITIVE.
+I think that reason is enough for you. But, of course not. You're greedy and want full review, right?
+
+You can easily pull 20 hours imediately after you bought the game, and you'll think that there, still, so much things to do and contents to explore.
+
+If you ever play Creativerse, the got the same feel about it. Explore, craft, and explore again. But in term of content, I wish Creativerse has as much content as NMS, including the combat.
+
+It also feel as lonely as Subnautica. You're alone on your journey. The aliens you met play no significant role. If only it got NPC that act and do things, and as memorable as like NPC in The Witcher 3, I'm sure this also become the best game of the decade. So much potential, and so much room to improve. NMS prove that future open world games will be so much advanced, a big ass of data to download, and a Nasa's super computer to really escape the real world.
+
+There are still many player out there who don't like NMS, by saying it repetitive, laggy, bugs everywhere, etc etc. For casual gaming, I'd say this game is good enough to purchase on sale. I bought it for about USD $9 (50% disc. on my region) and not a single regret.
+
+I Love it and play it a lot."
+L075,english,positive,content_depth,false_positive,multiplayer;performance,bugs;combat;content_depth;performance;price_value,,"""WHY YOU SHOULD BUY NO MAN'S SKY?"" you asked.
+
+Because it manage to turn the table from MOSTLY NEGATIVE to VERY POSITIVE.
+I think that reason is enough for you. But, of course not. You're greedy and want full review, right?
+
+You can easily pull 20 hours imediately after you bought the game, and you'll think that there, still, so much things to do and contents to explore.
+
+If you ever play Creativerse, the got the same feel about it. Explore, craft, and explore again. But in term of content, I wish Creativerse has as much content as NMS, including the combat.
+
+It also feel as lonely as Subnautica. You're alone on your journey. The aliens you met play no significant role. If only it got NPC that act and do things, and as memorable as like NPC in The Witcher 3, I'm sure this also become the best game of the decade. So much potential, and so much room to improve. NMS prove that future open world games will be so much advanced, a big ass of data to download, and a Nasa's super computer to really escape the real world.
+
+There are still many player out there who don't like NMS, by saying it repetitive, laggy, bugs everywhere, etc etc. For casual gaming, I'd say this game is good enough to purchase on sale. I bought it for about USD $9 (50% disc. on my region) and not a single regret.
+
+I Love it and play it a lot."
+L075,english,positive,price_value,false_positive,multiplayer;performance,bugs;combat;content_depth;performance;price_value,,"""WHY YOU SHOULD BUY NO MAN'S SKY?"" you asked.
+
+Because it manage to turn the table from MOSTLY NEGATIVE to VERY POSITIVE.
+I think that reason is enough for you. But, of course not. You're greedy and want full review, right?
+
+You can easily pull 20 hours imediately after you bought the game, and you'll think that there, still, so much things to do and contents to explore.
+
+If you ever play Creativerse, the got the same feel about it. Explore, craft, and explore again. But in term of content, I wish Creativerse has as much content as NMS, including the combat.
+
+It also feel as lonely as Subnautica. You're alone on your journey. The aliens you met play no significant role. If only it got NPC that act and do things, and as memorable as like NPC in The Witcher 3, I'm sure this also become the best game of the decade. So much potential, and so much room to improve. NMS prove that future open world games will be so much advanced, a big ass of data to download, and a Nasa's super computer to really escape the real world.
+
+There are still many player out there who don't like NMS, by saying it repetitive, laggy, bugs everywhere, etc etc. For casual gaming, I'd say this game is good enough to purchase on sale. I bought it for about USD $9 (50% disc. on my region) and not a single regret.
+
+I Love it and play it a lot."
+L075,english,positive,multiplayer,false_negative,multiplayer;performance,bugs;combat;content_depth;performance;price_value,,"""WHY YOU SHOULD BUY NO MAN'S SKY?"" you asked.
+
+Because it manage to turn the table from MOSTLY NEGATIVE to VERY POSITIVE.
+I think that reason is enough for you. But, of course not. You're greedy and want full review, right?
+
+You can easily pull 20 hours imediately after you bought the game, and you'll think that there, still, so much things to do and contents to explore.
+
+If you ever play Creativerse, the got the same feel about it. Explore, craft, and explore again. But in term of content, I wish Creativerse has as much content as NMS, including the combat.
+
+It also feel as lonely as Subnautica. You're alone on your journey. The aliens you met play no significant role. If only it got NPC that act and do things, and as memorable as like NPC in The Witcher 3, I'm sure this also become the best game of the decade. So much potential, and so much room to improve. NMS prove that future open world games will be so much advanced, a big ass of data to download, and a Nasa's super computer to really escape the real world.
+
+There are still many player out there who don't like NMS, by saying it repetitive, laggy, bugs everywhere, etc etc. For casual gaming, I'd say this game is good enough to purchase on sale. I bought it for about USD $9 (50% disc. on my region) and not a single regret.
+
+I Love it and play it a lot."
+L076,schinese,negative,save_progress,false_negative,bugs;save_progress,bugs,,游戏BUG太多好不容易完了6、7个小时一个BUG回到解放前。真的烦，游戏需改进
+L077,english,positive,survival_onboarding,false_positive,,survival_onboarding,,"I think people latch onto the negatives of something far to easily. When you're looking at something just to find the flaws, you miss all the beauty it holds. Step back and look at the bigger picture. You may find something you like. I know i have. This game offers so much. Most games stick with one aspect, classifying themselves with a hard boundry to break out of.  Whether they focus on survival, simulation, building, story telling or exploration; I don't believe i've experienced all of them in a single game before. NMS invited all these aspects under one roof, giving each person a branch to climb on. I find myself actually excited to hit that play button. Everytime, journeying out on a different branch than the day before. Adding more worth and structure to the days previous. Making the big picture, far more beautiful."
+L078,english,negative,trust_hype,false_positive,content_depth,trust_hype,,"It takes a long time to figure it out, but even with all the updates, it's just makeup on a pig. The base game isn't fun, and this is coming from someone that loves sci-fi and space related games.
+
+Update: After a few more hours, I just want to say that I think NMS is the most bewildering game I’ve ever played. As much as I try to give it a chance, every time I play I walk away with the feeling that I’ve interacted with the most soulless entertainment I’ve ever come into contact with. I do commend them for figuring out that you can push meaningless updates to your “engoodened” game as a way of advertising for you next (probably soulless) game. Pretty smart stuff.
+
+I don’t know, look at Sean, does it seem like he’s a guy with a soul, or is he just some NPC Gek?"
+L078,english,negative,content_depth,false_negative,content_depth,trust_hype,,"It takes a long time to figure it out, but even with all the updates, it's just makeup on a pig. The base game isn't fun, and this is coming from someone that loves sci-fi and space related games.
+
+Update: After a few more hours, I just want to say that I think NMS is the most bewildering game I’ve ever played. As much as I try to give it a chance, every time I play I walk away with the feeling that I’ve interacted with the most soulless entertainment I’ve ever come into contact with. I do commend them for figuring out that you can push meaningless updates to your “engoodened” game as a way of advertising for you next (probably soulless) game. Pretty smart stuff.
+
+I don’t know, look at Sean, does it seem like he’s a guy with a soul, or is he just some NPC Gek?"
+L079,english,negative,price_value,false_positive,crashes;performance,crashes;performance;price_value,,I bought this game for two times and I refunded it twice. First right after launch only to see that the performance was abysmal. A second time just today after it crashed for the 3rd time in 30 minutes of playing time.
+L082,english,positive,multiplayer,false_positive,content_depth,multiplayer,,"This is my first review and I felt it necessary becasue of the lack of love towards this game. It says a lot that the devs are still working hard and trying to update this game, two years after its release.  Most AAA companies don't even do that!  This game is fun, yes...al beit, a very tiny bit repetative, but they are adding more and more stuff to keep you wanting to keep playing.  In other words, the entire gameplay the way it was meant to be played.  It's a great game and I only see it getting better!  Especially with the new Multiplayer coming up!!"
+L082,english,positive,content_depth,false_negative,content_depth,multiplayer,,"This is my first review and I felt it necessary becasue of the lack of love towards this game. It says a lot that the devs are still working hard and trying to update this game, two years after its release.  Most AAA companies don't even do that!  This game is fun, yes...al beit, a very tiny bit repetative, but they are adding more and more stuff to keep you wanting to keep playing.  In other words, the entire gameplay the way it was meant to be played.  It's a great game and I only see it getting better!  Especially with the new Multiplayer coming up!!"
+L083,english,negative,multiplayer,false_positive,content_depth;survival_onboarding,content_depth;multiplayer;survival_onboarding;trust_hype,,"2 Years later and its Still a Swing and a miss. 
+
+Who would have thought that a game with so much development time and investment would be so devoid of any substance or character.
+
+Before i go into all the reasons why this game still falls flat on its face let me say that NMS is a very pretty game. Excluding the alien species which are basically Spore rejects (including the sounds they make), the landscape and vfx are all very well done.
+
+Sadly that is where the positive comments sort of just... run out.
+
+Upon starting a new game you are thrust onto a random planet with a damaged spaceship and excluding a very thinly spread beginner ""quest"" you are basically left to your own devices. This wouldnt be a problem in itself but the game is so lacking in any sort of immersion or connection with the player that you just sort of drift through the first few hours of gameplay doing nothing in particular, having no idea if you should be doing something important or not. The story is so weak and uncompelling that anyone could be forgiven for ignoring it completely. 
+
+A game of this apparent scale needs to get the player invested quickly, regardless of whether or not they choose to follow the story, there needs to be some feeling of attachment but NMS just leaves you feeling uninvested and bored.
+
+The premise of the game is good. You could if you so chose to, ignore the story and just do what you wanted, but for a new player, there is literally no introduction to anything in the game. You are basically thrown in at the deep end and expected to figure everything out including some of the most fundamental parts of the gameplay. This means that unless you spend time watching third party videos on youtube, you could spend weeks playing the game completely unaware of how your scanner works or many other important parts of the game which you aren't told.
+
+Hello games arent the only devs to completely overlook new players and rely on third parties to make tutorials but it is a trend which occurs with worrying frequency."
+L083,english,negative,trust_hype,false_positive,content_depth;survival_onboarding,content_depth;multiplayer;survival_onboarding;trust_hype,,"2 Years later and its Still a Swing and a miss. 
+
+Who would have thought that a game with so much development time and investment would be so devoid of any substance or character.
+
+Before i go into all the reasons why this game still falls flat on its face let me say that NMS is a very pretty game. Excluding the alien species which are basically Spore rejects (including the sounds they make), the landscape and vfx are all very well done.
+
+Sadly that is where the positive comments sort of just... run out.
+
+Upon starting a new game you are thrust onto a random planet with a damaged spaceship and excluding a very thinly spread beginner ""quest"" you are basically left to your own devices. This wouldnt be a problem in itself but the game is so lacking in any sort of immersion or connection with the player that you just sort of drift through the first few hours of gameplay doing nothing in particular, having no idea if you should be doing something important or not. The story is so weak and uncompelling that anyone could be forgiven for ignoring it completely. 
+
+A game of this apparent scale needs to get the player invested quickly, regardless of whether or not they choose to follow the story, there needs to be some feeling of attachment but NMS just leaves you feeling uninvested and bored.
+
+The premise of the game is good. You could if you so chose to, ignore the story and just do what you wanted, but for a new player, there is literally no introduction to anything in the game. You are basically thrown in at the deep end and expected to figure everything out including some of the most fundamental parts of the gameplay. This means that unless you spend time watching third party videos on youtube, you could spend weeks playing the game completely unaware of how your scanner works or many other important parts of the game which you aren't told.
+
+Hello games arent the only devs to completely overlook new players and rely on third parties to make tutorials but it is a trend which occurs with worrying frequency."
+L084,english,negative,multiplayer,false_positive,survival_onboarding,multiplayer,,Who am i working for? Myself or the aliens. All the effort of mining searching for tech and building a base and all of this is for them? Injecting alien species into my home i have established no repore with and have no knowledge of the'yre culture. Are they then providing services for me or am i providing a foothold for them? Whats to stop them from inviting thier friends over for a gnip party.
+L084,english,negative,survival_onboarding,false_negative,survival_onboarding,multiplayer,,Who am i working for? Myself or the aliens. All the effort of mining searching for tech and building a base and all of this is for them? Injecting alien species into my home i have established no repore with and have no knowledge of the'yre culture. Are they then providing services for me or am i providing a foothold for them? Whats to stop them from inviting thier friends over for a gnip party.
+L086,schinese,negative,price_value,false_positive,content_depth;trust_hype,content_depth;price_value,,当时以为开发商带着钱逃跑，没想到依旧坚持更新，但是重复性依旧高，找个东西跑遍十几个星系，玩了20个小时没有什么目标，感觉很空无，虽然比以前好多了，但是跟玩家最早的期待来看，这款游戏还是个半成品。
+L086,schinese,negative,trust_hype,false_negative,content_depth;trust_hype,content_depth;price_value,,当时以为开发商带着钱逃跑，没想到依旧坚持更新，但是重复性依旧高，找个东西跑遍十几个星系，玩了20个小时没有什么目标，感觉很空无，虽然比以前好多了，但是跟玩家最早的期待来看，这款游戏还是个半成品。
+L087,schinese,negative,multiplayer,false_positive,survival_onboarding,multiplayer;survival_onboarding,,"我不知道这个游戏的乐趣在哪里？宇宙？乱七八糟东平西凑的星球？开局莫名其妙到了一个无法生存的地方折腾我？ 
+
+朋友！你是要作开放世界的？ 还是要做社会现象大百科之 输在起跑线？？ 新手教程 我只能说。。杂乱无章
+
+我修个飞船 我都感觉自己可以造一个MC大楼了。。。"
+L088,english,negative,trust_hype,false_positive,content_depth,content_depth;trust_hype,,"A very strange post-update hype train has formed around NEXT.
+The game, in my opinion, is still very boring. Everything feels like a chore."
+L091,schinese,positive,content_depth,false_negative,content_depth,,,从小就有遨游太空的梦想，在茫茫星系中随意飞行，没有人能抵挡住这个诱惑。尽管这个游戏有很多地方不尽人意，长时间游玩后确实感觉玩法有些单一。但是我那个难以实现的太空梦在这里实现了，希望以后能有更多的内容。
+L094,english,positive,price_value,false_positive,,price_value,,So I just bought no man's sky on the PC I already have it on my PS4. But I saw there was a sale on Humble bundle so I decided to get it on PC and I love this game so much.  I'm so excited for the new update coming out and so glad that these developers keep on updating this game. I give no man's sky 9 out of 10.
+L095,english,negative,controls_ui,false_positive,performance,controls_ui;performance;price_value;trust_hype,,"My computer perfectly meets the recommended requirements, but the game runs at a constant 18 fps with the unlimited fps setting, and the graphics are forcibly set to low even when I changed them to high. It takes 10 minutes just to load into the game. As a bonus to the stupidity of this game, when you alt+tab out of it, it overrides your alt+tab so that you have to wait for the game to load so that you can get into the menu to exit the game. No Man's Sky is poorly optimized and must be fixed if they want any more money.
+
+I could probably tolerate the blandness of the game if the optimization was actually up to standards. I bet that the developers were so desparate to get more people to buy this game that they lowered the recommended/minimum requirements. Set up a Go Fund Me page if your that desparate! Don't lie to your community!"
+L095,english,negative,price_value,false_positive,performance,controls_ui;performance;price_value;trust_hype,,"My computer perfectly meets the recommended requirements, but the game runs at a constant 18 fps with the unlimited fps setting, and the graphics are forcibly set to low even when I changed them to high. It takes 10 minutes just to load into the game. As a bonus to the stupidity of this game, when you alt+tab out of it, it overrides your alt+tab so that you have to wait for the game to load so that you can get into the menu to exit the game. No Man's Sky is poorly optimized and must be fixed if they want any more money.
+
+I could probably tolerate the blandness of the game if the optimization was actually up to standards. I bet that the developers were so desparate to get more people to buy this game that they lowered the recommended/minimum requirements. Set up a Go Fund Me page if your that desparate! Don't lie to your community!"
+L095,english,negative,trust_hype,false_positive,performance,controls_ui;performance;price_value;trust_hype,,"My computer perfectly meets the recommended requirements, but the game runs at a constant 18 fps with the unlimited fps setting, and the graphics are forcibly set to low even when I changed them to high. It takes 10 minutes just to load into the game. As a bonus to the stupidity of this game, when you alt+tab out of it, it overrides your alt+tab so that you have to wait for the game to load so that you can get into the menu to exit the game. No Man's Sky is poorly optimized and must be fixed if they want any more money.
+
+I could probably tolerate the blandness of the game if the optimization was actually up to standards. I bet that the developers were so desparate to get more people to buy this game that they lowered the recommended/minimum requirements. Set up a Go Fund Me page if your that desparate! Don't lie to your community!"
+L096,schinese,positive,content_depth,false_negative,content_depth,,,"无人深空的斜坡建筑放置逻辑好像就是告诉我在这个游戏里面你只能拥有一个平房
+而不是拥有多层的豪华大别野"
+L098,english,positive,multiplayer,false_positive,,multiplayer;trust_hype,,Rough Lanch but now I can finally say this is the game I saw in the trailer and a wonderful masterpiece to enjoy exploring with friends
+L098,english,positive,trust_hype,false_positive,,multiplayer;trust_hype,,Rough Lanch but now I can finally say this is the game I saw in the trailer and a wonderful masterpiece to enjoy exploring with friends
+L101,english,positive,price_value,false_positive,,price_value,,Every update is making it better and worth the price. I am super exited for the NEXT update.
+L103,english,negative,bugs,false_positive,,bugs,,DOES NOT WORK
+L104,english,negative,price_value,false_positive,content_depth,price_value,,"It's a game
+i spent a good deal of time in it, i even got one of the endings, not that it matters because no matter how much time you put into it doesnt matter, thats why in theory it is a good game. if you havent seen the ending, spoil yourself now. 
+its dissapointing and thats why i cannot recommend. you can waste as much time as you want, even have some very profound thoughts while playing, but in the end this game leaves me dissapointed.
+
+I want no refund. I just recommend you do your research first and spoil the ending. 
+there is no big secret, but i wouldnt do it justice if i do it for you."
+L104,english,negative,content_depth,false_negative,content_depth,price_value,,"It's a game
+i spent a good deal of time in it, i even got one of the endings, not that it matters because no matter how much time you put into it doesnt matter, thats why in theory it is a good game. if you havent seen the ending, spoil yourself now. 
+its dissapointing and thats why i cannot recommend. you can waste as much time as you want, even have some very profound thoughts while playing, but in the end this game leaves me dissapointed.
+
+I want no refund. I just recommend you do your research first and spoil the ending. 
+there is no big secret, but i wouldnt do it justice if i do it for you."
+L105,english,negative,controls_ui,false_positive,bugs;trust_hype,controls_ui;multiplayer;trust_hype,,"This game was the biggest deception of 2016. The developers literally lied about the game and what you would be able to do in it. Years later after much polishing and updating, the game is still a clunky mess, not at all what we were promised. People are giving them credit for trying, but you can believe it won't sell right away.
+
+People, do you really like the game, or are you just happy to get free content? Its just Minecraft. Go play that.
+
+
+Update: They added capes. Remember when Runescape did that? It's still minecraft in space. If you have friends to play with it's sorta fun. Still wont recommend buying it new, but if you have it already, it's not half bad.
+
+
+UPDATE 2: Years later they're still updating the game still putting out free content, which shows how much of a grand deception this game was, if they still are making content years later, sales numbers aren't great I'm guessing. I will not reward the behavior of this developer by changing my review to recommended even though the game is now finally what they promised. I am looking forward to a new game from this studio though, because I think the lessons learned here should make for a great game. Or even a great sequel. It amazes me that anyone still plays this to be honest, but some people love it."
+L105,english,negative,multiplayer,false_positive,bugs;trust_hype,controls_ui;multiplayer;trust_hype,,"This game was the biggest deception of 2016. The developers literally lied about the game and what you would be able to do in it. Years later after much polishing and updating, the game is still a clunky mess, not at all what we were promised. People are giving them credit for trying, but you can believe it won't sell right away.
+
+People, do you really like the game, or are you just happy to get free content? Its just Minecraft. Go play that.
+
+
+Update: They added capes. Remember when Runescape did that? It's still minecraft in space. If you have friends to play with it's sorta fun. Still wont recommend buying it new, but if you have it already, it's not half bad.
+
+
+UPDATE 2: Years later they're still updating the game still putting out free content, which shows how much of a grand deception this game was, if they still are making content years later, sales numbers aren't great I'm guessing. I will not reward the behavior of this developer by changing my review to recommended even though the game is now finally what they promised. I am looking forward to a new game from this studio though, because I think the lessons learned here should make for a great game. Or even a great sequel. It amazes me that anyone still plays this to be honest, but some people love it."
+L105,english,negative,bugs,false_negative,bugs;trust_hype,controls_ui;multiplayer;trust_hype,,"This game was the biggest deception of 2016. The developers literally lied about the game and what you would be able to do in it. Years later after much polishing and updating, the game is still a clunky mess, not at all what we were promised. People are giving them credit for trying, but you can believe it won't sell right away.
+
+People, do you really like the game, or are you just happy to get free content? Its just Minecraft. Go play that.
+
+
+Update: They added capes. Remember when Runescape did that? It's still minecraft in space. If you have friends to play with it's sorta fun. Still wont recommend buying it new, but if you have it already, it's not half bad.
+
+
+UPDATE 2: Years later they're still updating the game still putting out free content, which shows how much of a grand deception this game was, if they still are making content years later, sales numbers aren't great I'm guessing. I will not reward the behavior of this developer by changing my review to recommended even though the game is now finally what they promised. I am looking forward to a new game from this studio though, because I think the lessons learned here should make for a great game. Or even a great sequel. It amazes me that anyone still plays this to be honest, but some people love it."
+L109,english,positive,trust_hype,false_positive,performance;price_value,performance;price_value;trust_hype,,"Disclaimer: Got this game as a free code from Hello Games from the ARG a while back now.
+
+Okay I originally bought this game on PS4 on launch and due to not having a beefy pc and only now recent geting something with more than 1gb of vram I still have to say with my 1060 3gb the game is still unoptimized. I do love this game on PS4 having logged in over 100hrs into the game since its launch and with all the updates with all the updates I have say this game is worth having and playing. Although heavily suggest a price drop of below 40$ is optimal base price point for this game rather than the 60$. If you are intersteed purchase this game on sale cannot not stress enough unless you are already in love with game do not purchase it for $60."
+L113,english,negative,content_depth,false_negative,content_depth,,,only fun for an hour :/
+L114,english,negative,controls_ui,false_positive,bugs,bugs;controls_ui;performance,,"Steer clear of this game if you have an Ultrawide (21:9 or 32:9) monitor. The menu is bugged, after changing to the native resolution in settings and restarting the game the menu bugs out after pressing ""Play"" and you cannot load a save. The only way to start the game is to go into the config files and manually change the resolution to 1920x1080.."
+L114,english,negative,performance,false_positive,bugs,bugs;controls_ui;performance,,"Steer clear of this game if you have an Ultrawide (21:9 or 32:9) monitor. The menu is bugged, after changing to the native resolution in settings and restarting the game the menu bugs out after pressing ""Play"" and you cannot load a save. The only way to start the game is to go into the config files and manually change the resolution to 1920x1080.."
+L116,english,negative,content_depth,false_positive,,content_depth,,It's boring.
+L117,english,positive,crashes,false_positive,,crashes;multiplayer;trust_hype,,"play the hell out of this game and love it 
+
+now i'm just waiting for the Multiplayer update which is coming soon 
+oh lets just hope it isn't another hype train that crashes
+Fingers crossed"
+L117,english,positive,multiplayer,false_positive,,crashes;multiplayer;trust_hype,,"play the hell out of this game and love it 
+
+now i'm just waiting for the Multiplayer update which is coming soon 
+oh lets just hope it isn't another hype train that crashes
+Fingers crossed"
+L117,english,positive,trust_hype,false_positive,,crashes;multiplayer;trust_hype,,"play the hell out of this game and love it 
+
+now i'm just waiting for the Multiplayer update which is coming soon 
+oh lets just hope it isn't another hype train that crashes
+Fingers crossed"
+L118,english,positive,performance,false_positive,,performance,,"Vastly improved since launch as of the Summer 2018 update. Better visuals, performance, content, types of ships, balance of elements and the economy. Anyone who tried it before and put it down should pick it back up!"
+L122,english,positive,trust_hype,false_positive,,trust_hype,,i luv me some sean murray
+L128,english,positive,price_value,false_positive,,price_value,,"Totally worth it, this game is now everything we wanted at launch and more."
+L129,english,negative,bugs,false_positive,trust_hype,bugs;trust_hype,,"The games played by the dev at the launch of this game will never excuse how the game turns out later. i will never condone the actions of a man that leads the masses into deciet. And this game was only deciet. It means nothing to me that hes trying to polish this turd. The damage has been done, and trust broken. Eat shit sean"
+L130,english,negative,controls_ui,false_positive,bugs;crashes;save_progress,bugs;controls_ui;crashes;trust_hype,,"After the recent NEXT update, which severely disrupted older saved games by reverting the player to a newbie-like status and deleted all bases, the number of bugs in this title has proliferated. It is rife with broken missions, random item disappearances, and even basic UI problems. In the past two weeks, the game has also begun crashing to desktop -- while this is rare, it does leave progress un-saved. The new weekly content (which now isn't being delivered consistently) interferes with normal game progression.
+
+At this point, I'm frustrated to the point of quitting, because new bugs are being introduced with each patch while existing bugs remain un-fixed. If you're thinking about playing -- better give it another few months to bake. It's better than the big lie of initial launch, but it's still unacceptably buggy by any reasonable standard."
+L130,english,negative,trust_hype,false_positive,bugs;crashes;save_progress,bugs;controls_ui;crashes;trust_hype,,"After the recent NEXT update, which severely disrupted older saved games by reverting the player to a newbie-like status and deleted all bases, the number of bugs in this title has proliferated. It is rife with broken missions, random item disappearances, and even basic UI problems. In the past two weeks, the game has also begun crashing to desktop -- while this is rare, it does leave progress un-saved. The new weekly content (which now isn't being delivered consistently) interferes with normal game progression.
+
+At this point, I'm frustrated to the point of quitting, because new bugs are being introduced with each patch while existing bugs remain un-fixed. If you're thinking about playing -- better give it another few months to bake. It's better than the big lie of initial launch, but it's still unacceptably buggy by any reasonable standard."
+L130,english,negative,save_progress,false_negative,bugs;crashes;save_progress,bugs;controls_ui;crashes;trust_hype,,"After the recent NEXT update, which severely disrupted older saved games by reverting the player to a newbie-like status and deleted all bases, the number of bugs in this title has proliferated. It is rife with broken missions, random item disappearances, and even basic UI problems. In the past two weeks, the game has also begun crashing to desktop -- while this is rare, it does leave progress un-saved. The new weekly content (which now isn't being delivered consistently) interferes with normal game progression.
+
+At this point, I'm frustrated to the point of quitting, because new bugs are being introduced with each patch while existing bugs remain un-fixed. If you're thinking about playing -- better give it another few months to bake. It's better than the big lie of initial launch, but it's still unacceptably buggy by any reasonable standard."
+L132,english,negative,content_depth,false_negative,content_depth,,,No Mans Fun
+L134,english,negative,trust_hype,false_positive,,trust_hype,,"Thanks to Hello games, this would be the last pre-order title I ever buy.
+While they may be good intended, and with benifit of doubt.
+
+This burnt me hard."
+L135,english,negative,survival_onboarding,false_positive,bugs;price_value,bugs;price_value;survival_onboarding,,"mp added wow gj, still tons of bugs, unplayable game. sometimes can lose all progres sometimes when u start custom missions u just die, cant repair frigates. receive random damage and more and more of similar bugs. 60 $ for sutch game not worth"
+L140,schinese,negative,content_depth,false_negative,content_depth;controls_ui,controls_ui,,体验总是很古怪，主线不清晰。各种操作和飞行、穿越等系统如隔靴挠痒，不舒服。
+L141,english,negative,grind,false_positive,content_depth,grind;price_value,,"It's still poorly balanced, tedious gameplay. Don't be fooled by the more positive recent reviews, it still isn't fun to play.
+
+A word of warning, if you purchased this game once and returned it (for being un-fun) steam counts your first-play playtime toward your refund counter."
+L141,english,negative,price_value,false_positive,content_depth,grind;price_value,,"It's still poorly balanced, tedious gameplay. Don't be fooled by the more positive recent reviews, it still isn't fun to play.
+
+A word of warning, if you purchased this game once and returned it (for being un-fun) steam counts your first-play playtime toward your refund counter."
+L141,english,negative,content_depth,false_negative,content_depth,grind;price_value,,"It's still poorly balanced, tedious gameplay. Don't be fooled by the more positive recent reviews, it still isn't fun to play.
+
+A word of warning, if you purchased this game once and returned it (for being un-fun) steam counts your first-play playtime toward your refund counter."
+L142,english,positive,combat,false_positive,,combat;trust_hype,,"I had a lot of fun in this game until now. I didn't know the game until now, don't know what problem it had or what they promised. But the game right now it is fun and awesome.
+No micro transaction, free updates and a lot to do in game.
+
+Edit: I am back after some more h in game and the game it is fantastic. I am rly glad that i didn't look at the negative review and bought the game( even if i was a little sceptic at first ). You can build a base, make exocraft to explore faster, have a ship, have a freaking freighter. You can do quests, or trades or explore or be a pirate or hunt pirates. And there is the main quest too. For a sandbox it is awesome, it is not too easy but not too hard to understand, everything consume fuel, you suit, ship etc so you need to plan a little ahead. All i can say its that it is an AWESOME game !
+
+Edit: If i liked the game before Next update, now i just LOVE it ! They did a lot of improvements, and i mean a lot, it almost feel like a different game. 10/10 !"
+L142,english,positive,trust_hype,false_positive,,combat;trust_hype,,"I had a lot of fun in this game until now. I didn't know the game until now, don't know what problem it had or what they promised. But the game right now it is fun and awesome.
+No micro transaction, free updates and a lot to do in game.
+
+Edit: I am back after some more h in game and the game it is fantastic. I am rly glad that i didn't look at the negative review and bought the game( even if i was a little sceptic at first ). You can build a base, make exocraft to explore faster, have a ship, have a freaking freighter. You can do quests, or trades or explore or be a pirate or hunt pirates. And there is the main quest too. For a sandbox it is awesome, it is not too easy but not too hard to understand, everything consume fuel, you suit, ship etc so you need to plan a little ahead. All i can say its that it is an AWESOME game !
+
+Edit: If i liked the game before Next update, now i just LOVE it ! They did a lot of improvements, and i mean a lot, it almost feel like a different game. 10/10 !"
+L143,english,negative,multiplayer,false_positive,bugs;price_value,bugs;multiplayer;price_value,,"You had like what? 3 years to try to fix this game? 
+Nice that it has multiplayer now but it is buggy as hell. 
+I have reverted back to the ""warp to new system"" quest 2 times while playing with friends, forcing me to go on a 8 hour long search for warp drive fuel. 
+Another friend found a new ship, landed it and it promptly disappeared. 
+There are countell other annoying bugs. 
+This game isnt even worth the sale price of $30..."
+L148,schinese,negative,crashes,false_negative,bugs;crashes;save_progress,bugs;save_progress,,"游戏全是BUG,完全不推荐买，任务全是BUG，动不动就卡了，卡了整个存档就废了因为后面造东西的图纸就是靠任务给的，没了还玩啥？游戏是个好游西，买游戏送一堆BUG很不错，辛辛苦苦玩的存档随便卡个任务就废了，特别是造终端的一系列任务，动不动就给你卡住呵呵呵，我玩了五个存档不是这个任务BUG就是那个BUG呵呵呵了"
+L150,english,positive,price_value,false_positive,,price_value,,"I waited to buy the game until it was on sale and had some updates. I don't know what it was like at release, but now it's definitely worth playing."
+L151,english,negative,multiplayer,false_positive,content_depth;grind;survival_onboarding,content_depth;multiplayer;survival_onboarding,,"Visually this game is amazing. The tutorial is very confusing and annoying so if you don't know what to do you'll die very easily. Once you finish the tutorial the main ""campaign"" is also kinda vague. Many different side quest pop up and they're all very scattered. You aren't allowed access to pve until around 9 hours into the game. Ship mechanics also get annoying and if you run out of plutonium for your ship and is on a planet with low plutonium it takes too long to get some. I wish I could be doing pointless side missions with friends."
+L151,english,negative,grind,false_negative,content_depth;grind;survival_onboarding,content_depth;multiplayer;survival_onboarding,,"Visually this game is amazing. The tutorial is very confusing and annoying so if you don't know what to do you'll die very easily. Once you finish the tutorial the main ""campaign"" is also kinda vague. Many different side quest pop up and they're all very scattered. You aren't allowed access to pve until around 9 hours into the game. Ship mechanics also get annoying and if you run out of plutonium for your ship and is on a planet with low plutonium it takes too long to get some. I wish I could be doing pointless side missions with friends."
+L152,english,negative,trust_hype,false_positive,combat;content_depth;grind;price_value,combat;content_depth;grind;price_value;trust_hype,,"No Mans Sky is a massive case of ""vast as an ocean, shallow as a puddle"". The core gameplay loop of gathering resources to build more stuff to gather more resources gets extremely repetative because the systems of the game are very shallow. There is very little depth to anything. 
+
+Even without considering the repetative gameplay loop and just focusing on discovery and enjoying the worlds: The automatically generated worlds are actually very bland. Once you've seen a handful, you quickly start to realize the planets are just sort of recolorings and slight tweaks of the same thing. 
+
+The enemies (Sentinels) are profoundly annoying and more of a nuisance than dangerous. The animal life is lifeless and has terrible AI, and predators are - again - not dangerous. The rest of the enviromnents are barren wastelands. The points-of-interests on planets are the same 5-10 things quite literally copy and pasted over and over again, and it's like that on every single planet you go to. 
+
+There's talk of the NEXT update finally delivering on the experience you might expect from this. The same thing was said about the last update, and there's no reason to beieve the game will be significantly improved. This is likely my most significant example of buyers remorse.
+
+No reason this should still be $60, and by no means should you pay it. The game has not been significantly improved as others may make it seem. Hello Games may seem like they've improved it - and they have added to the game - but it's still simply not nearly enough. They are hoping that you, as a consumer, will be just curious enough to try it out because it might not be as bad as everyone made it seem because the visuals look pretty and the concept is cool."
+L155,english,negative,price_value,false_positive,,price_value,,"Refunded it when it came out because it was bad, now it's still bad,"
+L157,schinese,positive,bugs,false_positive,controls_ui,bugs,,求求你赶紧把输入法的BUG给修复了吧！
+L157,schinese,positive,controls_ui,false_negative,controls_ui,bugs,,求求你赶紧把输入法的BUG给修复了吧！
+L161,english,negative,multiplayer,false_positive,content_depth;grind;performance,content_depth;grind;multiplayer;performance;price_value;survival_onboarding,,"I bought this game when it first released maybe around 2 years ago but it was poorly optimized at the time so I had to refund it.
+
+Seeing the recently reviews and hearing good stuff about the new update, I decided to take advantage of the fact that the game is on 50% sale and give it another try.
+
+Sadly, the game disappointed me yet again. Firstly, it is still not yet optimized - I have a GTX1070  with 32GB RAM and other high end PC parts, yet the game constantly stutters and has massive fps drops. I checked with a few friends who got the game and 2 of them confirmed to have the same issues and all 3 of us ended up refunding the game yet again. 
+
+However, the fps issue was not the main reason to refund the game. The gameplay is extremely boring and this is just my opinion. It sucks that you need to keep mining for resources and repairing your kit pretty much every few mins in order to survive coz of the radiation. What if I just wanna explore the world and see what's around? 
+
+Maybe I'm just too impatient but I had high hopes for this game and its a definite no for me in the end."
+L161,english,negative,price_value,false_positive,content_depth;grind;performance,content_depth;grind;multiplayer;performance;price_value;survival_onboarding,,"I bought this game when it first released maybe around 2 years ago but it was poorly optimized at the time so I had to refund it.
+
+Seeing the recently reviews and hearing good stuff about the new update, I decided to take advantage of the fact that the game is on 50% sale and give it another try.
+
+Sadly, the game disappointed me yet again. Firstly, it is still not yet optimized - I have a GTX1070  with 32GB RAM and other high end PC parts, yet the game constantly stutters and has massive fps drops. I checked with a few friends who got the game and 2 of them confirmed to have the same issues and all 3 of us ended up refunding the game yet again. 
+
+However, the fps issue was not the main reason to refund the game. The gameplay is extremely boring and this is just my opinion. It sucks that you need to keep mining for resources and repairing your kit pretty much every few mins in order to survive coz of the radiation. What if I just wanna explore the world and see what's around? 
+
+Maybe I'm just too impatient but I had high hopes for this game and its a definite no for me in the end."
+L161,english,negative,survival_onboarding,false_positive,content_depth;grind;performance,content_depth;grind;multiplayer;performance;price_value;survival_onboarding,,"I bought this game when it first released maybe around 2 years ago but it was poorly optimized at the time so I had to refund it.
+
+Seeing the recently reviews and hearing good stuff about the new update, I decided to take advantage of the fact that the game is on 50% sale and give it another try.
+
+Sadly, the game disappointed me yet again. Firstly, it is still not yet optimized - I have a GTX1070  with 32GB RAM and other high end PC parts, yet the game constantly stutters and has massive fps drops. I checked with a few friends who got the game and 2 of them confirmed to have the same issues and all 3 of us ended up refunding the game yet again. 
+
+However, the fps issue was not the main reason to refund the game. The gameplay is extremely boring and this is just my opinion. It sucks that you need to keep mining for resources and repairing your kit pretty much every few mins in order to survive coz of the radiation. What if I just wanna explore the world and see what's around? 
+
+Maybe I'm just too impatient but I had high hopes for this game and its a definite no for me in the end."
+L167,english,positive,price_value,false_positive,,price_value;trust_hype,,"It's literally not the horrible game we got at launch anymore. It's grown into something more and more overtime and with the NEXT Update, basically everything that was promised is finally here. 
+
+This is one of the greatest comebacks of gaming and even though I used to initially want to refund this game, I'm glad I didn't because finally I think this game has become worth my money.
+
+I will continue to support HG as long as they continue to support NMS. I can also finally say that and not feel ashamed about it."
+L167,english,positive,trust_hype,false_positive,,price_value;trust_hype,,"It's literally not the horrible game we got at launch anymore. It's grown into something more and more overtime and with the NEXT Update, basically everything that was promised is finally here. 
+
+This is one of the greatest comebacks of gaming and even though I used to initially want to refund this game, I'm glad I didn't because finally I think this game has become worth my money.
+
+I will continue to support HG as long as they continue to support NMS. I can also finally say that and not feel ashamed about it."
+L168,english,negative,multiplayer,false_positive,price_value,multiplayer;price_value,,This game is not worth the price of an acutal $60 game. And the fact that the company behind this feel that this game is still worth buying at this price is crazy. I could only recommend this game if it was $20 or less.Not worth wasting to much of hard earned money.Look at the online review for this game and you'll see why.
+L169,english,negative,multiplayer,false_positive,save_progress,multiplayer,,I was one of the few people out there who couldn't care less about multiplayer and was actually enjoying the game the way it was. Then they released the NEXT update and it blew away my saved game and all my progress.. cheers devs.. Not recommending this game after losing literally months of gameplay.
+L169,english,negative,save_progress,false_negative,save_progress,multiplayer,,I was one of the few people out there who couldn't care less about multiplayer and was actually enjoying the game the way it was. Then they released the NEXT update and it blew away my saved game and all my progress.. cheers devs.. Not recommending this game after losing literally months of gameplay.
+L172,english,negative,crashes,false_positive,trust_hype,crashes,,"I was one of the pre-order idiots. 
+The game was an absolute car crash in terms of what was advertised vs what was delivered.
+Even after so many updates, It's still not something I'm interested in any more."
+L172,english,negative,trust_hype,false_negative,trust_hype,crashes,,"I was one of the pre-order idiots. 
+The game was an absolute car crash in terms of what was advertised vs what was delivered.
+Even after so many updates, It's still not something I'm interested in any more."
+L177,schinese,positive,trust_hype,false_positive,,trust_hype,,从当初预购后的失望透顶，到今天的惊喜之作，着实体现了制作组的弥补之心。想当初应该是牛吹大了，好在经过了两年时间，制作组将整个游戏重制了一遍，逐步加入了当初宣传的那些内容，这之间肯定经历了重重困难。不过还是非常看好这个制作组的，因为确实对玩家的抱怨做出了实打实的回应。希望能推出越来越好的游戏。
+L178,english,negative,price_value,false_positive,survival_onboarding,price_value;survival_onboarding,,"Half the tutorial mechanics aren't explained at all, and Google tends to return results from old versions of the game. Not at all worth the frustration."
+L179,english,negative,content_depth,false_negative,content_depth,,,"I am here, after 40 hours of trying to find SOME enjoyment in No Man's Sky, to confirm for you that it is a joyless chore-trap. Take everything you dislike about MMOs and procedural generation and craft it into a single-player experience that is actively hostile to the players enjoyment, and you have NMS. No amount of expectation-setting or modding can change this. I made this sacrifice so you don't have to."
+L180,english,negative,price_value,false_positive,performance,price_value,,Why it is not support for 21:9 screen? I need to refund
+L180,english,negative,performance,false_negative,performance,price_value,,Why it is not support for 21:9 screen? I need to refund
+L181,schinese,negative,trust_hype,false_positive,,trust_hype,,时隔多年，又想骗我去翻垃圾堆？
+L182,english,positive,multiplayer,false_positive,content_depth,multiplayer;price_value,,"Put in many hours at release and truly enjoyed the base game... but eventually felt like it had run out of content. With the release of NEXT, NMS appears to be realizing the original dream of the game. Deeper gameplay + multiplayer. Always felt like I got my money's worth out of the original release, so kudos to this development team to bring the dream to fruition."
+L182,english,positive,price_value,false_positive,content_depth,multiplayer;price_value,,"Put in many hours at release and truly enjoyed the base game... but eventually felt like it had run out of content. With the release of NEXT, NMS appears to be realizing the original dream of the game. Deeper gameplay + multiplayer. Always felt like I got my money's worth out of the original release, so kudos to this development team to bring the dream to fruition."
+L182,english,positive,content_depth,false_negative,content_depth,multiplayer;price_value,,"Put in many hours at release and truly enjoyed the base game... but eventually felt like it had run out of content. With the release of NEXT, NMS appears to be realizing the original dream of the game. Deeper gameplay + multiplayer. Always felt like I got my money's worth out of the original release, so kudos to this development team to bring the dream to fruition."
+L187,schinese,positive,multiplayer,false_positive,,multiplayer,,联机要来了 给个好评吧
+L188,english,positive,multiplayer,false_positive,grind,grind;multiplayer,,"If you don't like grinds DO NOT GET THIS GAME. If you like exploration with or without friends you might be interested. Deffinetly better with friends because you can gather resources alot quicker but its a good game, lots to do and great to just ""switch off"" your brain to"
+L191,english,negative,controls_ui,false_positive,bugs;multiplayer,bugs;controls_ui;multiplayer;trust_hype,,"At first the game is amazing, beautiful graphics, infinite possibilities, great UI and overall playability.
+
+25 hours in you will start noticing bugs like floating buildings so high into the air you can't reach them.
+
+30 hours in and the freighter you got at the start of the game begins bugging out your missions because it counts your freighter as a base but you need to do your mission at your planetary base due to certain items that you can't place down in a freighter but the game won't let you.
+
+35 hours in game and the base you built becomes useless because your buildings are underground and the game decided to fill the hole.  (Opened building door and entire building is now filled with soil)
+
+60 hours in and you realize that the friends you are playing with can't interact with the stuff in the cool base you all built together so you have to figure the radius of land that your base claims when established so that you can triangulate the cluster of bases you will have to build and have your land overlapping so that all of your stuff can be together.
+
+70 hours in and you find out that the main storyline is bugged so that you cannot complete missions due to having the mission but the objective area does not exist.
+
+Don't take my word for it, Google is your friend.  This game is riddled with bugs, my friends and I have spent more time working around the issues than playing the game.  Granted the multiplayer aspect is new but to me it feels like Hello games needed multiplayer that they coded a tiny part of it into the game and is now playing catch up.
+
+The company is releasing a lot of fixes very often so maybe they will make it right...but as of now I have to say no."
+L191,english,negative,trust_hype,false_positive,bugs;multiplayer,bugs;controls_ui;multiplayer;trust_hype,,"At first the game is amazing, beautiful graphics, infinite possibilities, great UI and overall playability.
+
+25 hours in you will start noticing bugs like floating buildings so high into the air you can't reach them.
+
+30 hours in and the freighter you got at the start of the game begins bugging out your missions because it counts your freighter as a base but you need to do your mission at your planetary base due to certain items that you can't place down in a freighter but the game won't let you.
+
+35 hours in game and the base you built becomes useless because your buildings are underground and the game decided to fill the hole.  (Opened building door and entire building is now filled with soil)
+
+60 hours in and you realize that the friends you are playing with can't interact with the stuff in the cool base you all built together so you have to figure the radius of land that your base claims when established so that you can triangulate the cluster of bases you will have to build and have your land overlapping so that all of your stuff can be together.
+
+70 hours in and you find out that the main storyline is bugged so that you cannot complete missions due to having the mission but the objective area does not exist.
+
+Don't take my word for it, Google is your friend.  This game is riddled with bugs, my friends and I have spent more time working around the issues than playing the game.  Granted the multiplayer aspect is new but to me it feels like Hello games needed multiplayer that they coded a tiny part of it into the game and is now playing catch up.
+
+The company is releasing a lot of fixes very often so maybe they will make it right...but as of now I have to say no."
+L192,english,negative,content_depth,false_positive,,content_depth,,Just. So. Boring.
+L195,english,negative,grind,false_positive,content_depth;price_value,grind;price_value,,"All New polish of the same tedious rubbish - BTW, you can pick up 10 litres of paint from any hardware store with a brush for say a fifth of the cost. Apply one coat at a time to nearest wall and watch it dry, enjoy!"
+L195,english,negative,content_depth,false_negative,content_depth;price_value,grind;price_value,,"All New polish of the same tedious rubbish - BTW, you can pick up 10 litres of paint from any hardware store with a brush for say a fifth of the cost. Apply one coat at a time to nearest wall and watch it dry, enjoy!"
+L196,english,positive,combat,false_positive,content_depth;performance;price_value,combat;content_depth;controls_ui;grind;performance;price_value;survival_onboarding;trust_hype,,"Everyone knows how this game was hyped by the developers and what was really there at launch. There's a billion reviews on here already about that period, so I'm not going to go there. I'll review the game as-is, today.
+
+The good:
+
+- Massive universe to explore
+- Interesting storyline that explains all the mechanics
+- Lots of different ships
+- Interesting upgrades for ship, weapon (multitool) and exosuit
+- Base building with specialists in it for more missions
+- Buying your own freighter
+- Driving around world as opposed to walking
+- Creative mode for when you think there's too much grinding
+- Survival mode for when you think there's not enough grinding
+- Flying mechanics with a controller are great
+
+The bad:
+
+- AA is blurry as hell
+- Performance difference between high and ultra is insane, and you can't tell the difference because of the blurry AA
+- DSR not properly supported
+- Massive universe, but shallow
+- Grindy, especially if you want to upgrade ships or buy a freighter
+- Still full price
+- Flying mechanics with mouse/keyboard are not so great
+- No way to turn off ugly filters (bu there's mods for that)
+
+All in all, I think this game turned out really well and I'm glad that Hello Games is still bringing out these massive updates, despite fairly low player counts. Please bring back SSAA and give us a rendering resolution slider."
+L196,english,positive,controls_ui,false_positive,content_depth;performance;price_value,combat;content_depth;controls_ui;grind;performance;price_value;survival_onboarding;trust_hype,,"Everyone knows how this game was hyped by the developers and what was really there at launch. There's a billion reviews on here already about that period, so I'm not going to go there. I'll review the game as-is, today.
+
+The good:
+
+- Massive universe to explore
+- Interesting storyline that explains all the mechanics
+- Lots of different ships
+- Interesting upgrades for ship, weapon (multitool) and exosuit
+- Base building with specialists in it for more missions
+- Buying your own freighter
+- Driving around world as opposed to walking
+- Creative mode for when you think there's too much grinding
+- Survival mode for when you think there's not enough grinding
+- Flying mechanics with a controller are great
+
+The bad:
+
+- AA is blurry as hell
+- Performance difference between high and ultra is insane, and you can't tell the difference because of the blurry AA
+- DSR not properly supported
+- Massive universe, but shallow
+- Grindy, especially if you want to upgrade ships or buy a freighter
+- Still full price
+- Flying mechanics with mouse/keyboard are not so great
+- No way to turn off ugly filters (bu there's mods for that)
+
+All in all, I think this game turned out really well and I'm glad that Hello Games is still bringing out these massive updates, despite fairly low player counts. Please bring back SSAA and give us a rendering resolution slider."
+L196,english,positive,grind,false_positive,content_depth;performance;price_value,combat;content_depth;controls_ui;grind;performance;price_value;survival_onboarding;trust_hype,,"Everyone knows how this game was hyped by the developers and what was really there at launch. There's a billion reviews on here already about that period, so I'm not going to go there. I'll review the game as-is, today.
+
+The good:
+
+- Massive universe to explore
+- Interesting storyline that explains all the mechanics
+- Lots of different ships
+- Interesting upgrades for ship, weapon (multitool) and exosuit
+- Base building with specialists in it for more missions
+- Buying your own freighter
+- Driving around world as opposed to walking
+- Creative mode for when you think there's too much grinding
+- Survival mode for when you think there's not enough grinding
+- Flying mechanics with a controller are great
+
+The bad:
+
+- AA is blurry as hell
+- Performance difference between high and ultra is insane, and you can't tell the difference because of the blurry AA
+- DSR not properly supported
+- Massive universe, but shallow
+- Grindy, especially if you want to upgrade ships or buy a freighter
+- Still full price
+- Flying mechanics with mouse/keyboard are not so great
+- No way to turn off ugly filters (bu there's mods for that)
+
+All in all, I think this game turned out really well and I'm glad that Hello Games is still bringing out these massive updates, despite fairly low player counts. Please bring back SSAA and give us a rendering resolution slider."
+L196,english,positive,survival_onboarding,false_positive,content_depth;performance;price_value,combat;content_depth;controls_ui;grind;performance;price_value;survival_onboarding;trust_hype,,"Everyone knows how this game was hyped by the developers and what was really there at launch. There's a billion reviews on here already about that period, so I'm not going to go there. I'll review the game as-is, today.
+
+The good:
+
+- Massive universe to explore
+- Interesting storyline that explains all the mechanics
+- Lots of different ships
+- Interesting upgrades for ship, weapon (multitool) and exosuit
+- Base building with specialists in it for more missions
+- Buying your own freighter
+- Driving around world as opposed to walking
+- Creative mode for when you think there's too much grinding
+- Survival mode for when you think there's not enough grinding
+- Flying mechanics with a controller are great
+
+The bad:
+
+- AA is blurry as hell
+- Performance difference between high and ultra is insane, and you can't tell the difference because of the blurry AA
+- DSR not properly supported
+- Massive universe, but shallow
+- Grindy, especially if you want to upgrade ships or buy a freighter
+- Still full price
+- Flying mechanics with mouse/keyboard are not so great
+- No way to turn off ugly filters (bu there's mods for that)
+
+All in all, I think this game turned out really well and I'm glad that Hello Games is still bringing out these massive updates, despite fairly low player counts. Please bring back SSAA and give us a rendering resolution slider."
+L196,english,positive,trust_hype,false_positive,content_depth;performance;price_value,combat;content_depth;controls_ui;grind;performance;price_value;survival_onboarding;trust_hype,,"Everyone knows how this game was hyped by the developers and what was really there at launch. There's a billion reviews on here already about that period, so I'm not going to go there. I'll review the game as-is, today.
+
+The good:
+
+- Massive universe to explore
+- Interesting storyline that explains all the mechanics
+- Lots of different ships
+- Interesting upgrades for ship, weapon (multitool) and exosuit
+- Base building with specialists in it for more missions
+- Buying your own freighter
+- Driving around world as opposed to walking
+- Creative mode for when you think there's too much grinding
+- Survival mode for when you think there's not enough grinding
+- Flying mechanics with a controller are great
+
+The bad:
+
+- AA is blurry as hell
+- Performance difference between high and ultra is insane, and you can't tell the difference because of the blurry AA
+- DSR not properly supported
+- Massive universe, but shallow
+- Grindy, especially if you want to upgrade ships or buy a freighter
+- Still full price
+- Flying mechanics with mouse/keyboard are not so great
+- No way to turn off ugly filters (bu there's mods for that)
+
+All in all, I think this game turned out really well and I'm glad that Hello Games is still bringing out these massive updates, despite fairly low player counts. Please bring back SSAA and give us a rendering resolution slider."
+L197,english,positive,multiplayer,false_positive,price_value;trust_hype,multiplayer;price_value;trust_hype,,"Hello Games hyped up a game in 2016 that made it seem like we'd all finally be getting a game that lets us explore amongst the stars with our friends and be able to have amazing in space dog fights. They obviously fell short. While I don't necessarily agree with how high the price is now, it does make up for the fact that they've cranking out massive updates over the past couple years.
+
+This is a developer that doesn't abandon their craft when they know it can be improved. 
+
+Thank you Hello Games for your continued effort to make something amazing."
+L199,english,negative,performance,false_positive,bugs;crashes;multiplayer;price_value;trust_hype,bugs;crashes;multiplayer;performance;price_value;survival_onboarding;trust_hype,,"If I could sum this game up in one word it would be ""premature"".
+
+First off, as the header suggests, this game was not finished at launch and is still not finished as of the NEXT update which was supposed to be this game's saving light. Unfortunatly the community of this high potential game have been dissapointed time and time again by Hello Games, the developers. The base game was as many people know promised to have full multiplayer support with near infinite possibilities of worlds to discover and colonise. All of that fell apart at the launch of the game where some of these features were withdrawn from the game and some where just never implemented which left too many members of the community stranded with a game they could not refund due to the exceedingly long introduction when the game first came out and was not what they were expecting from the features advertised prior to the game's release.
+
+Now, the NEXT update, again another premature release from Hello Games which was a definate improvement over any of the other updates released just from the sheer amount of content and changed added to the game. However the update also left alot to be desired, this could be the lack of optimisations made for lower end clients and even high end PCs and can also be the amount of bugs and issues not accounted for when transittioning from single to multiplayer. Like issues when your friend dissconnects inside of your freighter and you move it, they rejoin and just die because they haven't moved with the ship. I think I speak for alot of people when I say that this update was supposed to deliver alot more of a streamlined experience in playing the game with friends without all the unneccisary bugs that came with it. Hello Games were clearly not ready to release this update and many other minor releases when they did as the present issues could have been avoided quite easily if they had just done more bug testing for issues that link the singleplayer and multiplayer side of No Man's Sky. On the other hand the content that was released in this update works great and still looks as beautiful as ever dispite the still ever-repeating planet features and looks. (This was also supposed to be improved on in the NEXT update.) 
+
+As of right now, I cannot recommend this game just beacuse of the amount of issues multiplayer has in it, however if you want a single player experience for whatever reason then I do recomend this game because the majority of the singleplayer bug, issues and features have accutally been improved with the exception of optimisation.
+
+Finally I feel really bad for you if like me you preordered the game for like £45.00 and still haven't had a product worth £20.00.
+
+Full list of issues I have found within the first day since NEXT release alone:
+list]
+    [*]Friends die when a freighter is moved when they are dissconnected inside of it.
+    [*]Random crashes, which I don't think are a huge issues normally, cause not only setbacks but can sometimes cause players to randomly lose entire inventories for no reason.
+    [*]Stuctures placed can sometimes not update for all players at the same time, for example one player places a doorframe, it doesn't update for the other player and you can walk through but they can't.
+[*]
+[/list]"
+L199,english,negative,survival_onboarding,false_positive,bugs;crashes;multiplayer;price_value;trust_hype,bugs;crashes;multiplayer;performance;price_value;survival_onboarding;trust_hype,,"If I could sum this game up in one word it would be ""premature"".
+
+First off, as the header suggests, this game was not finished at launch and is still not finished as of the NEXT update which was supposed to be this game's saving light. Unfortunatly the community of this high potential game have been dissapointed time and time again by Hello Games, the developers. The base game was as many people know promised to have full multiplayer support with near infinite possibilities of worlds to discover and colonise. All of that fell apart at the launch of the game where some of these features were withdrawn from the game and some where just never implemented which left too many members of the community stranded with a game they could not refund due to the exceedingly long introduction when the game first came out and was not what they were expecting from the features advertised prior to the game's release.
+
+Now, the NEXT update, again another premature release from Hello Games which was a definate improvement over any of the other updates released just from the sheer amount of content and changed added to the game. However the update also left alot to be desired, this could be the lack of optimisations made for lower end clients and even high end PCs and can also be the amount of bugs and issues not accounted for when transittioning from single to multiplayer. Like issues when your friend dissconnects inside of your freighter and you move it, they rejoin and just die because they haven't moved with the ship. I think I speak for alot of people when I say that this update was supposed to deliver alot more of a streamlined experience in playing the game with friends without all the unneccisary bugs that came with it. Hello Games were clearly not ready to release this update and many other minor releases when they did as the present issues could have been avoided quite easily if they had just done more bug testing for issues that link the singleplayer and multiplayer side of No Man's Sky. On the other hand the content that was released in this update works great and still looks as beautiful as ever dispite the still ever-repeating planet features and looks. (This was also supposed to be improved on in the NEXT update.) 
+
+As of right now, I cannot recommend this game just beacuse of the amount of issues multiplayer has in it, however if you want a single player experience for whatever reason then I do recomend this game because the majority of the singleplayer bug, issues and features have accutally been improved with the exception of optimisation.
+
+Finally I feel really bad for you if like me you preordered the game for like £45.00 and still haven't had a product worth £20.00.
+
+Full list of issues I have found within the first day since NEXT release alone:
+list]
+    [*]Friends die when a freighter is moved when they are dissconnected inside of it.
+    [*]Random crashes, which I don't think are a huge issues normally, cause not only setbacks but can sometimes cause players to randomly lose entire inventories for no reason.
+    [*]Stuctures placed can sometimes not update for all players at the same time, for example one player places a doorframe, it doesn't update for the other player and you can walk through but they can't.
+[*]
+[/list]"
