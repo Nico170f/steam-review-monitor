@@ -525,7 +525,7 @@ L191,43969141,after_english_negative,1341,26.82,after,2018-08-06,english,negativ
 Don't take my word for it, Google is your friend.  This game is riddled with bugs, my friends and I have spent more time working around the issues than playing the game.  Granted the multiplayer aspect is new but to me it feels like Hello games needed multiplayer that they coded a tiny part of it into the game and is now playing catch up.
 
 The company is releasing a lot of fixes very often so maybe they will make it right...but as of now I have to say no.",yes,bugs;multiplayer,Casper,
-L192,43833663,after_english_negative,1341,26.82,after,2018-07-30,english,negative,3,1,1.2,False,True,Just. So. Boring.,no,,Casper,
+L192,43833663,after_english_negative,1341,26.82,after,2018-07-30,english,negative,3,1,1.2,False,True,Just. So. Boring.,yes,content_depth,Casper,relabeled after agreement check: boring is content_depth in TOPICS.md
 L193,43898826,after_english_positive,7816,244.25,after,2018-08-02,english,positive,1,0,19.5,False,False,Great game now. This has been patched more than Adrian Carton de Wiart.,no,,Casper,
 L194,44896520,after_other_positive,3082,616.4,after,2018-09-23,french,positive,0,0,43.3,True,False,le plus beau comeback de l'histoire du jeu video. chapeau pour le travail realisé ces 7 dernieres années,no,,Casper,
 L195,43979379,after_english_negative,1341,26.82,after,2018-08-07,english,negative,1,0,89.3,True,False,"All New polish of the same tedious rubbish - BTW, you can pick up 10 litres of paint from any hardware store with a brush for say a fifth of the cost. Apply one coat at a time to nearest wall and watch it dry, enjoy!",yes,content_depth;price_value,Casper,
