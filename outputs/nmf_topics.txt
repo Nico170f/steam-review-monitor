@@ -1,0 +1,21 @@
+3930 English negative reviews of 40+ characters, all five windows
+by window: {'next': 1253, 'foundation': 1219, 'beyond': 806, 'atlas_rises': 354, 'expeditions': 298}
+
+ 0 ( 457 reviews)  planet, space, just, ship, base, planets, time, resources, things, inventory, need, building, make, way
+ 1 (  99 reviews)  buy, buy game, don, don buy, dont buy, game buy, dont, game don, instead, unless, garbage, lie, game wait, launch
+ 2 ( 320 reviews)  bugs, save, breaking, game breaking, bug, years, breaking bugs, progress, crashes, buggy, fix, broken, quest, hours
+ 3 ( 179 reviews)  sky, man, man sky, mans, mans sky, sky game, worst, mistake, thats, review, h1, sky really, recommend, far
+ 4 ( 280 reviews)  play, screen, loading, settings, play game, load, pc, fps, minutes, crashes, run, shaders, graphics, unplayable
+ 5 ( 113 reviews)  10, 10 10, 10 hours, hours, game 10, minutes, 10 minutes, grind, fps, gameplay, worth 10, fuck, lied, 10 game
+ 6 ( 113 reviews)  vr, vr game, bought, controls, play vr, game vr, experience, index, right, support, mode, control, controllers, hud
+ 7 ( 193 reviews)  money, waste, waste money, time, waste time, money game, time money, wish, don waste, want money, dont waste, total, want, dont
+ 8 ( 263 reviews)  update, new, new update, update game, launch, game update, unplayable, latest update, latest, fix, broken, foundation, foundation update, try
+ 9 ( 232 reviews)  worth, 60, price, sale, worth 60, game worth, early, 20, access, early access, bucks, years, content, wait
+10 ( 262 reviews)  refund, played, hours, steam, got, worst, bought, ve, worst game, ve played, bought game, got refund, time, playing
+11 ( 188 reviews)  boring, repetitive, gets, game boring, boring game, gets boring, repetitive boring, updates, gameplay, boring repetitive, really, hour, fast, grinding
+12 ( 280 reviews)  like, feels, just, feels like, really, like game, feel, game like, feel like, wanted, don, runs like, looks, runs
+13 ( 275 reviews)  fun, game fun, just, fun game, hours, game just, playing, hour, gameplay, pretty, play, ve, actually, fun play
+14 ( 114 reviews)  award, nominated, biggest, steam, lie, nominated game, nominate, awards, steam awards, eye, disappointment, 2016, lies, disappointing
+15 ( 138 reviews)  shit, fucking, piece, piece shit, shit game, fuck, garbage, trash, doing, buying, scam, dont, steam, years
+16 ( 208 reviews)  bad, hype, bad game, game bad, good, just, know, just bad, ui, really bad, refunded, controls, garbage, really
+17 ( 216 reviews)  games, hello, hello games, people, sean, murray, lied, game hello, death, sean murray, let, company, thanks, pre
