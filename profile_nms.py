@@ -28,7 +28,7 @@ def neg_share(d):
 
 def profile(u):
     raw = Path(f"data/raw/nms_reviews_{u.update.lower().replace(' ', '_')}.jsonl.gz")
-    df = pd.read_json(raw, lines=True, compression="gzip")
+    df = pd.read_json(raw, lines=True, compression="gzip", convert_dates=False, keep_default_dates=False)
     df["created"] = pd.to_datetime(df["timestamp_created"], unit="s", utc=True)
     df["negative"] = ~df["voted_up"].astype(bool)
     df["after"] = df["created"] >= pd.Timestamp(u.date, tz="UTC")
@@ -77,7 +77,12 @@ def profile(u):
     return out
 
 
-result = [profile(u) for u in UPDATES.itertuples()]
+def raw_path(u):
+    return Path(f"data/raw/nms_reviews_{u.update.lower().replace(' ', '_')}_meta.json")
+
+
+# The meta file is written last, so a window without one is still being pulled.
+result = [profile(u) for u in UPDATES.itertuples() if raw_path(u).exists()]
 Path("outputs").mkdir(exist_ok=True)
 Path("outputs/nms_profile.json").write_text(json.dumps(result, indent=1))
 print(json.dumps(result, indent=1))
