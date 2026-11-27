@@ -29,7 +29,7 @@ Update windows (UTC dates; the end date is exclusive):
 
 Pulled on 27 Nov 2026.
 
-The dates come from Steam's announcement posts. NEXT is the exception: the feed has no launch post, so its date comes from outside sources and should be checked against the daily review counts in `outputs/nms_profile.json`.
+The dates come from Steam's announcement posts. NEXT is the exception: the feed has no launch post. The daily review counts in `outputs/nms_profile.json` confirm 24 Jul 2018, with about 80 reviews a day before, 699 on 24 Jul and 1,838 on 25 Jul.
 
 Each raw file has one review per line as JSON, gzipped. Fields: review text, language, `voted_up`, created and updated timestamps, helpful and funny votes, comment count, purchase flags, and the author's playtime and number of reviews.
 
