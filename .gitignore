@@ -1,0 +1,11 @@
+# Working notes and course screenshots stay local
+PROJECT_NOTES.md
+AI_USE_LOG.md
+TOPIC_OPTIONS.md
+ZOOM_QA.md
+*.webp
+
+# Environment and OS files
+.venv/
+__pycache__/
+.DS_Store
