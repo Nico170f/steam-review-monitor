@@ -72,7 +72,11 @@ Draw the 200 reviews for hand labeling (fixed seed, so it always gives the same 
 .venv/bin/python make_label_sample.py
 ```
 
-It writes `data/labels/next_label_sample.csv`: 200 reviews from the NEXT window in twelve strata (before/after the update; English, Simplified Chinese or other; negative/positive), with a weight per row. How to label them is in `data/labels/LABELING_GUIDE.md`, and the topics are defined in `TOPICS.md`.
+It writes `data/labels/next_label_sample.csv`: 200 reviews from the NEXT window in twelve strata (before/after the update; English, Simplified Chinese or other; negative/positive), with a weight per row. How to label them is in `data/labels/LABELING_GUIDE.md`, and the topics are defined in `TOPICS.md`. Label them on a local page (standard library only) at http://127.0.0.1:8765:
+
+```bash
+.venv/bin/python label_app.py --labeler <your name>
+```
 
 Compare the hand labels with the keyword labels (works on a partly labeled file too):
 

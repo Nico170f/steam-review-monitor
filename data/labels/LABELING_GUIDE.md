@@ -10,13 +10,24 @@ The 200 hand labels are our ground truth. We use them to measure precision and r
 | `next_labels.csv` | Copy of the sample that we label in. |
 | `next_labels_second.csv` | The second labeler's labels for the 40 rows with `double_label = True`. |
 
-Start by copying the sample:
+Label with the local labeling page (from the repo root):
 
 ```bash
-cp data/labels/next_label_sample.csv data/labels/next_labels.csv
+.venv/bin/python label_app.py --labeler Casper
 ```
 
-Label in Google Sheets or Excel, then export back to CSV (UTF-8, comma-separated) under the same name. When done, `evaluate_labels.py` compares the hand labels with the keyword labels.
+Open http://127.0.0.1:8765. The page shows one review at a time and saves every label straight to `next_labels.csv`, which it creates from the sample the first time. You can stop and come back; it opens at the first unlabeled review. It hides the thumbs up/down and the stratum, shows the `TOPICS.md` definition when you hover a topic, and has translate links for non-English reviews.
+
+| Key | Does |
+|---|---|
+| `y` / `n` / `u` | complaint yes / no / unclear (no and unclear clear the topics) |
+| `1`–`9`, `0`, `q`, `w`, `e`, `r` | toggle a topic (the key is on each button). Picking a topic sets complaint to yes |
+| `Enter` | save and go to the next unlabeled review (also from the notes box) |
+| `←` / `→` | previous / next review without saving |
+
+The second labeler runs `.venv/bin/python label_app.py --labeler <name> --second`, which only shows the 40 double-label rows and writes `next_labels_second.csv`.
+
+A spreadsheet works too: copy `next_label_sample.csv` to `next_labels.csv`, fill the columns below and export back to CSV (UTF-8, comma-separated). When done, `evaluate_labels.py` compares the hand labels with the keyword labels.
 
 ## The sample
 
