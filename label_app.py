@@ -60,7 +60,7 @@ def write(path, fields, rows):
     """Write to a temp file and swap it in, so a crash never leaves half a CSV."""
     fd, tmp = tempfile.mkstemp(dir=path.parent, suffix=".tmp")
     with os.fdopen(fd, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=fields)
+        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
     os.replace(tmp, path)
@@ -179,6 +179,8 @@ kbd{font:11px ui-monospace,monospace;border:1px solid var(--line);border-radius:
 textarea{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
 .actions{display:flex;gap:8px;margin-top:12px;align-items:center;flex-wrap:wrap}
 #msg{font-size:13px}#msg.err{color:var(--bad)}#msg.ok{color:var(--ok)}
+#help{margin-bottom:14px;font-size:13.5px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--bg)}
+#help summary{cursor:pointer;font-weight:600}#help ol{margin:8px 0;padding-left:20px}#help li{margin-bottom:4px}#help p{margin:4px 0 0;font-size:12.5px}
 #doc{margin-top:12px;font-size:13px;border-top:1px solid var(--line);padding-top:10px;min-height:5em}#doc b{color:var(--ink)}
 .grid{display:flex;flex-wrap:wrap;gap:3px;margin-top:8px}.grid span{width:12px;height:12px;border-radius:2px;background:var(--line);cursor:pointer}
 .grid span.done{background:var(--ok)}.grid span.cur{outline:2px solid var(--accent)}
@@ -193,6 +195,13 @@ textarea{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border
  <div class="grid" id="grid" title="Green = labeled. Click to jump."></div>
 </section>
 <section class="card">
+ <details id="help"><summary>How to label</summary><ol>
+  <li><b>Complaint: yes</b> if the review complains about something concrete. A positive review can be a complaint ("love it, but multiplayer keeps disconnecting").</li>
+  <li><b>No</b> for praise, jokes, and "it's bad / garbage" with no reason given. <b>Unclear</b> only if you cannot tell even after translating.</li>
+  <li><b>Topics</b> only for complaints: pick every topic the review complains about. A plain mention is not a complaint ("multiplayer works great now" gets no topic). Hover a topic for what it includes and excludes.</li>
+  <li>Label what the text says, not the thumbs up or down (it is hidden on purpose). Do not look at anyone else's labels or the keyword labels.</li>
+  <li>Non-English: use the translate links and write "translated" in notes. If a complaint fits no topic, choose Yes and write the theme in notes.</li>
+ </ol><p class="muted">Full rules: TOPICS.md and data/labels/LABELING_GUIDE.md. Every save goes straight to the CSV; you can stop and come back.</p></details>
  <h3>Complaint</h3>
  <div class="seg" id="complaint">
   <button data-v="yes">Yes <kbd>y</kbd></button><button data-v="no">No <kbd>n</kbd></button><button data-v="unclear">Unclear <kbd>u</kbd></button>
@@ -221,6 +230,7 @@ async function load() {
     b.onclick = () => toggle(b.dataset.t);
     b.onmouseenter = () => showDoc(b.dataset.t);
   });
+  $("help").open = !S.rows.some(r => r.complaint);   // open for a new labeler, folded once they have started
   const first = S.rows.findIndex(r => !r.complaint);
   show(first < 0 ? 0 : first);
 }
