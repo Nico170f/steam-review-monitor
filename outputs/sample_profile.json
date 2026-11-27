@@ -1,0 +1,60 @@
+{
+ "reviews": 42451,
+ "first_review_utc": "2026-07-19 06:03:27+00:00",
+ "last_review_utc": "2026-11-16 05:42:47+00:00",
+ "languages": 30,
+ "top_languages": [
+  {
+   "language": "english",
+   "reviews": 25389,
+   "negative_share_before": 0.1686,
+   "negative_share_after": 0.8058
+  },
+  {
+   "language": "schinese",
+   "reviews": 6624,
+   "negative_share_before": 0.3885,
+   "negative_share_after": 0.9339
+  },
+  {
+   "language": "russian",
+   "reviews": 2763,
+   "negative_share_before": 0.1648,
+   "negative_share_after": 0.7071
+  },
+  {
+   "language": "spanish",
+   "reviews": 1384,
+   "negative_share_before": 0.0912,
+   "negative_share_after": 0.5796
+  },
+  {
+   "language": "french",
+   "reviews": 938,
+   "negative_share_before": 0.1179,
+   "negative_share_after": 0.5833
+  },
+  {
+   "language": "german",
+   "reviews": 925,
+   "negative_share_before": 0.1136,
+   "negative_share_after": 0.6261
+  }
+ ],
+ "negative_share_all": 0.4977,
+ "reviews_before_event": 20942,
+ "reviews_after_event": 21509,
+ "negative_share_before_event": 0.1821,
+ "negative_share_after_event": 0.8051,
+ "share_with_helpful_vote": 0.476,
+ "top1pct_reviews_share_of_helpful_votes": 0.4058,
+ "median_chars": 57,
+ "share_under_20_chars": 0.2747,
+ "median_playtime_at_review_h": 135.3,
+ "anticheat_mention_negative_english_before": 0.0642,
+ "anticheat_mention_negative_english_after": 0.2232,
+ "negative_english_before": 2056,
+ "negative_english_after": 10630,
+ "announcements_in_window": 22,
+ "patchnotes_in_window": 6
+}
