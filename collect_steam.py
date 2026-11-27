@@ -19,7 +19,7 @@ Source: IUserReviewsService/GetAppReviews and ISteamNews/GetNewsForApp, both pub
 Privacy: the author's steamid is dropped at collection time. We keep only the review, its votes,
 its language and the author's playtime and review count (Week 9 lecture p.33, data minimization).
 """
-import argparse, csv, datetime as dt, gzip, json, sys, time, urllib.parse, urllib.request
+import argparse, csv, datetime as dt, gzip, http.client, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 UA = {"User-Agent": "cau-bi-course-project (student research)"}
 REVIEWS = "https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json="
@@ -27,14 +27,20 @@ NEWS = "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/"
 PAUSE = 1.0  # seconds between requests; keyless callers share a rate limit
 
 
-def get(url, tries=5):
+def get(url, tries=6):
     for i in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
                 return json.load(r)
-        except urllib.error.HTTPError as e:
-            if e.code == 429 and i < tries - 1:
+        except urllib.error.HTTPError as e:  # 429 = rate limit, 5xx = Steam having trouble
+            if (e.code == 429 or e.code >= 500) and i < tries - 1:
                 time.sleep(30 * (i + 1))
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as e:
+            if i < tries - 1:  # network blips: timeouts, resets, DNS failures
+                print("retrying after", repr(e), file=sys.stderr)
+                time.sleep(10 * 2 ** i)
                 continue
             raise
 
@@ -62,16 +68,25 @@ def day(ts):
 
 def cmd_weekly(a):
     start, end = window(a, a.weeks * 7)
-    rows = []
-    for s in range(start, end, 7 * 86400):
-        e = min(s + 7 * 86400, end)
-        total = review_page(a.appid, s, e, n=1).get("total_matching", 0); time.sleep(PAUSE)
-        neg = review_page(a.appid, s, e, n=1, review_type=2).get("total_matching", 0); time.sleep(PAUSE)
-        rows.append({"week_start": day(s), "week_end": day(e), "reviews": total, "negative": neg,
-                     "negative_share": round(neg / total, 4) if total else ""})
-        print(rows[-1], file=sys.stderr)
-    with open(a.out, "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+    fields = ["week_start", "week_end", "reviews", "negative", "negative_share"]
+    done = set()
+    if a.resume and os.path.exists(a.out):  # keep the weeks already written, pull the rest
+        with open(a.out, newline="") as f:
+            done = {r["week_start"] for r in csv.DictReader(f)}
+    with open(a.out, "a" if done else "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        if not done:
+            w.writeheader()
+        for s in range(start, end, 7 * 86400):
+            if day(s) in done:
+                continue
+            e = min(s + 7 * 86400, end)
+            total = review_page(a.appid, s, e, n=1).get("total_matching", 0); time.sleep(PAUSE)
+            neg = review_page(a.appid, s, e, n=1, review_type=2).get("total_matching", 0); time.sleep(PAUSE)
+            row = {"week_start": day(s), "week_end": day(e), "reviews": total, "negative": neg,
+                   "negative_share": round(neg / total, 4) if total else ""}
+            w.writerow(row); f.flush()  # each week is saved as soon as it is pulled
+            print(row, file=sys.stderr)
 
 
 def cmd_news(a):
@@ -128,6 +143,7 @@ if __name__ == "__main__":
         if name != "news":
             s.add_argument("--start"); s.add_argument("--end")
     sub.choices["weekly"].add_argument("--weeks", type=int, default=26)
+    sub.choices["weekly"].add_argument("--resume", action="store_true", help="skip weeks already in --out")
     sub.choices["news"].add_argument("--count", type=int, default=100)
     sub.choices["news"].add_argument("--all", action="store_true", help="page back through every announcement")
     sub.choices["reviews"].add_argument("--days", type=int, default=90)

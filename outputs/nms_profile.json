@@ -1,0 +1,120 @@
+[
+ {
+  "update": "NEXT",
+  "date": "2018-07-24",
+  "window": [
+   "2018-05-01",
+   "2018-10-16"
+  ],
+  "reviews": 18316,
+  "languages": 27,
+  "top_languages": {
+   "english": 10112,
+   "schinese": 4149,
+   "russian": 878,
+   "german": 698,
+   "french": 683
+  },
+  "reviews_before": 1567,
+  "reviews_after": 16749,
+  "reviews_per_week_before": 131,
+  "reviews_per_week_after": 1396,
+  "negative_share_before": 0.1302,
+  "negative_share_after": 0.1629,
+  "negative_share_first_week_after": 0.1206,
+  "share_with_helpful_vote": 0.6426,
+  "top1pct_reviews_share_of_helpful_votes": 0.7008,
+  "median_chars": 121,
+  "share_under_20_chars": 0.1611,
+  "median_playtime_at_review_h": 30.2,
+  "share_edited_later": 0.1994,
+  "share_edited_after_window": 0.1706,
+  "negative_share_unedited_before": 0.1425,
+  "negative_share_unedited_after": 0.1696,
+  "kw_multiplayer_negative_english_before": 0.1151,
+  "kw_multiplayer_positive_english_before": 0.1796,
+  "kw_multiplayer_negative_english_after": 0.1417,
+  "kw_multiplayer_positive_english_after": 0.1723,
+  "kw_crash_performance_negative_english_before": 0.0935,
+  "kw_crash_performance_positive_english_before": 0.0455,
+  "kw_crash_performance_negative_english_after": 0.2163,
+  "kw_crash_performance_positive_english_after": 0.0581,
+  "daily_around_release": [
+   {
+    "day": "2018-07-17",
+    "reviews": 45,
+    "negative_share": 0.0444
+   },
+   {
+    "day": "2018-07-18",
+    "reviews": 83,
+    "negative_share": 0.0361
+   },
+   {
+    "day": "2018-07-19",
+    "reviews": 73,
+    "negative_share": 0.1096
+   },
+   {
+    "day": "2018-07-20",
+    "reviews": 59,
+    "negative_share": 0.0847
+   },
+   {
+    "day": "2018-07-21",
+    "reviews": 87,
+    "negative_share": 0.069
+   },
+   {
+    "day": "2018-07-22",
+    "reviews": 79,
+    "negative_share": 0.0633
+   },
+   {
+    "day": "2018-07-23",
+    "reviews": 142,
+    "negative_share": 0.0352
+   },
+   {
+    "day": "2018-07-24",
+    "reviews": 699,
+    "negative_share": 0.0787
+   },
+   {
+    "day": "2018-07-25",
+    "reviews": 1838,
+    "negative_share": 0.0974
+   },
+   {
+    "day": "2018-07-26",
+    "reviews": 1797,
+    "negative_share": 0.0952
+   },
+   {
+    "day": "2018-07-27",
+    "reviews": 1110,
+    "negative_share": 0.1189
+   },
+   {
+    "day": "2018-07-28",
+    "reviews": 1064,
+    "negative_share": 0.1645
+   },
+   {
+    "day": "2018-07-29",
+    "reviews": 972,
+    "negative_share": 0.1687
+   },
+   {
+    "day": "2018-07-30",
+    "reviews": 1035,
+    "negative_share": 0.1459
+   },
+   {
+    "day": "2018-07-31",
+    "reviews": 738,
+    "negative_share": 0.1734
+   }
+  ]
+ }
+]
