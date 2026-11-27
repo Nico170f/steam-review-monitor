@@ -19,13 +19,15 @@ We build weekly complaint topics from Steam reviews. The goal is to help a game 
 
 Update windows (UTC dates; the end date is exclusive):
 
-| Update | Date | Window |
-|---|---|---|
-| Foundation | 27 Nov 2016 | 4 weeks before to 8 weeks after |
-| Atlas Rises | 11 Aug 2017 | 4 weeks before to 8 weeks after |
-| NEXT (focus) | 24 Jul 2018 | 12 weeks before to 12 weeks after |
-| Beyond | 15 Aug 2019 | 4 weeks before to 8 weeks after |
-| Expeditions | 31 Mar 2021 | 4 weeks before to 8 weeks after |
+| Update | Date | Window | Reviews |
+|---|---|---|---|
+| Foundation | 27 Nov 2016 | 4 weeks before to 8 weeks after | 7,091 |
+| Atlas Rises | 11 Aug 2017 | 4 weeks before to 8 weeks after | 5,207 |
+| NEXT (focus) | 24 Jul 2018 | 12 weeks before to 12 weeks after | 18,316 |
+| Beyond | 15 Aug 2019 | 4 weeks before to 8 weeks after | 7,758 |
+| Expeditions | 31 Mar 2021 | 4 weeks before to 8 weeks after | 7,401 |
+
+Pulled on 27 Nov 2026.
 
 The dates come from Steam's announcement posts. NEXT is the exception: the feed has no launch post, so its date comes from outside sources and should be checked against the daily review counts in `outputs/nms_profile.json`.
 
