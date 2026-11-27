@@ -103,6 +103,8 @@ def label(df):
         out[col] = False
         for lang, i in LANGS.items():
             m = out["language"] == lang
+            if not m.any():  # an empty selection maps to a str array, which pandas 3 won't put in a bool column
+                continue
             out.loc[m, col] = text[m].map(lambda t, r=rx[i]: r.search(t) is not None)
     out["n_topics"] = out[[f"topic_{n}" for n in NAMES]].sum(axis=1)
     return out

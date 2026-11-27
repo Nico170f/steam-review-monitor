@@ -1,0 +1,584 @@
+label_id,recommendationid,stratum,stratum_size,weight,period,created_utc,language,verdict,votes_up,votes_funny,playtime_at_review_h,edited_after_window,double_label,review,complaint,topics,labeler,notes
+L001,42255787,before_english_negative,139,4.212,before,2018-05-25,english,negative,2,1,0.4,False,False,this game is red hot garbage,no,,Casper,
+L002,43113043,before_english_positive,813,32.52,before,2018-06-27,english,positive,5,0,147.4,False,False,"Its a good game, have a nice look and a lot of things to do.
+
+For a good price, I recommend",no,,Casper,
+L003,43597333,before_english_negative,139,4.212,before,2018-07-18,english,negative,5,0,8.2,False,True,Whoever made and promoted this game should be in jail.,no,,Casper,
+L004,43735918,after_schinese_negative,737,46.062,after,2018-07-25,schinese,negative,0,1,0.3,False,False,这游戏三屏是拉伸的 相当于放大镜一样 有毒,no,,Casper,
+L005,43787292,after_english_negative,1341,26.82,after,2018-07-28,english,negative,52,10,2.8,False,False,"I dont like this game i find it incredibly boring but the most annoying part of this game is the god damn useless UI.
+
+Why do I have to click on some things, while having to hold-click on others? Why do I activate some things with E and others with a click? Why do I have to press X to add material to the refiner, while adding fuel requires a click? Why do I have to take material manually out of the refiner before disassembling it, except for fuel, which gets added to my inventory automatically? Why can't I bloody scroll with my mouse wheel in menus? Why does my inventory show how many items of a unit I will use up to recharge my life system, while the X-menu shows the total amounts of that unit I have instead?",yes,controls_ui,Casper,
+L006,43036717,before_english_positive,813,32.52,before,2018-06-25,english,positive,0,0,35.6,True,False,"I got this game in sale and so far it is a good indie game. I don't know about its launch but in current state it is enjoyable if you know what you are getting. This is a scifi themed grinding and exploring game. You will grind a lot and explore in a universe that offers a little variety. To like this game you must like the style of it and setup of it. The game is like Apple of gaming. Highly stylised with little choice. Oncoming multiplayer can be a good addition also. Get it on a sale and enjoy.
+
+Edit after completing main quest-line: I expected nothing, still disappointed. Grind never improves in this game. You'd thought you can gather and grind faster and more as you ""progress"" but nothing ever changes. Buy a new ship, build a base even a farm, build rovers but you still gotta mine that plutonium manually from the start of the game and by plutonium I mean everything. As there is no sense of exploration in a galaxy full of clone planets, there is also no sense of progress. And as a final fuck you [spoiler]game restarts after you complete the main quest[/spoiler]. I will change my review as ""not recommended"" because even there are people enjoy this game, I believe most people will feel tricked after playing a few hours and won't even finish it.
+
+Edit after numerous features added: the game is good now.",yes,multiplayer;grind;content_depth,Casper,
+L007,43801329,after_english_negative,1341,26.82,after,2018-07-28,english,negative,3,8,30.1,False,False,"wow just wow.  2 years later, a gigantic update, a re-done story and complete graphics revamp and this game still blows so much.  It is trully still the greatest let down of any game i have ever played in my life.  The game is buggy, lags averywhere, is slow and has so many critical problems that it is almost impossible to play correctly.  The texture mapping in this game is very bad, and has been since the game came out.  Since the update, everything looks a lot nicer but you still experience the same player box problems regarding tunnels, caves, and randomly spawning you into the ground while exiting your space craft.  the results of this are accidental deaths the occur quite frequently, all the while losing all your inventory and having to start over. A great game for sure",yes,performance;bugs,Casper,
+L008,43788454,after_english_negative,1341,26.82,after,2018-07-28,english,negative,2,0,28.9,False,True,"After almost 2 years of post-launch development and it being half-off I figured it was worth a try. The game play dynamics are pretty cool and it looks good. However after 11 hours, crafting, launching, landing, crafting, launching, etc... the thrill is gone. Haven't seen enough visual variety in the planets  to keep me curious about what else is out there and the thrill of discovery is kind of ruined by the fact that every single place I've been to, aliens have already been or still are, and left behind their machines to annoy me. And every planet so far is surrounded by a metor belt which adds to the feeling of sameness. Does it change? Have I just had bad luck with the planets I've run across so far?
+
+One thing is for sure, even if I were enjoying this more, this game in absolutely no way even comes close to matching any of the hype. 
+
+Not bad. Could be your thing, I can see the appeal for some players. If curiousity is bugging you, wait for a sale.",yes,content_depth;trust_hype,Casper,
+L009,41988145,before_english_negative,139,4.212,before,2018-05-12,english,negative,40,5,14.6,False,False,"No man's sky is a fun game for the first 10 hours of gameplay. After that you notice you are doing the same and the same over and over again. I will not denie the fact that the game was too overhyped but i will not ignore the fact that Sean lied to us. Sean told us we would be able to play multiplayer and meet/play with friends this never happend. This was not the only thing Sean lied about but i will not go into that right now. 
+
+New updates are getting pushed out to the game each month but the updates cannot fix it. The game will still be the same boring singleplayer game it was at launch. Yeah you might be able to build a base now, but for what use? You don't need to survive in any way. You can only store your items in there but that is really unneccesary considering the fact that you keep traveling further on so you can get to the middle of the universe of whatever, so you would basically just leave your items there for all eternity.
+
+Alot of other comments tell people to try to give it a go again. I tried playing it again. I was even less amussed that i were first time playing the game. The game is not getting better. It's still the old piece of shit garbage it's always been. Unless they announce multiplayer i probably won't change the facts/opinion [For those who denie what im saying] i have about this trash game. Do everything in your power to stay as faaaaar away from this game as you possibly can. There are games for 5 euro that you will find 20,000 times more enjoyable than this piece of unfinished garbage. 
+
+Thanks for reading. Stay safe. Stay away from this game.",yes,multiplayer;content_depth;trust_hype,Casper,
+L010,43663586,before_schinese_positive,274,45.667,before,2018-07-21,schinese,positive,3,0,53.2,False,False,团队的不断努力，让我看到了希望，很期待真正的多人，好评你值得拥有！！！,no,,Casper,
+L011,43778069,after_english_negative,1341,26.82,after,2018-07-27,english,negative,2,0,1.0,False,False,"don't live with the hype. if you don't have any friends to play with, this game isn't for you. probably popular in the urban environment like in US or Europe which has a high consumer in electronic entertainment (just imagine, they put the highest budget on their rigs (i7 and 1080Ti at minimum). the minimum specs are inaccurate. you think an i3 will get you 60 fps? nope, because this game is a CPU-centric game (those 18 quintillion planets are calculated in your CPU real time, not on your GPU. that what makes the loading time takes an age).",yes,performance;trust_hype,Casper,
+L012,43769283,after_english_positive,7816,244.25,after,2018-07-27,english,positive,0,0,43.8,False,False,Way better with the Next update,no,,Casper,
+L013,44299710,after_english_negative,1341,26.82,after,2018-08-21,english,negative,1,2,6.0,False,False,3 hours into the game I have a game breaking bug with no other option but to start the game from scratch. Aside from the game breaking bugs this game is boring and tedious.,yes,bugs;content_depth,Casper,
+L014,43819774,after_other_negative,651,81.375,after,2018-07-29,japanese,negative,7,0,62.7,False,False,"バグまみれです。現状を最高に楽しめるならマゾの才能があります。
+例えば宇宙船で貨物船にぶつかった際に埋められて死亡、貨物船内で足元が消滅し宇宙に放り出され死亡、消えないセンチネルアラート、自分の船の攻撃で自分の船に致命的な損傷等。
+バグを除いても配置できるインベントリが１つにつき５個しかない（発見）ため手持ちか宇宙船内にしか荷物を保持できない事や圧倒的な説明不足感、言語を１単語ずつ覚えていくという気の遠くなる作業に過剰なほどに要求される船の燃料や生命維持装置の燃料など、かつてはコレより酷かったのかと戦慄せざるを得ません。よって現状はおすすめできません。尤も再び大改善が行われれば話は別ですが。",yes,bugs;content_depth;survival_onboarding,Casper,
+L015,43809204,after_english_negative,1341,26.82,after,2018-07-29,english,negative,2,0,5.3,True,True,"At first blush it certainly seems like there's a lot to explore and endless possibilities. I bought into this with the release of NEXT hoping to play something like an advanced Minecraft but in an endless space. Unfortunately from the very first moments into the game you are completely inundated with tedium and that sense never really seems to go away.
+
+Progression is locked behind a flimsy story. The controls are downright the worst controls I've ever used in a video game. Inventory management is rough. There's no sense of achievement for anything. This game is the video game equivalent of Sisyphus. The NEXT Update made a lot of improvements to the core game, but I believe if you weren't lured in by the game before, there still isn't enough to interest you now.
+
+Settlement Update: 
+I don't understand the purpose of this update. It adds settlements you can oversee, but it's a shallow excuse for a colony simulator. You don't get to interact with anything and what little interaction you can do is shallow and boring. You don't get control over your settlement, you only get to choose yes or no on the prompt it randomly provides you with. Then you are forced to go and provide random items and wait a designated period of time for construction to complete in phases. And for what? What does any of that get you? Nothing.
+
+No Man's Sky is a micro-manager simulator with absolutely no payoff.",yes,controls_ui;grind;content_depth,Casper,
+L016,43045125,before_english_negative,139,4.212,before,2018-06-25,english,negative,3,4,1.9,False,False,"Dave, you made me do this",no,,Casper,
+L017,43707086,before_english_positive,813,32.52,before,2018-07-23,english,positive,0,0,84.7,False,True,"After Reveiwing the Game quite Recently i feel like it needs a Re Review after the Next Update dropped.
+
+Despite the game had a bad launch with most of the features that weren't added and the derail and hate it got after the release.
+Regardless of the bad launch, since that time the Devs AKA Hello Games, have kept their heads down and kept working on this game till their hands were worked to the bone. with all the Free DLC they have given us, i felt hope was returning again for the game. I loved the game on release but it was boring i will admit but since all the DLC's the game became Better with each DLC, Hello Games never gave up! and thats something not allot of devs do these days and i am proud of Hello Games for sticking to their guns and Pushing out updates to make this game what it's suppose to be. Dont get me wrong there's still room for improvment and to have added features but this game right now is AMAZING.
+
+now the game itself now has been redeemed, with Multiplayer, the new Refinery System, some new creatures, more features in base construction and the changes on stations with side quests along with the updated Story line quest.
+while people contemplate, is it worth getting this game? yes, yes it is worth getting right now and the time i post this review the game being on Steam sale for 50% off it's totally worth it. Multiplayer allowing 3 of your friends to play with you in a party to explore the system with each other, what a great feature.
+
+As of the NEXT update, it made the game worth playing again and i've loved every minute of it! so i suggest giving this game another chance and i would buy it while it's on offer, totally worth the price! and more free DLC in the future to bring the game to what Sean Murray dreamt it to be! 
+
+I look forward to the future for more updates on this game",no,,Casper,
+L018,44409342,after_english_positive,7816,244.25,after,2018-08-27,english,positive,1,0,214.2,False,True,"I'm firmly seated on the autism spectrum and bore very easily. This game has eased my suffering of being land-locked on Earth ... suffocating under the festering piles of irrational homo sapiens ;)
+
+I hope they continue to build upon this incredible Universe of possibilities, and if they need more cash, my wallet is theirs :)",no,,Casper,
+L019,43969532,after_english_negative,1341,26.82,after,2018-08-06,english,negative,1,0,38.1,False,False,"I guess it's still 25% finished. This game needs a lot of improvements. Hire more creative designers and make the game more adventurous. This must be an exploration game, but there is no point in exploring other planets and other star systems because they are all the same. I am so bored with seeing the same planets with different weather.",yes,content_depth,Casper,
+L020,43701769,before_schinese_positive,274,45.667,before,2018-07-23,schinese,positive,4,4,74.9,False,False,真香,no,,Casper,
+L021,43657364,before_english_positive,813,32.52,before,2018-07-21,english,positive,3,0,105.2,False,False,Its such a fun game to just chill and explore in.,no,,Casper,
+L022,42399891,before_english_negative,139,4.212,before,2018-05-31,english,negative,1,0,7.5,False,True,Waste of time and money.,yes,price_value,Casper,
+L023,43855540,after_english_negative,1341,26.82,after,2018-07-31,english,negative,5,1,23.2,True,False,"Okay i've given this game 2 chances and the latest one was after the Beyond update. First chance i gave it I was playing with my friend and his freighter literally got stuck inside a planet which made him unable to proceed in the story and after that he stopped playing and so did I. That was after playing this game for 20 hours. The second chance I gave it was because of this MEGA UPDATE WITH NOTHING NEW (Farming) and i was doing the missions/tutorial in the beginning of the game. After 2 hours of just doing this boring shit tutorial/missions my mission got stuck and i couldn't proceed in any kind of way so in conclusion this game is literally poopoo and you shouldnt buy it if you dont want to start over because of god damn bugs.
+(Redid everything and still experiencing mission bugs that makes you unable to proceed, and the god damn game crashes all the time. Had 3 crashes within 20 minutes.)
+
+EDIT: I GAVE THE GAME ANOTHER GOD DAMN CHANCE AND IT STILL F -ED UP :)",yes,bugs;grind;content_depth,Casper,
+L024,43848321,after_english_positive,7816,244.25,after,2018-07-31,english,positive,1,0,14.4,False,False,"Great game im having a ton of fun, exploring and discovering new planets, def worth the buy, nothing like it used to be.",no,,Casper,
+L025,43820285,after_schinese_negative,737,46.062,after,2018-07-29,schinese,negative,1,0,24.1,False,False,这款游戏的联机系统到后期就和单机一样，没有任何联机体验，唯一的联机好处就是能互相见面一起挖矿，连共享高级物品的权利都没有，权限不开放那联机的意义在哪里？（后期的很多建造出的物品都不能好友共享，你甚至不可见）,yes,multiplayer,Casper,
+L026,43616950,before_english_positive,813,32.52,before,2018-07-19,english,positive,7,0,184.5,False,True,"I bought this game after it came out and was dissapointed, but I still enjoyed the game for what it was. Every update since the game has gotten better and better. Now with what the NEXT update is bringing I can say that even though the game wasn't what it was promised to be, it definately is now. Is it worth the money? Well given the quality of the updates this game gets for free and the relentless determination and enthusiasm the developers seem to have, Yes. I've played much worse games for the same amount.",no,,Casper,
+L027,43745319,after_english_positive,7816,244.25,after,2018-07-25,english,positive,1,0,3.3,False,False,So I usually dont do this but No Man Sky Next is everything I wanted out of a open galaxy space game. Now I never played it when it first came out but I have played Elite Dangerous and some Star Citzen beta moments. I can say at this current time No Man Sky Next had easy multplayer with such beautiful graphics and easy to use mechanics. Im loving it so far and playing with friends makes this amazing. I trully recommend No Man Sky Next for the sci fi enthusiast out there.,no,,Casper,
+L028,43861113,after_other_positive,3082,616.4,after,2018-07-31,russian,positive,0,2,21.2,False,False,"как вы блин, разобрались в этой херне (то есть отличной игре)??? почему корабль постоянно ломается? нападают летающие камеры какие то? и что б*я вообще делать в ней??? (кроме постоянной починки корабля и сбора всякой химии)???!",yes,bugs;content_depth;survival_onboarding,Casper,
+L029,43760922,after_english_positive,7816,244.25,after,2018-07-26,english,positive,1,0,5.5,False,False,what it should have been from launch,no,,Casper,
+L030,43905055,after_schinese_negative,737,46.062,after,2018-08-03,schinese,negative,1,0,42.4,False,False,一开始没什么越玩到后面5分钟崩溃一次，真TM后悔买这垃圾游戏,yes,crashes,Casper,
+L031,43720054,after_english_positive,7816,244.25,after,2018-07-24,english,positive,7,0,34.2,False,False,"Only 34 hours in, but having a ton of fun. Huge NEXT upate added today which adds proper multiplayer. The developers havent abandoned the game, and it is extremely fun.",no,,Casper,
+L032,43883195,after_english_positive,7816,244.25,after,2018-08-02,english,positive,2,0,28.0,False,False,"It's worth it now. Though I still would recommend getting it for $30 MAXIMUM. If you really want to support the tiny dev team who is horrible at communicating but seems to honestly want to make a massive game then by all means give them $60, but only if you can afford it bc you are basically handing them an extra $30, you are not getting more than $30 worth of content even now.",no,,Casper,
+L033,43834905,after_schinese_negative,737,46.062,after,2018-07-30,schinese,negative,3,1,30.6,False,False,"垃圾游戏！
+联机模式一堆BUG！
+卡任务！
+任务顺序混乱！
+说好的联机模式根本做不到正常联机！
+玩了好几个小时卡了任务重新进个游戏直接掉进里世界东西全爆光了！
+反反复复卡任务！
+对话按E无限转圈！
+从头暴躁到尾的游戏居然有人说它站起来了！
+补充一点就是我现在玩了二十多个小时发现联机模式根本就是一团渣渣！
+一个房除了房主其他人各种bug各种卡！好友间基本没有什么可以互动的地方！
+那些奔着联机模式来的人我真心说一句算了吧！如果你觉得各自挖矿也算联机那随你。",yes,bugs;multiplayer;grind;content_depth,Casper,
+L034,44959936,after_english_negative,1341,26.82,after,2018-09-27,english,negative,3,1,98.5,False,False,"It's not too bad for the first couple hours, but then you realize it's just the same handful of planet types with some very similar structures, plants and animals. The rest of the game is just grinding to get more effcient items to grind with. Also all my play time is AFTER the NEXT update, which everyone said made the game good.",yes,grind;content_depth,Casper,
+L035,43968043,after_other_positive,3082,616.4,after,2018-08-06,tchinese,positive,0,0,68.1,False,False,"NPC真的很醜，至少讓我們的人物模組可以改吧。
+遊戲時間很快
+適合自己知道自己想做什麼的玩家
+而且強烈的想要地圖
+有時會跑到之前已經挖過的礦區",yes,performance;content_depth,Casper,
+L036,44197844,after_english_positive,7816,244.25,after,2018-08-16,english,positive,2,0,39.6,False,False,"It can get tedious but its charming. It came from a terrible place of lies and deception (which im not qualified to explain why) But its playable now and ""CAN"" be a fun experience. Somtimes.. Recommend for people who like calm adventure games or brutal survival challanges",yes,content_depth,Casper,
+L037,43741794,after_english_positive,7816,244.25,after,2018-07-25,english,positive,0,0,80.9,False,False,"I'll keep this simple, it's worth your money, buy it!",no,,Casper,
+L038,43861455,after_schinese_negative,737,46.062,after,2018-07-31,schinese,negative,0,0,24.4,False,False,"bug多，我还没玩多长时间遇到好几个，包括基地电脑总是定位在货船，护卫舰受损无法修复等等，都很严重影响游戏体验，更不用说还有一些其他随机出现随机消失的bug
+汉化也不太充分但不影响游玩
+最后整体流程设计也有问题，四五个小时新鲜劲之后玩家很容易感到空洞疲倦，感觉许多数值不合理设定让新人玩家不能一直得到成就感。游戏剧情在宇宙大舞台上却没有几个可以互动的npc（我说的是互动，买东西卖东西不算），剧情党也可以放弃入手了。
+打折79元买的感觉刚刚回本，但是开发组更新速度不慢，可以看到游戏升值潜力很大",yes,bugs;content_depth;localisation,Casper,
+L039,43819950,after_english_positive,7816,244.25,after,2018-07-29,english,positive,2,0,13.2,False,False,10/10 Since the NEXT Update,no,,Casper,
+L040,43137624,before_schinese_negative,21,2.625,before,2018-06-28,schinese,negative,1,2,25.2,False,False,屎就是屎，再怎么更新都是屎，这游戏画风很奇怪，看的让人不舒服，渲染很奇怪，不管地形建筑，星球都很怪。优化还差，这么多星球有屁用啊，都是随机生成的比例都不正常，还不如好好手动做几个精致的星球,yes,performance,Casper,
+L041,44788929,after_english_negative,1341,26.82,after,2018-09-17,english,negative,0,1,97.5,False,True,"There's still some core bugs that will drive you absolutely mad with this game.  The one I just ran into and, I think I'm done with this game because of it, is a bug in resource gathering.  Specifically the Auto Miner bug that messes up what resource it's suppose to be mining and provide.  It doesn't take long playing No Man's Sky to get tired of the resoruce gathering mechanics.  So auto miners being broken?  yeah... no fun.  All done here.",yes,bugs,Casper,
+L042,41979748,before_schinese_negative,21,2.625,before,2018-05-11,schinese,negative,14,4,6.4,False,False,没有第三人称视角，晕3D的我实在玩不了太长时间，买回来之后基本没怎么碰过。生物重复，不管怎么走都是一个人，无线的孤独感，简直让人窒息。,yes,performance;content_depth,Casper,
+L043,43860668,after_schinese_negative,737,46.062,after,2018-07-31,schinese,negative,0,0,10.1,False,False,"仍然有bug，而且是主线，我超光速到一个新星系打退一群海盗，货船舰长送我一艘货船。这时候系统提示我进入舰队管理界面。可是这个界面我一进就崩。而且随机，有时候界面刚打开就崩，有时候鼠标移到船名上崩。。。让人怎么玩？
+另外在货舰里我接银河啥的给的打什么船的任务，鼠标刚读完条我居然非出船了，暴露在太空里。。。莫名其妙的死了。。。
+请问任务做不了，舰队没法管，这游戏除了收集资源买大船还有啥可玩的嘛？？？？",yes,crashes;bugs,Casper,
+L044,42973195,before_schinese_negative,21,2.625,before,2018-06-23,schinese,negative,8,6,2.4,False,False,刚开始感觉可以，耍老一段时间，无聊,yes,content_depth,Casper,
+L045,43209098,before_other_positive,276,92.0,before,2018-07-01,german,positive,2,0,20.5,False,False,No Man's Sky has redeemed itself.,no,,Casper,
+L046,42316772,before_english_negative,139,4.212,before,2018-05-27,english,negative,2,0,6.4,False,True,price should be half. So repetitive and boring. Money wasted.,yes,content_depth;price_value,Casper,
+L047,43668436,before_english_negative,139,4.212,before,2018-07-21,english,negative,0,0,0.1,True,False,https://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xchttps://www.youtube.com/watch?v=37SIkobg5Xc,no,,Casper,
+L048,43886153,after_english_positive,7816,244.25,after,2018-08-02,english,positive,0,0,21.3,False,False,"Long promised improvements and multiplayer, delivered, and done well.",no,,Casper,
+L049,44409806,after_schinese_negative,737,46.062,after,2018-08-27,schinese,negative,0,0,78.0,False,False,完了78小时，存档说没就没了，真的是佛了,yes,save_progress,Casper,
+L050,43796074,after_english_positive,7816,244.25,after,2018-07-28,english,positive,0,0,5.2,True,False,you are alone,no,,Casper,
+L051,43758223,after_schinese_negative,737,46.062,after,2018-07-26,schinese,negative,0,0,4.4,False,False,目前真的很遭心，动不动就卡那里不会动了，在飞船边上，愣是卡在那里被冻死,yes,bugs,Casper,
+L052,42408748,before_english_negative,139,4.212,before,2018-05-31,english,negative,1,2,89.9,False,False,"I decided to re-install, having played it a fair bit at release and sometimes last year. I enjoyed the game and had no real opinion regarding their scam-release. This review is 100% based on the fact that I am still unable to properly rebind my controls the way I see fit, 2 years after release.
+
+Edit: Re-re-installed after the new update, and they reset all my progress, all my discovered systems, all my research, eeeverything. I can live with them removing my tech 'n some silly names on asteral bodies, but they removed all the words of the alien languages I'd discovered. I spent aaaages collecting that knowledge, and they just wipe it. But I suppose they never expected to fool people THREE times. I'm an idiot.
+
+An extra thought; if a game is more frustrating than fun (seriously, the designer who thought flying is the same as roller-skating in an oil-spill should find a completely different profession), then it's ultimately not worth our time. The frustrating aspect being that they have such a fantastic idea, and after 2 years of patching they are pretty close to having a solid game, but it just seems beyond repair with all these fundamentally broken game mechanics.",yes,save_progress;bugs;controls_ui;trust_hype,Casper,
+L053,43750482,after_english_positive,7816,244.25,after,2018-07-26,english,positive,1,1,68.9,False,False,"After the release of the ""NEXT"" update, I can finally fall through planets with my friends",yes,bugs,Casper,
+L054,43787965,after_schinese_negative,737,46.062,after,2018-07-28,schinese,negative,2,0,53.3,False,False,这个游戏很不错，但bug太多了，我26个小时遇到4，5个bug，主线任务做完东西人也找不到，武器研究一离开基地直接把你的任务卡bug，打完护卫飞船无法完成任务，建议规规矩矩的一个一个任务完成,yes,bugs,Casper,
+L055,41908763,before_other_negative,44,11.0,before,2018-05-07,koreana,negative,75,218,23.7,False,False,"게임이 욕은 먹었지만서도 정작 해보면 시간은 겁나 잘 간다
+
+그래서 2시간 넘겨버렸잖아 애미시발",no,,Casper,
+L056,43723509,after_english_positive,7816,244.25,after,2018-07-24,english,positive,3,1,48.8,False,False,10/10 would procedurally generate review again,no,,Casper,
+L057,43758002,after_schinese_positive,3115,311.5,after,2018-07-26,schinese,positive,0,0,18.6,False,False,好,no,,Casper,
+L058,43703611,before_english_positive,813,32.52,before,2018-07-23,english,positive,13,0,18.5,False,True,Didn't get abandoned.,no,,Casper,
+L059,44023619,after_english_negative,1341,26.82,after,2018-08-09,english,negative,1,3,40.6,False,True,This game is broken i cant even start the game,yes,crashes,Casper,
+L060,43864889,after_schinese_positive,3115,311.5,after,2018-08-01,schinese,positive,0,2,51.6,False,True,我 杀 我 自 己,no,,Casper,
+L061,43599373,before_english_negative,139,4.212,before,2018-07-18,english,negative,6,1,13.4,False,False,absolute pile of shit,no,,Casper,
+L062,45246950,after_other_positive,3082,616.4,after,2018-10-13,german,positive,0,0,21.7,False,True,keine DLC = gut,no,,Casper,
+L063,42465162,before_schinese_negative,21,2.625,before,2018-06-03,schinese,negative,10,53,0.4,False,False,24分钟无限载入 打扰了,yes,performance,Casper,
+L064,41882858,before_english_negative,139,4.212,before,2018-05-06,english,negative,8,2,59.0,False,False,"this game is still a complete piece of shit
+
+jul 25th ** Now the game wont work at all. Sean got me all excited again, and now I can't even play offline let alone join a match. Why do I care. Why does anyone care about this game?",yes,performance;crashes,Casper,
+L065,44103969,after_other_negative,651,81.375,after,2018-08-12,brazilian,negative,0,1,67.8,False,False,"- Este jogo muito bonito e problema é não grava pela conta de nuvem, e apenas gravação do computador este jogo
+- Enquanto de lançamento atualização a nova versão e necessidade fazer manual atualizar para desinstalar e instalar, muito prejudicado de internet de gasto banda, muito desmotivado e não tem patch update.
+- Não tem a busca de nome sistema para achar na casa de amigo e nada igual do jogo de Elite Dangerous nem Star Citizen, são muita diferente e misturado. (Sem portal e ai fala verdade)
+- Este jogo tem dificuldade são 4 dificuldade normal, sobrevivência, morte permanente e criação, é não faz sentido do jogo, nem existe evento e desafio online.
+- Sim possivel bug, cheio colisão por qualquer chão, portão, travada, e outros.
+- Enquanto achar o posto de comercial, avançado e para entrar que não tem zona de seguro, é cheio bug.
+- Conversar NPC é muito repetindo de missão e deveria gravar log que já foi feito, essa teoria que /não entendo e necessidade fazer novamente? exemplo: scanear planta, mineral e animais.
+- Em dentro na planeta varios erro teoria são vento esta errado direção.
+- Enquanto muito tempestade tem ave esta voando e andando de animas que não faz sentido.
+
+Preço do jogo é acha engraçado e nada perfeito, parece infantil. Bom jogo.",yes,save_progress;bugs;multiplayer;content_depth;price_value,Casper,
+L066,43883177,after_schinese_positive,3115,311.5,after,2018-08-02,schinese,positive,4,0,30.0,False,False,"推荐一下，这个游戏前期虽然烂但是next更新改的还可以。不管是不是营销手段吧，但为制作组这么久还在努力改善玩家体验点个赞。
+美丽的星球和星际迷航一样的感觉很赞，哪个小孩子没幻想过在宇宙里驾驶一艘飞船成为海贼王呢？
+游戏仍需要改善：
+1、枯燥的旅行，建议在飞船里加一个宇宙电台。播放播放本地音乐什么的。
+2、降低碳的需求。方便玩家在星球建房子。
+3、回收地下装置的定位当玩家在上面的时候会消失，建议改一下，一直可以看到。
+4、定位去过的地点，建议把图标上面加个标示。
+5、在玩家探索一定星系之后，增加S级飞船遇到的概率
+6、可以学习暗黑3的装备系统，增加玩家二周目对飞船和武器的升级欲望。",yes,content_depth,Casper,
+L067,43845861,after_english_positive,7816,244.25,after,2018-07-31,english,positive,1,0,43.2,False,True,This game is awesome. Good work @hello games !! <3,no,,Casper,
+L068,42077311,before_schinese_negative,21,2.625,before,2018-05-17,schinese,negative,14,2,99.9,True,True,更新了很多内容，但是感觉越来越复杂，有了移动的贸易中心天体异象，但是完全不知道其存在的价值，只是看到了宏大的场景，对于游戏本身而言还是无线的飞啊飞啊飞，猪脚的来历是什么，游戏的宗旨如果只是无线的收集资源探索宇宙的话，那至少也要把星球多元化，比如气态行星，双恒星系统，液态行星等等，而不是每个都下去收集资源，游戏中的彩蛋也比较少，宇宙的广袤是不可想象的，但是你TM每个星球都有交易中心是什么鬼？难道所有星球都适合生存并且建立基地了吗？不如多加入一些过程的玩法，比如在一些不可登录的星球我们可以借助机器的帮助去探索远古高级文明留下的遗迹或者获取强力的资源遗迹未知的材料和元素，又或者在一些气候危险的星球发现了罕见的外星人，也会触发随机事件，比如协助他们防守这个星球生物的攻击，再或者遇见了星球被虫族入侵，遗迹大型的舰队战，让玩家的探索多样化，而不是永远的收集电池然后飞啊飞，飞到差不多最后连来一艘生物飞船，生物飞船这种高端产品难道不应该是俘获了重组母皇之后根据科技改造出来的么，科技在哪完全不知道,yes,content_depth;survival_onboarding,Casper,
+L069,43853460,after_english_negative,1341,26.82,after,2018-07-31,english,negative,1,1,0.3,False,False,"Runs very poor @ 4K, even with a 1080ti SLI (No Man's Sky Next). You need to lower specs and switch to 1440p, or even less ,in order to get 30 FPS...Yes, 30 FPS. Forget about 60 FPS.
+
+All the updates to the game look good, but it needs serious optimisation.
+
+Refund the game.",yes,performance,Casper,
+L070,43411891,before_english_positive,813,32.52,before,2018-07-08,english,positive,0,0,17.5,True,False,"This game is very relaxing and pulls you into the shoes of an alien explorer that has to find his meaning in this big big Galaxy. 
+
+Overall the game is pretty good, but i would really like some kind of Action Bar or something, the menu is sometimes really annoying.",yes,controls_ui,Casper,
+L071,43736736,after_english_negative,1341,26.82,after,2018-07-25,english,negative,16,7,33.9,True,True,Great Game,no,,Casper,
+L072,43823804,after_other_negative,651,81.375,after,2018-07-29,russian,negative,1,2,30.7,False,True,"Отвратная игра...
+Сюжет? его нет...
+Экшончик? да в сапер его больше...
+Стабильность? да тут багов больше чем волос у твоей мамки на голове
+Оптимизация? божественные фризы до 2 FPS
+Симулятор инопланетного бомжа
+10 херовых углеродов из 10",yes,performance;bugs;content_depth,Casper,
+L073,43634146,before_english_negative,139,4.212,before,2018-07-20,english,negative,4,5,6.2,False,False,complete waste of $60 game will not even run properly after changing settings in its menu,yes,performance;price_value,Casper,
+L074,43807920,after_english_negative,1341,26.82,after,2018-07-29,english,negative,2,0,24.0,True,False,"Game has a lot of potential. Sadly vanishing missions, and resetting completed quest objectives have broken this game for me. It was a great feeling to get a frieghter. Horrible feeling finding out my quest was broken and i could never use said frieghter.
+
+Update 2.0
+Game is still broken beyond playable. Vanishing refiners, constant crashes, and teleporting to host system no matter where/how you save. Still unplayable, Still can't recommend.
+
+Update 3.0 Game just crashes out of nowhere now. sad.",yes,crashes;save_progress;bugs,Casper,
+L075,44091668,after_english_positive,7816,244.25,after,2018-08-12,english,positive,3,0,31.2,False,False,"""WHY YOU SHOULD BUY NO MAN'S SKY?"" you asked.
+
+Because it manage to turn the table from MOSTLY NEGATIVE to VERY POSITIVE.
+I think that reason is enough for you. But, of course not. You're greedy and want full review, right?
+
+You can easily pull 20 hours imediately after you bought the game, and you'll think that there, still, so much things to do and contents to explore.
+
+If you ever play Creativerse, the got the same feel about it. Explore, craft, and explore again. But in term of content, I wish Creativerse has as much content as NMS, including the combat.
+
+It also feel as lonely as Subnautica. You're alone on your journey. The aliens you met play no significant role. If only it got NPC that act and do things, and as memorable as like NPC in The Witcher 3, I'm sure this also become the best game of the decade. So much potential, and so much room to improve. NMS prove that future open world games will be so much advanced, a big ass of data to download, and a Nasa's super computer to really escape the real world.
+
+There are still many player out there who don't like NMS, by saying it repetitive, laggy, bugs everywhere, etc etc. For casual gaming, I'd say this game is good enough to purchase on sale. I bought it for about USD $9 (50% disc. on my region) and not a single regret.
+
+I Love it and play it a lot.",yes,performance;multiplayer,Casper,
+L076,43855971,after_schinese_negative,737,46.062,after,2018-07-31,schinese,negative,1,0,56.0,False,False,游戏BUG太多好不容易完了6、7个小时一个BUG回到解放前。真的烦，游戏需改进,yes,save_progress;bugs,Casper,
+L077,43831178,after_english_positive,7816,244.25,after,2018-07-30,english,positive,2,0,37.9,False,False,"I think people latch onto the negatives of something far to easily. When you're looking at something just to find the flaws, you miss all the beauty it holds. Step back and look at the bigger picture. You may find something you like. I know i have. This game offers so much. Most games stick with one aspect, classifying themselves with a hard boundry to break out of.  Whether they focus on survival, simulation, building, story telling or exploration; I don't believe i've experienced all of them in a single game before. NMS invited all these aspects under one roof, giving each person a branch to climb on. I find myself actually excited to hit that play button. Everytime, journeying out on a different branch than the day before. Adding more worth and structure to the days previous. Making the big picture, far more beautiful.",no,,Casper,
+L078,43769639,after_english_negative,1341,26.82,after,2018-07-27,english,negative,0,0,88.6,True,True,"It takes a long time to figure it out, but even with all the updates, it's just makeup on a pig. The base game isn't fun, and this is coming from someone that loves sci-fi and space related games.
+
+Update: After a few more hours, I just want to say that I think NMS is the most bewildering game I’ve ever played. As much as I try to give it a chance, every time I play I walk away with the feeling that I’ve interacted with the most soulless entertainment I’ve ever come into contact with. I do commend them for figuring out that you can push meaningless updates to your “engoodened” game as a way of advertising for you next (probably soulless) game. Pretty smart stuff.
+
+I don’t know, look at Sean, does it seem like he’s a guy with a soul, or is he just some NPC Gek?",yes,content_depth,Casper,
+L079,43861501,after_english_negative,1341,26.82,after,2018-07-31,english,negative,1,0,0.5,False,True,I bought this game for two times and I refunded it twice. First right after launch only to see that the performance was abysmal. A second time just today after it crashed for the 3rd time in 30 minutes of playing time.,yes,performance;crashes,Casper,
+L080,43860072,after_other_negative,651,81.375,after,2018-07-31,russian,negative,4,0,0.4,False,False,"минимальные системные требования не соответствуют указанным.
+видеокарта geForce 740m
+процессор i7
+16гб оперативки
+на самых минималках 13 фпс
+спасибо за игру!",yes,performance,Casper,
+L081,42147330,before_english_positive,813,32.52,before,2018-05-20,english,positive,1,0,3.7,False,False,This game is chill af and scratches my space exploration itch.,no,,Casper,
+L082,42336324,before_english_positive,813,32.52,before,2018-05-28,english,positive,1,0,10.7,False,False,"This is my first review and I felt it necessary becasue of the lack of love towards this game. It says a lot that the devs are still working hard and trying to update this game, two years after its release.  Most AAA companies don't even do that!  This game is fun, yes...al beit, a very tiny bit repetative, but they are adding more and more stuff to keep you wanting to keep playing.  In other words, the entire gameplay the way it was meant to be played.  It's a great game and I only see it getting better!  Especially with the new Multiplayer coming up!!",yes,content_depth,Casper,
+L083,43350712,before_english_negative,139,4.212,before,2018-07-06,english,negative,3,0,11.9,False,False,"2 Years later and its Still a Swing and a miss. 
+
+Who would have thought that a game with so much development time and investment would be so devoid of any substance or character.
+
+Before i go into all the reasons why this game still falls flat on its face let me say that NMS is a very pretty game. Excluding the alien species which are basically Spore rejects (including the sounds they make), the landscape and vfx are all very well done.
+
+Sadly that is where the positive comments sort of just... run out.
+
+Upon starting a new game you are thrust onto a random planet with a damaged spaceship and excluding a very thinly spread beginner ""quest"" you are basically left to your own devices. This wouldnt be a problem in itself but the game is so lacking in any sort of immersion or connection with the player that you just sort of drift through the first few hours of gameplay doing nothing in particular, having no idea if you should be doing something important or not. The story is so weak and uncompelling that anyone could be forgiven for ignoring it completely. 
+
+A game of this apparent scale needs to get the player invested quickly, regardless of whether or not they choose to follow the story, there needs to be some feeling of attachment but NMS just leaves you feeling uninvested and bored.
+
+The premise of the game is good. You could if you so chose to, ignore the story and just do what you wanted, but for a new player, there is literally no introduction to anything in the game. You are basically thrown in at the deep end and expected to figure everything out including some of the most fundamental parts of the gameplay. This means that unless you spend time watching third party videos on youtube, you could spend weeks playing the game completely unaware of how your scanner works or many other important parts of the game which you aren't told.
+
+Hello games arent the only devs to completely overlook new players and rely on third parties to make tutorials but it is a trend which occurs with worrying frequency.",yes,content_depth;survival_onboarding,Casper,
+L084,42958497,before_english_negative,139,4.212,before,2018-06-23,english,negative,2,0,31.7,False,False,Who am i working for? Myself or the aliens. All the effort of mining searching for tech and building a base and all of this is for them? Injecting alien species into my home i have established no repore with and have no knowledge of the'yre culture. Are they then providing services for me or am i providing a foothold for them? Whats to stop them from inviting thier friends over for a gnip party.,yes,survival_onboarding,Casper,
+L085,43828328,after_english_negative,1341,26.82,after,2018-07-30,english,negative,2,0,5.5,False,False,GARBAGE!,no,,Casper,
+L086,43798769,after_schinese_negative,737,46.062,after,2018-07-28,schinese,negative,1,0,21.1,False,True,当时以为开发商带着钱逃跑，没想到依旧坚持更新，但是重复性依旧高，找个东西跑遍十几个星系，玩了20个小时没有什么目标，感觉很空无，虽然比以前好多了，但是跟玩家最早的期待来看，这款游戏还是个半成品。,yes,content_depth;trust_hype,Casper,
+L087,43760057,after_schinese_negative,737,46.062,after,2018-07-26,schinese,negative,0,0,0.9,False,False,"我不知道这个游戏的乐趣在哪里？宇宙？乱七八糟东平西凑的星球？开局莫名其妙到了一个无法生存的地方折腾我？ 
+
+朋友！你是要作开放世界的？ 还是要做社会现象大百科之 输在起跑线？？ 新手教程 我只能说。。杂乱无章
+
+我修个飞船 我都感觉自己可以造一个MC大楼了。。。",yes,survival_onboarding,Casper,
+L088,44151626,after_english_negative,1341,26.82,after,2018-08-14,english,negative,1,0,2.8,False,True,"A very strange post-update hype train has formed around NEXT.
+The game, in my opinion, is still very boring. Everything feels like a chore.",yes,content_depth,Casper,
+L089,42449211,before_english_negative,139,4.212,before,2018-06-02,english,negative,6,0,9.7,False,False,"not what developers promised, huge deception.",yes,trust_hype,Casper,
+L090,43745638,after_english_negative,1341,26.82,after,2018-07-25,english,negative,0,0,2.0,False,False,"This game is extremely poorly optimized. GTX 1080 SLI with 6700k. 32gb of ram and ssd.
+
+I tried running sli, I turned off sli completely for my computer to run one card. I couldnt even get 60fps at 2k in this game. It is a shame because the changes they have made look awesome and like the game would be fun. Too bad it is unplayable.",yes,performance,Casper,
+L091,43029497,before_schinese_positive,274,45.667,before,2018-06-25,schinese,positive,3,1,11.0,False,False,从小就有遨游太空的梦想，在茫茫星系中随意飞行，没有人能抵挡住这个诱惑。尽管这个游戏有很多地方不尽人意，长时间游玩后确实感觉玩法有些单一。但是我那个难以实现的太空梦在这里实现了，希望以后能有更多的内容。,yes,content_depth,Casper,
+L092,44101987,after_english_negative,1341,26.82,after,2018-08-12,english,negative,0,0,28.5,False,False,2 whole years after release and still full of game breaking bugs that ruin your save. I would have liked the game if it were at least playable. Garbage work.,yes,bugs,Casper,
+L093,42917401,before_english_negative,139,4.212,before,2018-06-22,english,negative,1,1,0.8,False,True,"The worst, most buggy and misleading game I have ever played. A complete mess. The promises that were made cannot even be fixed by the updates. The game is not as it should have been. Shame on you Hello Games",yes,bugs;trust_hype,Casper,
+L094,42076349,before_english_positive,813,32.52,before,2018-05-17,english,positive,1,0,0.6,False,False,So I just bought no man's sky on the PC I already have it on my PS4. But I saw there was a sale on Humble bundle so I decided to get it on PC and I love this game so much.  I'm so excited for the new update coming out and so glad that these developers keep on updating this game. I give no man's sky 9 out of 10.,no,,Casper,
+L095,42938199,before_english_negative,139,4.212,before,2018-06-22,english,negative,19,1,0.6,False,False,"My computer perfectly meets the recommended requirements, but the game runs at a constant 18 fps with the unlimited fps setting, and the graphics are forcibly set to low even when I changed them to high. It takes 10 minutes just to load into the game. As a bonus to the stupidity of this game, when you alt+tab out of it, it overrides your alt+tab so that you have to wait for the game to load so that you can get into the menu to exit the game. No Man's Sky is poorly optimized and must be fixed if they want any more money.
+
+I could probably tolerate the blandness of the game if the optimization was actually up to standards. I bet that the developers were so desparate to get more people to buy this game that they lowered the recommended/minimum requirements. Set up a Go Fund Me page if your that desparate! Don't lie to your community!",yes,performance,Casper,
+L096,43814293,after_schinese_positive,3115,311.5,after,2018-07-29,schinese,positive,2,1,32.4,True,False,"无人深空的斜坡建筑放置逻辑好像就是告诉我在这个游戏里面你只能拥有一个平房
+而不是拥有多层的豪华大别野",yes,content_depth,Casper,
+L097,43662259,before_english_negative,139,4.212,before,2018-07-21,english,negative,0,0,13.5,True,False,game still sucks,no,,Casper,
+L098,43743174,after_english_positive,7816,244.25,after,2018-07-25,english,positive,0,0,112.7,False,False,Rough Lanch but now I can finally say this is the game I saw in the trailer and a wonderful masterpiece to enjoy exploring with friends,no,,Casper,
+L099,43749721,after_english_positive,7816,244.25,after,2018-07-26,english,positive,1,1,12.8,False,False,hey if they keep this up it may be a better comeback than Rainbow Six. ;),no,,Casper,
+L100,43291424,before_schinese_positive,274,45.667,before,2018-07-04,schinese,positive,4,0,98.7,False,False,由于宇宙探索的体验过于超脱，缺乏想象力和哲学思维的人未必能接受这个游戏带来的冲击，喜欢刺激枪战的人可能会直接讨厌这个游戏,no,,Casper,
+L101,43241118,before_english_positive,813,32.52,before,2018-07-02,english,positive,7,1,26.3,False,False,Every update is making it better and worth the price. I am super exited for the NEXT update.,no,,Casper,
+L102,43994063,after_schinese_positive,3115,311.5,after,2018-08-08,schinese,positive,0,0,8.5,False,False,不忘初心方得始终,no,,Casper,
+L103,44924825,after_english_negative,1341,26.82,after,2018-09-25,english,negative,1,1,0.1,False,False,DOES NOT WORK,no,,Casper,
+L104,44289180,after_english_negative,1341,26.82,after,2018-08-21,english,negative,2,0,50.7,False,True,"It's a game
+i spent a good deal of time in it, i even got one of the endings, not that it matters because no matter how much time you put into it doesnt matter, thats why in theory it is a good game. if you havent seen the ending, spoil yourself now. 
+its dissapointing and thats why i cannot recommend. you can waste as much time as you want, even have some very profound thoughts while playing, but in the end this game leaves me dissapointed.
+
+I want no refund. I just recommend you do your research first and spoil the ending. 
+there is no big secret, but i wouldnt do it justice if i do it for you.",yes,content_depth,Casper,
+L105,43626361,before_english_negative,139,4.212,before,2018-07-19,english,negative,4,3,317.8,True,False,"This game was the biggest deception of 2016. The developers literally lied about the game and what you would be able to do in it. Years later after much polishing and updating, the game is still a clunky mess, not at all what we were promised. People are giving them credit for trying, but you can believe it won't sell right away.
+
+People, do you really like the game, or are you just happy to get free content? Its just Minecraft. Go play that.
+
+
+Update: They added capes. Remember when Runescape did that? It's still minecraft in space. If you have friends to play with it's sorta fun. Still wont recommend buying it new, but if you have it already, it's not half bad.
+
+
+UPDATE 2: Years later they're still updating the game still putting out free content, which shows how much of a grand deception this game was, if they still are making content years later, sales numbers aren't great I'm guessing. I will not reward the behavior of this developer by changing my review to recommended even though the game is now finally what they promised. I am looking forward to a new game from this studio though, because I think the lessons learned here should make for a great game. Or even a great sequel. It amazes me that anyone still plays this to be honest, but some people love it.",yes,bugs;trust_hype,Casper,
+L106,43738763,after_english_positive,7816,244.25,after,2018-07-25,english,positive,4,0,58.4,False,False,YES THIS GAME'S REVIEWS ARE RISING!!,no,,Casper,
+L107,41861451,before_other_negative,44,11.0,before,2018-05-05,koreana,negative,11,31,0.3,False,False,한번쯤 해보시길 추천합니다,no,,Casper,
+L108,43821274,after_english_negative,1341,26.82,after,2018-07-29,english,negative,1,1,17.6,False,False,"Honestly, how is anyone reccomending this game? This may be better than it was before, but it is in no way a finished game. The moments where the game works well is fun. When it doesn't work, which it is often, it's terrible. Please actually finish your game before selling it for full price.",yes,bugs;price_value,Casper,
+L109,42168609,before_english_positive,813,32.52,before,2018-05-22,english,positive,3,0,1.3,False,False,"Disclaimer: Got this game as a free code from Hello Games from the ARG a while back now.
+
+Okay I originally bought this game on PS4 on launch and due to not having a beefy pc and only now recent geting something with more than 1gb of vram I still have to say with my 1060 3gb the game is still unoptimized. I do love this game on PS4 having logged in over 100hrs into the game since its launch and with all the updates with all the updates I have say this game is worth having and playing. Although heavily suggest a price drop of below 40$ is optimal base price point for this game rather than the 60$. If you are intersteed purchase this game on sale cannot not stress enough unless you are already in love with game do not purchase it for $60.",yes,performance;price_value,Casper,
+L110,43396382,before_schinese_positive,274,45.667,before,2018-07-08,schinese,positive,0,0,0.6,False,False,好评吧，虽然我IMAC花屏--,no,,Casper,
+L111,43821538,after_other_positive,3082,616.4,after,2018-07-29,tchinese,positive,0,1,89.7,True,False,"Gameplay:
+☐ Awesome
+☐ Pretty good
+☑ Meh
+☐ Kinda disappointed
+☐ Bad
+☐ Hell no
+
+Graphics:
+☐ Masterpiece
+☑ Great
+☐ Good
+☐ Bad
+☐ Awful
+
+Audio:
+☐ Amazing
+☑ Very good
+☐ OK
+☐ Bad
+☐ Flashbang cover your ears
+
+Story:
+☐ Perfection
+☐ Solid
+☑ It's ok
+☐ Not great
+☐ Trash
+☐ None (No Story)
+
+Difficulty:
+☐ You need two brains
+☐ Hard
+☑ Normal
+☑ Easy
+☐ Baby
+☐ No brain needed
+
+Price:
+☐ Worth the price
+☐ Maybe Wait for sale
+☑ Wait for sale
+☐ Wait for a super sale
+☐ You need to wake up
+
+Summary:
+
+不可思議，遊戲從最初的發售窘境一路到現在，竟然還在更新 ! 遊戲所體現的精神實在讓人欽佩，不得不給一個好評了。",yes,price_value,Casper,
+L112,43796808,after_english_negative,1341,26.82,after,2018-07-28,english,negative,12,2,29.8,False,True,"Game itself is pretty fun if a little too grindy for me. But the optimization is horrid. With a 1080 ti i7 16 gig of ram and an ssd I dip into the 20's and stay there. I've tried every single ""fix"" and tweak that has been posted to no avail. If you plan on bying this game just beware.",yes,performance;grind,Casper,
+L113,44247536,after_english_negative,1341,26.82,after,2018-08-19,english,negative,4,5,101.4,False,False,only fun for an hour :/,yes,content_depth,Casper,
+L114,43760858,after_english_negative,1341,26.82,after,2018-07-26,english,negative,4,0,0.3,True,False,"Steer clear of this game if you have an Ultrawide (21:9 or 32:9) monitor. The menu is bugged, after changing to the native resolution in settings and restarting the game the menu bugs out after pressing ""Play"" and you cannot load a save. The only way to start the game is to go into the config files and manually change the resolution to 1920x1080..",yes,bugs,Casper,
+L115,44269507,after_english_positive,7816,244.25,after,2018-08-20,english,positive,2,0,34.3,False,False,Give this game a second chance,no,,Casper,
+L116,43749320,after_english_negative,1341,26.82,after,2018-07-26,english,negative,0,0,4.7,False,False,It's boring.,no,,Casper,
+L117,43608007,before_english_positive,813,32.52,before,2018-07-18,english,positive,4,0,187.9,False,False,"play the hell out of this game and love it 
+
+now i'm just waiting for the Multiplayer update which is coming soon 
+oh lets just hope it isn't another hype train that crashes
+Fingers crossed",no,,Casper,
+L118,43747597,after_english_positive,7816,244.25,after,2018-07-26,english,positive,2,0,136.8,False,False,"Vastly improved since launch as of the Summer 2018 update. Better visuals, performance, content, types of ships, balance of elements and the economy. Anyone who tried it before and put it down should pick it back up!",no,,Casper,
+L119,42617558,before_english_positive,813,32.52,before,2018-06-10,english,positive,2,0,53.1,True,False,0 to 100. that's no mans sky :),no,,Casper,
+L120,43783755,after_english_negative,1341,26.82,after,2018-07-27,english,negative,4,8,0.5,False,False,Bought the game because I totally thought they are going in the right direction with it. The fact that the game doesnt even support your native resolution proves me wrong. The game is upscaled from 720p console resolution and looks like s**t in 1440p. Everything is pixelated and the jaggies are everywhere. I really tried to give this game a chance but I cant recommend it to any person that plays on a monitor above 720p. No Mans Sky again shows why its rather a No Mans Buy. Console Port with terrible optimisation. Stay away.,yes,performance,Casper,
+L121,42642250,before_other_negative,44,11.0,before,2018-06-11,french,negative,0,2,0.8,False,True,Incomprehensible ?,no,,Casper,
+L122,43624348,before_english_positive,813,32.52,before,2018-07-19,english,positive,2,2,10.2,False,False,i luv me some sean murray,no,,Casper,
+L123,43745682,after_english_negative,1341,26.82,after,2018-07-25,english,negative,1,2,22.6,False,False,Game is wide as ocean but shallow as a puddle. Updates are not enough to change the boring and repetitive core of the game. I hope the Devs for still trying to resurrect no man's sky but I think they should move on and make another game from scratch learning from their mistakes,yes,content_depth,Casper,
+L124,42501532,before_english_negative,139,4.212,before,2018-06-05,english,negative,4,3,8.8,False,False,fuck this game and the devs,no,,Casper,
+L125,43737258,after_english_negative,1341,26.82,after,2018-07-25,english,negative,5,1,22.7,True,False,"I cant express in words how boring this game is, play if you are at breaking point",yes,content_depth,Casper,
+L126,43751743,after_english_positive,7816,244.25,after,2018-07-26,english,positive,0,0,12.5,False,True,Awesome visuals. Engaging music and Grand adventure.,no,,Casper,
+L127,43089380,before_english_positive,813,32.52,before,2018-06-27,english,positive,7,0,25.2,False,False,the combat needs a good amount of work because the enemys in the game like the pirates are aimbots and never miss.,yes,combat,Casper,
+L128,43810407,after_english_positive,7816,244.25,after,2018-07-29,english,positive,1,0,76.2,False,False,"Totally worth it, this game is now everything we wanted at launch and more.",no,,Casper,
+L129,43624172,before_english_negative,139,4.212,before,2018-07-19,english,negative,11,3,19.0,False,False,"The games played by the dev at the launch of this game will never excuse how the game turns out later. i will never condone the actions of a man that leads the masses into deciet. And this game was only deciet. It means nothing to me that hes trying to polish this turd. The damage has been done, and trust broken. Eat shit sean",yes,trust_hype,Casper,
+L130,44775869,after_english_negative,1341,26.82,after,2018-09-17,english,negative,2,0,494.8,False,False,"After the recent NEXT update, which severely disrupted older saved games by reverting the player to a newbie-like status and deleted all bases, the number of bugs in this title has proliferated. It is rife with broken missions, random item disappearances, and even basic UI problems. In the past two weeks, the game has also begun crashing to desktop -- while this is rare, it does leave progress un-saved. The new weekly content (which now isn't being delivered consistently) interferes with normal game progression.
+
+At this point, I'm frustrated to the point of quitting, because new bugs are being introduced with each patch while existing bugs remain un-fixed. If you're thinking about playing -- better give it another few months to bake. It's better than the big lie of initial launch, but it's still unacceptably buggy by any reasonable standard.",yes,crashes;save_progress;bugs,Casper,
+L131,43776072,after_schinese_negative,737,46.062,after,2018-07-27,schinese,negative,0,0,0.8,False,True,垃圾游戏 一直闪退 试了好多方法就是 一直闪退,yes,crashes,Casper,
+L132,43900870,after_english_negative,1341,26.82,after,2018-08-03,english,negative,4,1,1.2,False,False,No Mans Fun,yes,content_depth,Casper,
+L133,43698870,before_english_negative,139,4.212,before,2018-07-23,english,negative,0,2,56.8,True,True,Every Mans Cry,no,,Casper,
+L134,42472517,before_english_negative,139,4.212,before,2018-06-03,english,negative,3,0,34.0,False,False,"Thanks to Hello games, this would be the last pre-order title I ever buy.
+While they may be good intended, and with benifit of doubt.
+
+This burnt me hard.",no,,Casper,
+L135,44040307,after_english_negative,1341,26.82,after,2018-08-10,english,negative,3,1,19.6,False,False,"mp added wow gj, still tons of bugs, unplayable game. sometimes can lose all progres sometimes when u start custom missions u just die, cant repair frigates. receive random damage and more and more of similar bugs. 60 $ for sutch game not worth",yes,bugs;price_value,Casper,
+L136,43389704,before_other_negative,44,11.0,before,2018-07-08,portuguese,negative,3,7,13.8,False,False,bela bosta,no,,Casper,
+L137,43706338,before_other_positive,276,92.0,before,2018-07-23,brazilian,positive,12,0,32.0,False,False,"Um sonho de jogo para os amantes da astronomia e todo o espaço, muito bem retratado e o primeiro jogo verdadeiramente de mundo aberto.
+Curte explorar ? Curte vagar sem rumo e sem regras por ai ? Este é o jogo !",no,,Casper,
+L138,43650077,before_english_positive,813,32.52,before,2018-07-20,english,positive,1,0,22.2,False,False,This game has improved so much since its initial release. I recommend it a lot if you're looking for an awesome space game.,no,,Casper,
+L139,44382834,after_english_negative,1341,26.82,after,2018-08-26,english,negative,5,1,16.0,False,True,"No Man's Sky, never in the history of gaming has someone dropped their price and once a new update came out make the game full price again. You need to get your act together. This is worse or the same has Fallout 4's creation club. I cannot see how the name of God that you guys are still around. You can't promise something and then never preform.",yes,price_value;trust_hype,Casper,
+L140,45218136,after_schinese_negative,737,46.062,after,2018-10-11,schinese,negative,3,4,16.8,False,False,体验总是很古怪，主线不清晰。各种操作和飞行、穿越等系统如隔靴挠痒，不舒服。,yes,controls_ui;content_depth,Casper,
+L141,43803370,after_english_negative,1341,26.82,after,2018-07-28,english,negative,1,0,6.8,False,False,"It's still poorly balanced, tedious gameplay. Don't be fooled by the more positive recent reviews, it still isn't fun to play.
+
+A word of warning, if you purchased this game once and returned it (for being un-fun) steam counts your first-play playtime toward your refund counter.",yes,content_depth,Casper,
+L142,43268344,before_english_positive,813,32.52,before,2018-07-03,english,positive,3,0,187.7,True,False,"I had a lot of fun in this game until now. I didn't know the game until now, don't know what problem it had or what they promised. But the game right now it is fun and awesome.
+No micro transaction, free updates and a lot to do in game.
+
+Edit: I am back after some more h in game and the game it is fantastic. I am rly glad that i didn't look at the negative review and bought the game( even if i was a little sceptic at first ). You can build a base, make exocraft to explore faster, have a ship, have a freaking freighter. You can do quests, or trades or explore or be a pirate or hunt pirates. And there is the main quest too. For a sandbox it is awesome, it is not too easy but not too hard to understand, everything consume fuel, you suit, ship etc so you need to plan a little ahead. All i can say its that it is an AWESOME game !
+
+Edit: If i liked the game before Next update, now i just LOVE it ! They did a lot of improvements, and i mean a lot, it almost feel like a different game. 10/10 !",no,,Casper,
+L143,43845999,after_english_negative,1341,26.82,after,2018-07-31,english,negative,2,0,12.5,False,True,"You had like what? 3 years to try to fix this game? 
+Nice that it has multiplayer now but it is buggy as hell. 
+I have reverted back to the ""warp to new system"" quest 2 times while playing with friends, forcing me to go on a 8 hour long search for warp drive fuel. 
+Another friend found a new ship, landed it and it promptly disappeared. 
+There are countell other annoying bugs. 
+This game isnt even worth the sale price of $30...",yes,bugs;price_value,Casper,
+L144,41825437,before_english_negative,139,4.212,before,2018-05-03,english,negative,2,3,0.3,False,False,"Refunded on SALES... This game is such a flop and it should be called Big Fat Lie LUL
+Dont waste your money on this garbage",yes,price_value;trust_hype,Casper,
+L145,43785240,after_english_positive,7816,244.25,after,2018-07-27,english,positive,2,0,17.6,False,False,Top 10 Anime Comebacks,no,,Casper,
+L146,43846599,after_english_negative,1341,26.82,after,2018-07-31,english,negative,0,1,0.6,False,False,"This game is fun and all. They've improved it alot since launch date, but it was too much space and not enough FPS for me.",yes,performance,Casper,
+L147,42979495,before_english_negative,139,4.212,before,2018-06-23,english,negative,4,3,0.4,False,True,"This game is terrible, buy Subnautica, its cheaper and better made. This game should be called Worth No Mans Time.",no,,Casper,
+L148,43891621,after_schinese_negative,737,46.062,after,2018-08-02,schinese,negative,0,1,62.0,False,True,"游戏全是BUG,完全不推荐买，任务全是BUG，动不动就卡了，卡了整个存档就废了因为后面造东西的图纸就是靠任务给的，没了还玩啥？游戏是个好游西，买游戏送一堆BUG很不错，辛辛苦苦玩的存档随便卡个任务就废了，特别是造终端的一系列任务，动不动就给你卡住呵呵呵，我玩了五个存档不是这个任务BUG就是那个BUG呵呵呵了",yes,crashes;save_progress;bugs,Casper,
+L149,43736320,after_other_negative,651,81.375,after,2018-07-25,french,negative,1,4,1.7,False,False,Le système de construction est vraiment pitoyable ! Minecraft a encore de beau jours devant lui.,yes,content_depth,Casper,
+L150,43614918,before_english_positive,813,32.52,before,2018-07-19,english,positive,6,0,105.4,False,False,"I waited to buy the game until it was on sale and had some updates. I don't know what it was like at release, but now it's definitely worth playing.",no,,Casper,
+L151,41957142,before_english_negative,139,4.212,before,2018-05-10,english,negative,12,5,9.7,False,False,"Visually this game is amazing. The tutorial is very confusing and annoying so if you don't know what to do you'll die very easily. Once you finish the tutorial the main ""campaign"" is also kinda vague. Many different side quest pop up and they're all very scattered. You aren't allowed access to pve until around 9 hours into the game. Ship mechanics also get annoying and if you run out of plutonium for your ship and is on a planet with low plutonium it takes too long to get some. I wish I could be doing pointless side missions with friends.",yes,grind;content_depth;survival_onboarding,Casper,
+L152,42905882,before_english_negative,139,4.212,before,2018-06-21,english,negative,11,0,18.2,False,False,"No Mans Sky is a massive case of ""vast as an ocean, shallow as a puddle"". The core gameplay loop of gathering resources to build more stuff to gather more resources gets extremely repetative because the systems of the game are very shallow. There is very little depth to anything. 
+
+Even without considering the repetative gameplay loop and just focusing on discovery and enjoying the worlds: The automatically generated worlds are actually very bland. Once you've seen a handful, you quickly start to realize the planets are just sort of recolorings and slight tweaks of the same thing. 
+
+The enemies (Sentinels) are profoundly annoying and more of a nuisance than dangerous. The animal life is lifeless and has terrible AI, and predators are - again - not dangerous. The rest of the enviromnents are barren wastelands. The points-of-interests on planets are the same 5-10 things quite literally copy and pasted over and over again, and it's like that on every single planet you go to. 
+
+There's talk of the NEXT update finally delivering on the experience you might expect from this. The same thing was said about the last update, and there's no reason to beieve the game will be significantly improved. This is likely my most significant example of buyers remorse.
+
+No reason this should still be $60, and by no means should you pay it. The game has not been significantly improved as others may make it seem. Hello Games may seem like they've improved it - and they have added to the game - but it's still simply not nearly enough. They are hoping that you, as a consumer, will be just curious enough to try it out because it might not be as bad as everyone made it seem because the visuals look pretty and the concept is cool.",yes,grind;content_depth;combat;price_value,Casper,
+L153,43174125,before_english_positive,813,32.52,before,2018-06-30,english,positive,0,0,87.9,True,True,good now,no,,Casper,
+L154,43855430,after_other_negative,651,81.375,after,2018-07-31,koreana,negative,0,0,7.5,False,False,"많이 나아지긴 했다만 아직도 버그가 너무 많음....
+
+돈내고 스트레스 받기 싫어서 당분간은 봉인",yes,bugs;price_value,Casper,
+L155,43729686,after_english_negative,1341,26.82,after,2018-07-25,english,negative,2,0,4.6,False,False,"Refunded it when it came out because it was bad, now it's still bad,",no,,Casper,
+L156,44157983,after_schinese_negative,737,46.062,after,2018-08-15,schinese,negative,0,1,5.0,False,True,只能说，对新手不友好0000,yes,survival_onboarding,Casper,
+L157,43739053,after_schinese_positive,3115,311.5,after,2018-07-25,schinese,positive,0,0,23.8,False,False,求求你赶紧把输入法的BUG给修复了吧！,yes,controls_ui,Casper,
+L158,42500849,before_english_positive,813,32.52,before,2018-06-05,english,positive,5,0,19.4,True,False,I got this game when it first came out on playstation.,no,,Casper,
+L159,43755283,after_schinese_positive,3115,311.5,after,2018-07-26,schinese,positive,1,0,3.7,False,False,知错能改 善莫大焉,no,,Casper,
+L160,43960011,after_schinese_positive,3115,311.5,after,2018-08-06,schinese,positive,0,0,1.1,False,False,"游戏厂家我很喜欢,但是你们游戏的优化太差了",yes,performance,Casper,
+L161,43926087,after_english_negative,1341,26.82,after,2018-08-04,english,negative,9,1,0.3,False,False,"I bought this game when it first released maybe around 2 years ago but it was poorly optimized at the time so I had to refund it.
+
+Seeing the recently reviews and hearing good stuff about the new update, I decided to take advantage of the fact that the game is on 50% sale and give it another try.
+
+Sadly, the game disappointed me yet again. Firstly, it is still not yet optimized - I have a GTX1070  with 32GB RAM and other high end PC parts, yet the game constantly stutters and has massive fps drops. I checked with a few friends who got the game and 2 of them confirmed to have the same issues and all 3 of us ended up refunding the game yet again. 
+
+However, the fps issue was not the main reason to refund the game. The gameplay is extremely boring and this is just my opinion. It sucks that you need to keep mining for resources and repairing your kit pretty much every few mins in order to survive coz of the radiation. What if I just wanna explore the world and see what's around? 
+
+Maybe I'm just too impatient but I had high hopes for this game and its a definite no for me in the end.",yes,performance;grind;content_depth,Casper,
+L162,42946874,before_english_negative,139,4.212,before,2018-06-22,english,negative,2,1,36.0,False,False,lazy,no,,Casper,
+L163,41994527,before_schinese_negative,21,2.625,before,2018-05-12,schinese,negative,1,0,2.7,True,False,不好玩,no,,Casper,
+L164,43074849,before_english_negative,139,4.212,before,2018-06-26,english,negative,15,8,1.5,False,False,Im just glad it was so terrible I was bored before the refund period was up.,yes,content_depth;price_value,Casper,
+L165,43803635,after_english_negative,1341,26.82,after,2018-07-28,english,negative,1,3,31.5,False,False,"Amazing game, but:
+
+GeForce GTX 860M    4.0 GB
+Intel(R) Core(TM) i7-4810MQ CPU @ 2.80GHz  + 2.80GHz
+RAM 16 GB
+Microsoft Windows 8.1 (build 9600), 64-bit
+
+
+CAN´T EVEN GET 20 FPS.  (all settings low )",yes,performance,Casper,
+L166,43665336,before_other_positive,276,92.0,before,2018-07-21,russian,positive,31,12,56.0,False,False,"какое бы обновление ни выходило, всегда найдутся ""специалисты"" из института по определению качества контента. надеюсь ноющие раки не появятся больше в игре, те, что в 2016 г. вернули деньги. 
+не вздумайте покупать игру снова и по скидке особенно, вы просто зажравшиеся биомасса, вы недостойны этой замечательной игры с пометкой ""не для всех"". хавайте свою казуальную хpeнь и отстаньте от игры уже, критики диванные.
+с учётом всех обновлений и то, что будет впереди, игра уже должна стоить не менее 3499 руб. ($ 60)
+нытики, не захлебнитесь в своих соплях! к мамке сбегайте ещё поплачьтесь что онлайна не завезли и графон не такой как в трейлере...",no,,Casper,
+L167,43702405,before_english_positive,813,32.52,before,2018-07-23,english,positive,11,0,70.0,False,False,"It's literally not the horrible game we got at launch anymore. It's grown into something more and more overtime and with the NEXT Update, basically everything that was promised is finally here. 
+
+This is one of the greatest comebacks of gaming and even though I used to initially want to refund this game, I'm glad I didn't because finally I think this game has become worth my money.
+
+I will continue to support HG as long as they continue to support NMS. I can also finally say that and not feel ashamed about it.",no,,Casper,
+L168,41803164,before_english_negative,139,4.212,before,2018-05-01,english,negative,12,0,11.5,False,False,This game is not worth the price of an acutal $60 game. And the fact that the company behind this feel that this game is still worth buying at this price is crazy. I could only recommend this game if it was $20 or less.Not worth wasting to much of hard earned money.Look at the online review for this game and you'll see why.,yes,price_value,Casper,
+L169,43801377,after_english_negative,1341,26.82,after,2018-07-28,english,negative,2,1,54.5,False,False,I was one of the few people out there who couldn't care less about multiplayer and was actually enjoying the game the way it was. Then they released the NEXT update and it blew away my saved game and all my progress.. cheers devs.. Not recommending this game after losing literally months of gameplay.,yes,save_progress,Casper,
+L170,44065803,after_english_negative,1341,26.82,after,2018-08-11,english,negative,1,1,19.0,False,True,Still shit game,no,,Casper,
+L171,42991934,before_schinese_negative,21,2.625,before,2018-06-24,schinese,negative,0,0,0.1,False,False,垃圾游戏,no,,Casper,
+L172,42681791,before_english_negative,139,4.212,before,2018-06-12,english,negative,5,3,16.3,False,False,"I was one of the pre-order idiots. 
+The game was an absolute car crash in terms of what was advertised vs what was delivered.
+Even after so many updates, It's still not something I'm interested in any more.",yes,trust_hype,Casper,
+L173,44362941,after_schinese_positive,3115,311.5,after,2018-08-25,schinese,positive,0,0,53.1,False,False,话说。。我特么玩了30多个小时了。。在一个星系挖回收模块以后。。不管是用传送门还是用曲速电池跃迁都会闪退。。为什么啊,yes,crashes,Casper,
+L174,43919882,after_english_negative,1341,26.82,after,2018-08-04,english,negative,0,0,28.8,False,False,"Dont bother, this developer can't clean up game stopping bugs years after release.  I picked it up deeply discounted and it's not worth that.  Plays like an early access game.",yes,bugs;price_value,Casper,
+L175,44763433,after_other_negative,651,81.375,after,2018-09-16,french,negative,2,1,8.9,False,True,Ce jeu plante au bout de dix minutes,yes,crashes,Casper,
+L176,44738360,after_english_negative,1341,26.82,after,2018-09-15,english,negative,2,0,6.3,False,False,"Lame and boring... I got sucked in after the recent update, wish I could exchange it!",yes,content_depth,Casper,
+L177,43729042,after_schinese_positive,3115,311.5,after,2018-07-25,schinese,positive,4,0,27.1,False,True,从当初预购后的失望透顶，到今天的惊喜之作，着实体现了制作组的弥补之心。想当初应该是牛吹大了，好在经过了两年时间，制作组将整个游戏重制了一遍，逐步加入了当初宣传的那些内容，这之间肯定经历了重重困难。不过还是非常看好这个制作组的，因为确实对玩家的抱怨做出了实打实的回应。希望能推出越来越好的游戏。,no,,Casper,
+L178,42152581,before_english_negative,139,4.212,before,2018-05-21,english,negative,0,0,12.0,True,False,"Half the tutorial mechanics aren't explained at all, and Google tends to return results from old versions of the game. Not at all worth the frustration.",yes,survival_onboarding,Casper,
+L179,44154011,after_english_negative,1341,26.82,after,2018-08-15,english,negative,2,0,45.8,False,False,"I am here, after 40 hours of trying to find SOME enjoyment in No Man's Sky, to confirm for you that it is a joyless chore-trap. Take everything you dislike about MMOs and procedural generation and craft it into a single-player experience that is actively hostile to the players enjoyment, and you have NMS. No amount of expectation-setting or modding can change this. I made this sacrifice so you don't have to.",yes,content_depth,Casper,
+L180,43621017,before_english_negative,139,4.212,before,2018-07-19,english,negative,4,3,0.2,False,False,Why it is not support for 21:9 screen? I need to refund,yes,performance,Casper,
+L181,43660945,before_schinese_negative,21,2.625,before,2018-07-21,schinese,negative,1,1,8.3,False,False,时隔多年，又想骗我去翻垃圾堆？,no,,Casper,
+L182,43742215,after_english_positive,7816,244.25,after,2018-07-25,english,positive,0,0,98.4,False,False,"Put in many hours at release and truly enjoyed the base game... but eventually felt like it had run out of content. With the release of NEXT, NMS appears to be realizing the original dream of the game. Deeper gameplay + multiplayer. Always felt like I got my money's worth out of the original release, so kudos to this development team to bring the dream to fruition.",yes,content_depth,Casper,
+L183,43765637,after_english_positive,7816,244.25,after,2018-07-26,english,positive,1,0,25.5,False,False,yeahh,no,,Casper,
+L184,44276667,after_english_positive,7816,244.25,after,2018-08-20,english,positive,1,0,27.3,False,False,"Good.... Not perfect, but good....",no,,Casper,
+L185,43744353,after_english_positive,7816,244.25,after,2018-07-25,english,positive,7,0,6.2,False,False,is good now,no,,Casper,
+L186,43759633,after_english_positive,7816,244.25,after,2018-07-26,english,positive,0,0,28.4,False,True,From garbage to great in one day,no,,Casper,
+L187,43620634,before_schinese_positive,274,45.667,before,2018-07-19,schinese,positive,3,1,41.6,False,False,联机要来了 给个好评吧,no,,Casper,
+L188,43938563,after_english_positive,7816,244.25,after,2018-08-05,english,positive,0,0,29.8,False,False,"If you don't like grinds DO NOT GET THIS GAME. If you like exploration with or without friends you might be interested. Deffinetly better with friends because you can gather resources alot quicker but its a good game, lots to do and great to just ""switch off"" your brain to",yes,grind,Casper,
+L189,44049944,after_other_negative,651,81.375,after,2018-08-10,japanese,negative,9,1,52.6,False,False,"オススメするか？しないか？と問われたら超個人的にはオススメしない
+
+動画などで序盤をちょろっと視聴した程度のイメージだと
+やっていくうちに「思ってたんと違う」と思う人も多いハズ・・・
+
+
+このゲームに向かないかも ： 突如放り出されて好きにやれと言われる方が好きな人
+このゲームに向いてるかも ： ストーリーないとダメ
+
+
+50時間もプレイして漸く気づいたこと
+・ストーリー進めないと何もできない
+・ストーリー進めれば超巨大貨物船すら無料で手に入る（この時点でやめました）
+・新しくできることを増やすためのクエストがめっちゃやらされてる感がすごくなる
+
+
+超巨大貨物船を手に入れようと頑張っていて、ストーリーもある程度進めないとダメな気がして進めていくと
+突如超巨大貨物船が貰えた
+何を言っているのかわからねーと思うが（略）
+
+
+「基地を拡張するために生物を雇いなさい」
+きたこれ！
+「〇〇をする為に〇〇しなさい」
+「〇〇をする為に〇〇してください」
+「〇〇をする為に〇〇してきて」
+もうヤダこのゲーム・・・・
+
+
+宇宙船に関してはベースコアがあって付属パーツがランダムで組み合わされているのかな？
+
+ベースコアに付属パーツ・・・！！
+
+何で個人で勝手にカスタマイズできる仕様にしなかった？
+ちなみに船体のカラーリングすらもたぶんできない
+ちなみにちなみに船は売れません
+買えるけど売れません
+交換できるけど売れません
+最大保有数6？
+
+余談ですが、宇宙船は拾えるのでコツ？基礎？を掴むと藁しべ長者的に交換だけで高額な宇宙船に乗り換えられます
+最低限飛べる程度の修理だけで
+
+
+
+超個人的な感想を言わせてもらうと
+・取っ付き易いが凄く底の浅いゲームといった印象
+・X3：TC/APやサンドボックス系ゲームを想像してると無駄な買い物になる可能性が高いかも？
+
+
+まぁ、不満が多い＝惜しい？残念？なゲームと言えるのかもね？",yes,content_depth,Casper,
+L190,44037967,after_english_negative,1341,26.82,after,2018-08-10,english,negative,1,0,1.4,False,True,still trash.,no,,Casper,
+L191,43969141,after_english_negative,1341,26.82,after,2018-08-06,english,negative,3,0,79.5,False,False,"At first the game is amazing, beautiful graphics, infinite possibilities, great UI and overall playability.
+
+25 hours in you will start noticing bugs like floating buildings so high into the air you can't reach them.
+
+30 hours in and the freighter you got at the start of the game begins bugging out your missions because it counts your freighter as a base but you need to do your mission at your planetary base due to certain items that you can't place down in a freighter but the game won't let you.
+
+35 hours in game and the base you built becomes useless because your buildings are underground and the game decided to fill the hole.  (Opened building door and entire building is now filled with soil)
+
+60 hours in and you realize that the friends you are playing with can't interact with the stuff in the cool base you all built together so you have to figure the radius of land that your base claims when established so that you can triangulate the cluster of bases you will have to build and have your land overlapping so that all of your stuff can be together.
+
+70 hours in and you find out that the main storyline is bugged so that you cannot complete missions due to having the mission but the objective area does not exist.
+
+Don't take my word for it, Google is your friend.  This game is riddled with bugs, my friends and I have spent more time working around the issues than playing the game.  Granted the multiplayer aspect is new but to me it feels like Hello games needed multiplayer that they coded a tiny part of it into the game and is now playing catch up.
+
+The company is releasing a lot of fixes very often so maybe they will make it right...but as of now I have to say no.",yes,bugs;multiplayer,Casper,
+L192,43833663,after_english_negative,1341,26.82,after,2018-07-30,english,negative,3,1,1.2,False,True,Just. So. Boring.,yes,content_depth,Casper,relabeled after agreement check: boring is content_depth in TOPICS.md
+L193,43898826,after_english_positive,7816,244.25,after,2018-08-02,english,positive,1,0,19.5,False,False,Great game now. This has been patched more than Adrian Carton de Wiart.,no,,Casper,
+L194,44896520,after_other_positive,3082,616.4,after,2018-09-23,french,positive,0,0,43.3,True,False,le plus beau comeback de l'histoire du jeu video. chapeau pour le travail realisé ces 7 dernieres années,no,,Casper,
+L195,43979379,after_english_negative,1341,26.82,after,2018-08-07,english,negative,1,0,89.3,True,False,"All New polish of the same tedious rubbish - BTW, you can pick up 10 litres of paint from any hardware store with a brush for say a fifth of the cost. Apply one coat at a time to nearest wall and watch it dry, enjoy!",yes,content_depth;price_value,Casper,
+L196,42141803,before_english_positive,813,32.52,before,2018-05-20,english,positive,20,2,114.4,False,False,"Everyone knows how this game was hyped by the developers and what was really there at launch. There's a billion reviews on here already about that period, so I'm not going to go there. I'll review the game as-is, today.
+
+The good:
+
+- Massive universe to explore
+- Interesting storyline that explains all the mechanics
+- Lots of different ships
+- Interesting upgrades for ship, weapon (multitool) and exosuit
+- Base building with specialists in it for more missions
+- Buying your own freighter
+- Driving around world as opposed to walking
+- Creative mode for when you think there's too much grinding
+- Survival mode for when you think there's not enough grinding
+- Flying mechanics with a controller are great
+
+The bad:
+
+- AA is blurry as hell
+- Performance difference between high and ultra is insane, and you can't tell the difference because of the blurry AA
+- DSR not properly supported
+- Massive universe, but shallow
+- Grindy, especially if you want to upgrade ships or buy a freighter
+- Still full price
+- Flying mechanics with mouse/keyboard are not so great
+- No way to turn off ugly filters (bu there's mods for that)
+
+All in all, I think this game turned out really well and I'm glad that Hello Games is still bringing out these massive updates, despite fairly low player counts. Please bring back SSAA and give us a rendering resolution slider.",yes,performance;content_depth;price_value,Casper,
+L197,42428629,before_english_positive,813,32.52,before,2018-06-01,english,positive,5,0,5.8,False,False,"Hello Games hyped up a game in 2016 that made it seem like we'd all finally be getting a game that lets us explore amongst the stars with our friends and be able to have amazing in space dog fights. They obviously fell short. While I don't necessarily agree with how high the price is now, it does make up for the fact that they've cranking out massive updates over the past couple years.
+
+This is a developer that doesn't abandon their craft when they know it can be improved. 
+
+Thank you Hello Games for your continued effort to make something amazing.",yes,price_value;trust_hype,Casper,
+L198,41968230,before_english_negative,139,4.212,before,2018-05-10,english,negative,7,3,60.3,False,False,"over hyped, did not live up to its potential...
+
+NO MANS LIE!",yes,trust_hype,Casper,
+L199,43743442,after_english_negative,1341,26.82,after,2018-07-25,english,negative,7,3,48.4,False,False,"If I could sum this game up in one word it would be ""premature"".
+
+First off, as the header suggests, this game was not finished at launch and is still not finished as of the NEXT update which was supposed to be this game's saving light. Unfortunatly the community of this high potential game have been dissapointed time and time again by Hello Games, the developers. The base game was as many people know promised to have full multiplayer support with near infinite possibilities of worlds to discover and colonise. All of that fell apart at the launch of the game where some of these features were withdrawn from the game and some where just never implemented which left too many members of the community stranded with a game they could not refund due to the exceedingly long introduction when the game first came out and was not what they were expecting from the features advertised prior to the game's release.
+
+Now, the NEXT update, again another premature release from Hello Games which was a definate improvement over any of the other updates released just from the sheer amount of content and changed added to the game. However the update also left alot to be desired, this could be the lack of optimisations made for lower end clients and even high end PCs and can also be the amount of bugs and issues not accounted for when transittioning from single to multiplayer. Like issues when your friend dissconnects inside of your freighter and you move it, they rejoin and just die because they haven't moved with the ship. I think I speak for alot of people when I say that this update was supposed to deliver alot more of a streamlined experience in playing the game with friends without all the unneccisary bugs that came with it. Hello Games were clearly not ready to release this update and many other minor releases when they did as the present issues could have been avoided quite easily if they had just done more bug testing for issues that link the singleplayer and multiplayer side of No Man's Sky. On the other hand the content that was released in this update works great and still looks as beautiful as ever dispite the still ever-repeating planet features and looks. (This was also supposed to be improved on in the NEXT update.) 
+
+As of right now, I cannot recommend this game just beacuse of the amount of issues multiplayer has in it, however if you want a single player experience for whatever reason then I do recomend this game because the majority of the singleplayer bug, issues and features have accutally been improved with the exception of optimisation.
+
+Finally I feel really bad for you if like me you preordered the game for like £45.00 and still haven't had a product worth £20.00.
+
+Full list of issues I have found within the first day since NEXT release alone:
+list]
+    [*]Friends die when a freighter is moved when they are dissconnected inside of it.
+    [*]Random crashes, which I don't think are a huge issues normally, cause not only setbacks but can sometimes cause players to randomly lose entire inventories for no reason.
+    [*]Stuctures placed can sometimes not update for all players at the same time, for example one player places a doorframe, it doesn't update for the other player and you can walk through but they can't.
+[*]
+[/list]",yes,crashes;bugs;multiplayer;price_value;trust_hype,Casper,
+L200,42646442,before_english_positive,813,32.52,before,2018-06-11,english,positive,3,0,54.9,False,False,"Great game, unlike anything I've ever played.",no,,Casper,
