@@ -15,6 +15,8 @@ We build weekly complaint topics from Steam reviews. The goal is to help a game 
 | `data/raw/nms_reviews_<update>.jsonl.gz` | Every review written inside one update's window (foundation, atlas_rises, next, beyond, expeditions) |
 | `data/raw/*_meta.json` | Window, pull time, number of reviews and API pages for each raw file |
 | `data/helldivers2_*.csv`, `data/raw/helldivers2_reviews_120d.jsonl.gz` | Helldivers 2 data from the proposal (16 Nov 2026) |
+| `data/helldivers2_updates.csv` | The nine Helldivers 2 versions in the window, major or patch, for the backtest |
+| `data/labels/` | Hand-label samples and labels for both games, and the labeling guide |
 | `outputs/` | Profiles (`*_profile.json`) and figures |
 
 Update windows (UTC dates; the end date is exclusive):
@@ -66,24 +68,30 @@ The windows for the other updates are in `data/nms_updates.csv`. Profile the win
 
 `profile_sample.py` and `make_figures.py` are the Helldivers 2 profile and chart from the proposal.
 
-Draw the 200 reviews for hand labeling (fixed seed, so it always gives the same reviews):
+### Hand labels
+
+We hand label 200 reviews per game. The three scripts take `--game hd2` (Helldivers 2) or `--game nms` (No Man's Sky, the default); `games.py` holds each game's files, split date and sampling quotas. How to label is in `data/labels/LABELING_GUIDE.md`; the topics are defined in `TOPICS_HD2.md` and `TOPICS.md`.
+
+Draw the sample (fixed seed, so it always gives the same reviews; it refuses once labeling has started):
 
 ```bash
-.venv/bin/python make_label_sample.py
+.venv/bin/python make_label_sample.py --game hd2
 ```
 
-It writes `data/labels/next_label_sample.csv`: 200 reviews from the NEXT window in twelve strata (before/after the update; English, Simplified Chinese or other; negative/positive), with a weight per row. How to label them is in `data/labels/LABELING_GUIDE.md`, and the topics are defined in `TOPICS.md`. Label them on a local page (standard library only) at http://127.0.0.1:8765:
+It writes `data/labels/hd2_label_sample.csv` (`next_label_sample.csv` for No Man's Sky): 200 reviews in twelve strata (before/after the key update; English, Simplified Chinese or other; negative/positive), with a weight per row. Label them on a local page (standard library only) at http://127.0.0.1:8765:
 
 ```bash
-.venv/bin/python label_app.py --labeler <your name>
+.venv/bin/python label_app.py --game hd2 --labeler <your name>
 ```
 
 Compare the hand labels with the keyword labels (works on a partly labeled file too):
 
 ```bash
-.venv/bin/python evaluate_labels.py
+.venv/bin/python evaluate_labels.py --game hd2
 ```
 
-It writes precision and recall per topic to `outputs/label_eval_topics.csv`, the totals per language, complaint detection against the negative-review baseline and labeler agreement to `outputs/label_eval.json`, and every false positive and false negative to `outputs/label_errors.csv`.
+It writes precision and recall per topic to `outputs/<game>_label_eval_topics.csv`, the totals per language, complaint detection against the negative-review baseline and labeler agreement to `outputs/<game>_label_eval.json`, and every false positive and false negative to `outputs/<game>_label_errors.csv`.
+
+`data/helldivers2_updates.csv` lists the nine Helldivers 2 versions in the window (7.0.0 to 7.2.3) for the backtest. Steam tags only the six patches as patch notes; the three major updates (7.0.0, 7.1.0 and 7.2.0 with the anti-cheat change) are untagged, so the list marks each as `major` or `patch`.
 
 Tested with Python 3.14.7, pandas 3.0.6 and matplotlib 3.11.2 on macOS.

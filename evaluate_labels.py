@@ -1,26 +1,29 @@
-"""Compare the hand labels with the keyword topic labels from topics.py.
+"""Compare the hand labels with the keyword topic labels of one game's codebook.
 
-    .venv/bin/python evaluate_labels.py
+    .venv/bin/python evaluate_labels.py --game hd2     # Helldivers 2, topics_hd2.py
+    .venv/bin/python evaluate_labels.py --game nms     # No Man's Sky, topics.py (default)
 
-Reads  data/labels/next_labels.csv          (hand labels, see data/labels/LABELING_GUIDE.md)
-       data/labels/next_labels_second.csv   (optional, second labeler on the double_label rows)
-Writes outputs/label_eval.json         headline numbers, per language, agreement
-       outputs/label_eval_topics.csv   precision and recall per topic
-       outputs/label_errors.csv        every false positive and false negative, for error analysis
+Reads  data/labels/<prefix>_labels.csv          (hand labels, see data/labels/LABELING_GUIDE.md)
+       data/labels/<prefix>_labels_second.csv   (optional, second labeler on the double_label rows)
+Writes outputs/<game>_label_eval.json         headline numbers, per language, agreement
+       outputs/<game>_label_eval_topics.csv   precision and recall per topic
+       outputs/<game>_label_errors.csv        every false positive and false negative, for error analysis
 
 Only rows with `complaint` filled in are used, so it can be run while labeling is still going on.
-"Weighted" numbers use the sample weights, so they estimate the whole NEXT window instead of
+"Weighted" numbers use the sample weights, so they estimate the whole review window instead of
 the oversampled sample.
 """
+import argparse
 import json
 from pathlib import Path
 
 import pandas as pd
 
-from topics import LANGS, NAMES, label
+from games import add_game_arg, codebook, game
 
-LABELS = Path("data/labels/next_labels.csv")
-SECOND = Path("data/labels/next_labels_second.csv")
+# Set in main() from --game: the codebook's topic names, labeling function and languages,
+# and the label files.
+NAMES = label = LANGS = LABELS = SECOND = None
 OUT = Path("outputs")
 COMPLAINT_VALUES = {"yes", "no", "unclear"}
 
@@ -30,7 +33,7 @@ def parse_topics(s):
 
 
 def read_labels(path):
-    d = pd.read_csv(path, dtype={"recommendationid": str})
+    d = pd.read_csv(path, dtype={c: str for c in ["recommendationid", "complaint", "topics", "labeler", "notes"]})
     d["complaint"] = d["complaint"].fillna("").astype(str).str.strip().str.lower()
     d["topic_set"] = d["topics"].map(parse_topics)
     return d
@@ -148,8 +151,16 @@ def agreement(first):
 
 
 def main():
+    global NAMES, label, LANGS, LABELS, SECOND
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    add_game_arg(ap)
+    g = game(ap.parse_args().game)
+    cb = codebook(g)
+    NAMES, label, LANGS, LABELS, SECOND = cb.NAMES, cb.label, cb.LANGS, g["labels"], g["second"]
+    prefix = f"{g['key']}_"
+
     if not LABELS.exists():
-        raise SystemExit(f"{LABELS} not found. Copy next_label_sample.csv to it and label first.")
+        raise SystemExit(f"{LABELS} not found. Label with label_app.py --game {g['key']} first.")
     d = read_labels(LABELS)
     check(d, LABELS)
     done = d[d["complaint"] != ""].copy()
@@ -167,16 +178,16 @@ def main():
         "agreement": agreement(d),
     }
     OUT.mkdir(exist_ok=True)
-    (OUT / "label_eval.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
-    topics.to_csv(OUT / "label_eval_topics.csv", index=False)
+    (OUT / f"{prefix}label_eval.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
+    topics.to_csv(OUT / f"{prefix}label_eval_topics.csv", index=False)
     errs = errors(done[done["labelled"]])
-    errs.to_csv(OUT / "label_errors.csv", index=False)
+    errs.to_csv(OUT / f"{prefix}label_errors.csv", index=False)
 
-    print(f"{len(done)} of {len(d)} rows labeled\n")
+    print(f"{g['name']}: {len(done)} of {len(d)} rows labeled\n")
     print("Per topic, English and Simplified Chinese reviews:")
     print(topics.to_string(index=False))
     print("\n" + json.dumps({k: v for k, v in result.items() if k not in ("labeled_rows", "of")}, indent=1))
-    print(f"\n{len(errs)} errors written to {OUT / 'label_errors.csv'}")
+    print(f"\n{len(errs)} errors written to {OUT / f'{prefix}label_errors.csv'}")
 
 
 if __name__ == "__main__":
