@@ -1,0 +1,2 @@
+label_id,complaint,topics,first_labeler,first_topics,second_labeler,second_topics,status,reason
+L192,yes,content_depth,Casper,,Viktor,content_depth,agreed,"'Just. So. Boring.' Boring is a reason, and TOPICS.md lists it under content_depth. First labeler had no (complaint), second content_depth."

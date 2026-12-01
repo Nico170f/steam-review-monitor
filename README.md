@@ -90,7 +90,7 @@ Compare the hand labels with the keyword labels (works on a partly labeled file 
 .venv/bin/python evaluate_labels.py --game hd2
 ```
 
-It writes precision and recall per topic to `outputs/<game>_label_eval_topics.csv`, the totals per language, complaint detection against the negative-review baseline and labeler agreement to `outputs/<game>_label_eval.json`, and every false positive and false negative to `outputs/<game>_label_errors.csv`.
+It writes precision and recall per topic to `outputs/<game>_label_eval_topics.csv`, the totals per language, complaint detection against the negative-review baseline and labeler agreement to `outputs/<game>_label_eval.json`, and every false positive and false negative to `outputs/<game>_label_errors.csv`. Agreement compares the two labelers' original files; rows they disagreed on are settled in `data/labels/<prefix>_labels_adjudicated.csv`, which precision and recall use instead of the first labels (see the labeling guide).
 
 `data/helldivers2_updates.csv` lists the nine Helldivers 2 versions in the window (7.0.0 to 7.2.3) for the backtest. Steam tags only the six patches as patch notes; the three major updates (7.0.0, 7.1.0 and 7.2.0 with the anti-cheat change) are untagged, so the list marks each as `major` or `patch`.
 

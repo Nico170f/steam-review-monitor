@@ -52,10 +52,10 @@
   "complaints_in_positive_reviews": 21,
   "complaints_without_topic": 0
  },
- "agreement": {
+ "agreement_before_adjudication": {
   "reviews": 40,
-  "complaint_kappa": 1.0,
-  "exact_topic_match": 0.875,
+  "complaint_kappa": 0.95,
+  "exact_topic_match": 0.85,
   "topic_kappa": {
    "performance": 0.787,
    "crashes": 0.895,
@@ -63,10 +63,17 @@
    "bugs": 1.0,
    "controls_ui": 1.0,
    "grind": 0.787,
-   "content_depth": 0.931,
+   "content_depth": 0.857,
    "survival_onboarding": 0.655,
    "price_value": 1.0,
    "trust_hype": 0.844
   }
+ },
+ "adjudication": {
+  "file": "data/labels/next_labels_adjudicated.csv",
+  "rows": 1,
+  "changed": [
+   "L192"
+  ]
  }
 }
