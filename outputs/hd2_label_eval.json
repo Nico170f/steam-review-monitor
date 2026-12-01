@@ -1,0 +1,56 @@
+{
+ "labeled_rows": 200,
+ "of": 200,
+ "topics_keyword_languages": {
+  "reviews": 180,
+  "hand_topic_pairs": 183,
+  "keyword_topic_pairs": 211,
+  "precision": 0.611,
+  "recall": 0.705,
+  "f1": 0.655
+ },
+ "topics_by_language": {
+  "english": {
+   "reviews": 140,
+   "hand_topic_pairs": 146,
+   "keyword_topic_pairs": 174,
+   "precision": 0.598,
+   "recall": 0.712,
+   "f1": 0.65
+  },
+  "other": {
+   "reviews": 20,
+   "hand_topic_pairs": 23,
+   "keyword_topic_pairs": 0,
+   "precision": null,
+   "recall": 0.0,
+   "f1": null
+  },
+  "schinese": {
+   "reviews": 40,
+   "hand_topic_pairs": 37,
+   "keyword_topic_pairs": 37,
+   "precision": 0.676,
+   "recall": 0.676,
+   "f1": 0.676
+  }
+ },
+ "complaint_detection": {
+  "reviews": 200,
+  "complaints": 110,
+  "complaints_weighted_share": 0.452,
+  "any_keyword_topic": {
+   "precision": 0.867,
+   "recall": 0.773,
+   "f1": 0.817
+  },
+  "negative_review_baseline": {
+   "precision": 0.794,
+   "recall": 0.909,
+   "f1": 0.847
+  },
+  "complaints_in_positive_reviews": 10,
+  "complaints_without_topic": 0
+ },
+ "agreement": null
+}
