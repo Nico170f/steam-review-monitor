@@ -3,20 +3,20 @@
  "of": 200,
  "topics_keyword_languages": {
   "reviews": 180,
-  "hand_topic_pairs": 183,
+  "hand_topic_pairs": 186,
   "keyword_topic_pairs": 211,
-  "precision": 0.611,
-  "recall": 0.705,
-  "f1": 0.655
+  "precision": 0.626,
+  "recall": 0.71,
+  "f1": 0.665
  },
  "topics_by_language": {
   "english": {
    "reviews": 140,
-   "hand_topic_pairs": 146,
+   "hand_topic_pairs": 149,
    "keyword_topic_pairs": 174,
-   "precision": 0.598,
-   "recall": 0.712,
-   "f1": 0.65
+   "precision": 0.615,
+   "recall": 0.718,
+   "f1": 0.663
   },
   "other": {
    "reviews": 20,
@@ -37,17 +37,17 @@
  },
  "complaint_detection": {
   "reviews": 200,
-  "complaints": 110,
-  "complaints_weighted_share": 0.452,
+  "complaints": 111,
+  "complaints_weighted_share": 0.457,
   "any_keyword_topic": {
-   "precision": 0.867,
-   "recall": 0.773,
-   "f1": 0.817
+   "precision": 0.878,
+   "recall": 0.775,
+   "f1": 0.823
   },
   "negative_review_baseline": {
-   "precision": 0.794,
-   "recall": 0.909,
-   "f1": 0.847
+   "precision": 0.802,
+   "recall": 0.91,
+   "f1": 0.852
   },
   "complaints_in_positive_reviews": 10,
   "complaints_without_topic": 0
