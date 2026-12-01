@@ -131,8 +131,16 @@ UPDATE_MENTION = (r"(since|after) (the |this |that |last |latest |recent |new )?
 LANGS = {"english": 0, "schinese": 1}  # language -> index of the pattern to use
 NAMES = [t[0] for t in TOPICS]
 INFO = {t[0]: {"label": t[1], "team": t[2]} for t in TOPICS}
-_RX = {t[0]: (re.compile(t[3], re.I), re.compile(t[4], re.I)) for t in TOPICS}
-_RX["update_mention"] = tuple(re.compile(p, re.I) for p in UPDATE_MENTION)
+
+
+def compile_rx(topics):
+    """Compiled patterns per topic, plus update_mention. topics_hd2.py reuses this for its codebook."""
+    rx = {t[0]: (re.compile(t[3], re.I), re.compile(t[4], re.I)) for t in topics}
+    rx["update_mention"] = tuple(re.compile(p, re.I) for p in UPDATE_MENTION)
+    return rx
+
+
+_RX = compile_rx(TOPICS)
 
 
 def clean(text):
@@ -140,16 +148,18 @@ def clean(text):
     return (text or "").replace("’", "'").replace("‘", "'").lower()
 
 
-def label(df):
+def label(df, rx=None):
     """Add one True/False column per topic (topic_<name>) plus update_mention and labelled.
 
     df needs columns "review" and "language". Reviews in other languages get False everywhere
-    and labelled = False, so they can be left out of shares.
+    and labelled = False, so they can be left out of shares. rx is a codebook from compile_rx();
+    the default is the No Man's Sky one.
     """
+    rx_all = _RX if rx is None else rx
     out = df.copy()
     text = out["review"].map(clean)
     out["labelled"] = out["language"].isin(LANGS)
-    for name, rx in _RX.items():
+    for name, rx in rx_all.items():
         col = name if name == "update_mention" else f"topic_{name}"
         out[col] = False
         for lang, i in LANGS.items():
@@ -157,5 +167,5 @@ def label(df):
             if not m.any():  # an empty selection maps to a str array, which pandas 3 won't put in a bool column
                 continue
             out.loc[m, col] = text[m].map(lambda t, r=rx[i]: r.search(t) is not None)
-    out["n_topics"] = out[[f"topic_{n}" for n in NAMES]].sum(axis=1)
+    out["n_topics"] = out[[f"topic_{n}" for n in rx_all if n != "update_mention"]].sum(axis=1)
     return out
