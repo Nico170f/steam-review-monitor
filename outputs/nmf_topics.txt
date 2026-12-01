@@ -1,4 +1,4 @@
-3930 English negative reviews of 40+ characters, all five windows
+3930 English negative reviews of 40+ characters
 by window: {'next': 1253, 'foundation': 1219, 'beyond': 806, 'atlas_rises': 354, 'expeditions': 298}
 
  0 ( 457 reviews)  planet, space, just, ship, base, planets, time, resources, things, inventory, need, building, make, way
