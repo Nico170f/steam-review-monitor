@@ -1,14 +1,15 @@
 """Local page for hand labeling the 200 sample reviews, one review at a time.
 
-    .venv/bin/python label_app.py --labeler Casper
-    .venv/bin/python label_app.py --labeler Nicolai --second     # the 40 double_label rows
+    .venv/bin/python label_app.py --game hd2 --labeler Casper
+    .venv/bin/python label_app.py --game hd2 --labeler Viktor --second   # the 40 double_label rows
 
+--game is hd2 (Helldivers 2) or nms (No Man's Sky, the default); see games.py.
 Then open http://127.0.0.1:8765. Every save writes straight to the CSV
-(data/labels/next_labels.csv, or next_labels_second.csv with --second), which is
-created from next_label_sample.csv the first time. The sample file is never changed.
+(data/labels/<prefix>_labels.csv, or <prefix>_labels_second.csv with --second), which is
+created from <prefix>_label_sample.csv the first time. The sample file is never changed.
 
 The page hides the thumbs up/down and the stratum, so you label what the text says.
-Topic definitions come from TOPICS.md. Only the standard library is needed.
+Topic definitions come from the game's TOPICS file. Only the standard library is needed.
 
 Keys: y / n / u set complaint, 1-9 0 q w e r toggle topics, Enter saves and goes
 to the next unlabeled review, left/right arrows move without saving.
@@ -23,12 +24,8 @@ import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from topics import INFO, NAMES
+from games import add_game_arg, codebook, game
 
-SAMPLE = Path("data/labels/next_label_sample.csv")
-FIRST = Path("data/labels/next_labels.csv")
-SECOND = Path("data/labels/next_labels_second.csv")
-TOPICS_MD = Path("TOPICS.md")
 EDITABLE = ["complaint", "topics", "labeler", "notes"]
 SHOWN = ["label_id", "language", "created_utc", "votes_up", "playtime_at_review_h",
          "edited_after_window", "double_label", "review"]
@@ -36,12 +33,12 @@ KEYS = list("1234567890qwer")
 LOCK = threading.Lock()
 
 
-def topic_docs():
-    """Definition, include and exclude text per topic from the table in TOPICS.md."""
-    docs = {n: {"label": INFO[n]["label"], "team": INFO[n]["team"], "definition": "", "include": "",
-                "exclude": ""} for n in NAMES}
-    if TOPICS_MD.exists():
-        for line in TOPICS_MD.read_text(encoding="utf-8").splitlines():
+def topic_docs(cb, topics_md):
+    """Definition, include and exclude text per topic from the table in the TOPICS file."""
+    docs = {n: {"label": cb.INFO[n]["label"], "team": cb.INFO[n]["team"], "definition": "", "include": "",
+                "exclude": ""} for n in cb.NAMES}
+    if topics_md.exists():
+        for line in topics_md.read_text(encoding="utf-8").splitlines():
             m = re.match(r"\|\s*`(\w+)`\s*\|(.*)\|\s*$", line)
             if m and m.group(1) in docs:
                 cells = [c.strip() for c in m.group(2).split("|")]
@@ -66,22 +63,24 @@ def write(path, fields, rows):
     os.replace(tmp, path)
 
 
-def prepare(path, second):
+def prepare(sample, path, second):
     if path.exists():
         return
-    fields, rows = read(SAMPLE)
+    if not sample.exists():
+        raise SystemExit(f"{sample} not found. Draw it first with make_label_sample.py.")
+    fields, rows = read(sample)
     if second:
         rows = [r for r in rows if r["double_label"] == "True"]
     write(path, fields, rows)
-    print(f"created {path} with {len(rows)} rows from {SAMPLE}")
+    print(f"created {path} with {len(rows)} rows from {sample}")
 
 
-def validate(row):
+def validate(row, names):
     complaint = row.get("complaint", "")
     topics = [t for t in row.get("topics", "").split(";") if t]
     if complaint not in ("yes", "no", "unclear"):
         return "complaint must be yes, no or unclear"
-    unknown = [t for t in topics if t not in NAMES]
+    unknown = [t for t in topics if t not in names]
     if unknown:
         return f"unknown topic(s): {', '.join(unknown)}"
     if topics and complaint != "yes":
@@ -89,8 +88,10 @@ def validate(row):
     return None
 
 
-def make_handler(path, labeler, second):
-    docs = topic_docs()
+def make_handler(g, path, labeler, second):
+    cb = codebook(g)
+    NAMES = cb.NAMES
+    docs = topic_docs(cb, Path(g["topics_md"]))
 
     class Handler(BaseHTTPRequestHandler):
         def log_message(self, *args):
@@ -112,7 +113,8 @@ def make_handler(path, labeler, second):
                 with LOCK:
                     _, rows = read(path)
                 state = {
-                    "file": str(path), "labeler": labeler, "second": second,
+                    "file": str(path), "labeler": labeler, "second": second, "game": g["name"],
+                    "topics_md": g["topics_md"],
                     "topics": [{"name": n, "key": KEYS[i], **docs[n]} for i, n in enumerate(NAMES)],
                     "rows": [{**{k: r.get(k, "") for k in SHOWN}, **{k: r.get(k, "") for k in EDITABLE}}
                              for r in rows],
@@ -134,7 +136,7 @@ def make_handler(path, labeler, second):
             update = {"complaint": str(body.get("complaint", "")).strip().lower(),
                       "topics": ";".join(topics), "labeler": labeler,
                       "notes": str(body.get("notes", "")).replace("\r", " ").replace("\n", " ").strip()}
-            error = validate(update)
+            error = validate(update, NAMES)
             if error:
                 return self.send(400, json.dumps({"error": error}))
             with LOCK:
@@ -196,12 +198,12 @@ textarea{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border
 </section>
 <section class="card">
  <details id="help"><summary>How to label</summary><ol>
-  <li><b>Complaint: yes</b> if the review complains about something concrete. A positive review can be a complaint ("love it, but multiplayer keeps disconnecting").</li>
+  <li><b>Complaint: yes</b> if the review complains about something concrete. A positive review can be a complaint ("love it, but it crashes every other mission").</li>
   <li><b>No</b> for praise, jokes, and "it's bad / garbage" with no reason given. <b>Unclear</b> only if you cannot tell even after translating.</li>
-  <li><b>Topics</b> only for complaints: pick every topic the review complains about. A plain mention is not a complaint ("multiplayer works great now" gets no topic). Hover a topic for what it includes and excludes.</li>
+  <li><b>Topics</b> only for complaints: pick every topic the review complains about. A plain mention is not a complaint ("it runs great now" gets no topic). Hover a topic for what it includes and excludes.</li>
   <li>Label what the text says, not the thumbs up or down (it is hidden on purpose). Do not look at anyone else's labels or the keyword labels.</li>
   <li>Non-English: use the translate links and write "translated" in notes. If a complaint fits no topic, choose Yes and write the theme in notes.</li>
- </ol><p class="muted">Full rules: TOPICS.md and data/labels/LABELING_GUIDE.md. Every save goes straight to the CSV; you can stop and come back.</p></details>
+ </ol><p class="muted">Full rules: <span class="topics-md">the TOPICS file</span> and data/labels/LABELING_GUIDE.md. Every save goes straight to the CSV; you can stop and come back.</p></details>
  <h3>Complaint</h3>
  <div class="seg" id="complaint">
   <button data-v="yes">Yes <kbd>y</kbd></button><button data-v="no">No <kbd>n</kbd></button><button data-v="unclear">Unclear <kbd>u</kbd></button>
@@ -212,7 +214,7 @@ textarea{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border
  <textarea id="notes" rows="2" placeholder="translated, sarcasm, uncovered theme ..."></textarea>
  <div class="actions"><button id="prev">&larr; Prev</button><button class="primary" id="save">Save &amp; next <kbd>Enter</kbd></button>
   <button id="next">Next &rarr;</button><span id="msg"></span></div>
- <div id="doc" class="muted">Hover a topic to see what it includes and excludes (from TOPICS.md).</div>
+ <div id="doc" class="muted">Hover a topic to see what it includes and excludes (from <span class="topics-md">the TOPICS file</span>).</div>
 </section>
 </main>
 <script>
@@ -222,7 +224,9 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":
 
 async function load() {
   S = await (await fetch("/api/state")).json();
-  $("title").textContent = S.second ? "Hand labels: second labeler" : "Hand labels";
+  $("title").textContent = `${S.game} hand labels` + (S.second ? ": second labeler" : "");
+  document.title = $("title").textContent;
+  document.querySelectorAll(".topics-md").forEach(e => e.textContent = S.topics_md);
   $("who").textContent = `${S.labeler} → ${S.file}`;
   $("topics").innerHTML = S.topics.map(t =>
     `<button class="topic" data-t="${t.name}"><kbd>${t.key}</kbd><span>${esc(t.name)}<small>${esc(t.label)}</small></span></button>`).join("");
@@ -341,14 +345,16 @@ load();
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    add_game_arg(ap)
     ap.add_argument("--labeler", required=True, help="your first name, written to the labeler column")
-    ap.add_argument("--second", action="store_true", help="label the double_label rows into next_labels_second.csv")
+    ap.add_argument("--second", action="store_true", help="label the double_label rows into <prefix>_labels_second.csv")
     ap.add_argument("--port", type=int, default=8765)
     a = ap.parse_args()
-    path = SECOND if a.second else FIRST
-    prepare(path, a.second)
-    server = ThreadingHTTPServer(("127.0.0.1", a.port), make_handler(path, a.labeler.strip(), a.second))
-    print(f"labeling {path} as {a.labeler}: open http://127.0.0.1:{a.port}  (Ctrl+C to stop)")
+    g = game(a.game)
+    path = g["second"] if a.second else g["labels"]
+    prepare(g["sample"], path, a.second)
+    server = ThreadingHTTPServer(("127.0.0.1", a.port), make_handler(g, path, a.labeler.strip(), a.second))
+    print(f"{g['name']}: labeling {path} as {a.labeler}: open http://127.0.0.1:{a.port}  (Ctrl+C to stop)")
     try:
         server.serve_forever()
     except KeyboardInterrupt:
