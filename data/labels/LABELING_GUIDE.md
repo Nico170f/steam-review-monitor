@@ -16,6 +16,7 @@ Read the game's TOPICS file before you start and keep it open while labeling. Ev
 | `<prefix>_label_sample.csv` | The 200 reviews, made by `make_label_sample.py`. Do not edit it. The script refuses to redraw it once labeling has started. |
 | `<prefix>_labels.csv` | Copy of the sample that we label in. |
 | `<prefix>_labels_second.csv` | The second labeler's labels for the 40 rows with `double_label = True`. |
+| `<prefix>_labels_adjudicated.csv` | The final labels both labelers agreed on for the rows where they disagreed, with both original labels and the reason. |
 
 ## Labeling
 
@@ -84,3 +85,18 @@ Negatives and the smaller strata are oversampled, so the sample is not a picture
 ## Agreement
 
 40 rows have `double_label = True`. A second teammate labels these on their own in `<prefix>_labels_second.csv` without seeing the first labels. `evaluate_labels.py` reports Cohen's kappa for `complaint` and per topic. Talk through the disagreements and sharpen the TOPICS file where they come from the definitions.
+
+### Settling disagreements (adjudication)
+
+Never edit `<prefix>_labels.csv` or `<prefix>_labels_second.csv` after the second labeler has finished. They are the two independent labelings, and agreement is always measured between them. Editing one to match the other would raise agreement without either labeler having been more consistent.
+
+Instead, write the final label for each disputed row in `<prefix>_labels_adjudicated.csv`:
+
+| Column | What goes in it |
+|---|---|
+| `label_id`, `complaint`, `topics` | The final label, same rules as above |
+| `first_labeler`, `first_topics`, `second_labeler`, `second_topics` | What each labeler gave, for the record |
+| `status` | `proposed` until both labelers have agreed, then `agreed` |
+| `reason` | Why, usually with reference to the TOPICS file |
+
+`evaluate_labels.py` reports agreement from the two original files (`agreement_before_adjudication`), then puts the adjudicated rows in place of the first labels for precision and recall, and lists which rows changed (`adjudication`). Report both: agreement before adjudication, and the number of rows settled.

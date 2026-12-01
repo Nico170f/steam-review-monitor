@@ -3,11 +3,17 @@
     .venv/bin/python evaluate_labels.py --game hd2     # Helldivers 2, topics_hd2.py
     .venv/bin/python evaluate_labels.py --game nms     # No Man's Sky, topics.py (default)
 
-Reads  data/labels/<prefix>_labels.csv          (hand labels, see data/labels/LABELING_GUIDE.md)
-       data/labels/<prefix>_labels_second.csv   (optional, second labeler on the double_label rows)
+Reads  data/labels/<prefix>_labels.csv              (hand labels, see data/labels/LABELING_GUIDE.md)
+       data/labels/<prefix>_labels_second.csv       (optional, second labeler on the double_label rows)
+       data/labels/<prefix>_labels_adjudicated.csv  (optional, final labels the two labelers agreed
+                                                     for rows where they disagreed)
 Writes outputs/<game>_label_eval.json         headline numbers, per language, agreement
        outputs/<game>_label_eval_topics.csv   precision and recall per topic
        outputs/<game>_label_errors.csv        every false positive and false negative, for error analysis
+
+Agreement always compares the two independent label files as they were labeled, before any
+adjudication. Precision and recall use the first labels with the adjudicated rows put in their
+place. The two label files are never changed.
 
 Only rows with `complaint` filled in are used, so it can be run while labeling is still going on.
 "Weighted" numbers use the sample weights, so they estimate the whole review window instead of
@@ -23,7 +29,7 @@ from games import add_game_arg, codebook, game
 
 # Set in main() from --game: the codebook's topic names, labeling function and languages,
 # and the label files.
-NAMES = label = LANGS = LABELS = SECOND = None
+NAMES = label = LANGS = LABELS = SECOND = ADJUDICATED = None
 OUT = Path("outputs")
 COMPLAINT_VALUES = {"yes", "no", "unclear"}
 
@@ -52,6 +58,27 @@ def check(d, path):
             problems.append(f"{r['label_id']}: has topics but complaint is '{r['complaint'] or 'empty'}'")
     if problems:
         raise SystemExit(f"{path}: {len(problems)} problem(s)\n  " + "\n  ".join(problems))
+
+
+def adjudicate(d):
+    """Put the adjudicated labels in place of the first labels. Returns the new frame and a summary."""
+    if not ADJUDICATED.exists():
+        return d, {"rows": 0, "changed": []}
+    adj = read_labels(ADJUDICATED)
+    check(adj, ADJUDICATED)
+    unknown = sorted(set(adj["label_id"]) - set(d["label_id"]))
+    if unknown:
+        raise SystemExit(f"{ADJUDICATED}: label_id(s) not in {LABELS}: {unknown}")
+    d = d.copy()
+    changed = []
+    for _, a in adj.iterrows():
+        i = d.index[d["label_id"] == a["label_id"]][0]
+        if (d.at[i, "complaint"], d.at[i, "topic_set"]) != (a["complaint"], a["topic_set"]):
+            changed.append(a["label_id"])
+        d.at[i, "complaint"] = a["complaint"]
+        d.at[i, "topic_set"] = a["topic_set"]
+        d.at[i, "topics"] = ";".join(n for n in NAMES if n in a["topic_set"])
+    return d, {"file": str(ADJUDICATED), "rows": len(adj), "changed": changed}
 
 
 def prf(tp, fp, fn):
@@ -151,19 +178,22 @@ def agreement(first):
 
 
 def main():
-    global NAMES, label, LANGS, LABELS, SECOND
+    global NAMES, label, LANGS, LABELS, SECOND, ADJUDICATED
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     add_game_arg(ap)
     g = game(ap.parse_args().game)
     cb = codebook(g)
-    NAMES, label, LANGS, LABELS, SECOND = cb.NAMES, cb.label, cb.LANGS, g["labels"], g["second"]
+    NAMES, label, LANGS = cb.NAMES, cb.label, cb.LANGS
+    LABELS, SECOND, ADJUDICATED = g["labels"], g["second"], g["adjudicated"]
     prefix = f"{g['key']}_"
 
     if not LABELS.exists():
         raise SystemExit(f"{LABELS} not found. Label with label_app.py --game {g['key']} first.")
     d = read_labels(LABELS)
     check(d, LABELS)
-    done = d[d["complaint"] != ""].copy()
+    agree = agreement(d)            # the two independent label files, before adjudication
+    final, adj = adjudicate(d)      # first labels with the agreed final labels in place
+    done = final[final["complaint"] != ""].copy()
     if done.empty:
         raise SystemExit("no labeled rows yet (complaint column is empty)")
     done = label(done)
@@ -175,7 +205,8 @@ def main():
         "topics_keyword_languages": micro(done[done["labelled"]]),
         "topics_by_language": {g: micro(x) for g, x in done.groupby("lang_group")},
         "complaint_detection": complaint_detection(done),
-        "agreement": agreement(d),
+        "agreement_before_adjudication": agree,
+        "adjudication": adj,
     }
     OUT.mkdir(exist_ok=True)
     (OUT / f"{prefix}label_eval.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")

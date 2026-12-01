@@ -59,6 +59,7 @@ def game(key):
     g["sample"] = LABELS / f"{p}_label_sample.csv"
     g["labels"] = LABELS / f"{p}_labels.csv"
     g["second"] = LABELS / f"{p}_labels_second.csv"
+    g["adjudicated"] = LABELS / f"{p}_labels_adjudicated.csv"
     return g
 
 
