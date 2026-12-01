@@ -1,0 +1,92 @@
+{
+ "labeled_rows": 200,
+ "of": 200,
+ "topics_keyword_languages": {
+  "reviews": 180,
+  "hand_topic_pairs": 192,
+  "keyword_topic_pairs": 211,
+  "precision": 0.64,
+  "recall": 0.703,
+  "f1": 0.67
+ },
+ "topics_by_language": {
+  "english": {
+   "reviews": 140,
+   "hand_topic_pairs": 155,
+   "keyword_topic_pairs": 174,
+   "precision": 0.632,
+   "recall": 0.71,
+   "f1": 0.669
+  },
+  "other": {
+   "reviews": 20,
+   "hand_topic_pairs": 23,
+   "keyword_topic_pairs": 0,
+   "precision": null,
+   "recall": 0.0,
+   "f1": null
+  },
+  "schinese": {
+   "reviews": 40,
+   "hand_topic_pairs": 37,
+   "keyword_topic_pairs": 37,
+   "precision": 0.676,
+   "recall": 0.676,
+   "f1": 0.676
+  }
+ },
+ "complaint_detection": {
+  "reviews": 200,
+  "complaints": 111,
+  "complaints_weighted_share": 0.457,
+  "any_keyword_topic": {
+   "precision": 0.878,
+   "recall": 0.775,
+   "f1": 0.823
+  },
+  "negative_review_baseline": {
+   "precision": 0.802,
+   "recall": 0.91,
+   "f1": 0.852
+  },
+  "complaints_in_positive_reviews": 10,
+  "complaints_without_topic": 0
+ },
+ "agreement_before_adjudication": {
+  "reviews": 40,
+  "complaint_kappa": 1.0,
+  "exact_topic_match": 0.7,
+  "topic_kappa": {
+   "anti_cheat": 0.918,
+   "mods": 0.895,
+   "cheaters": 0.844,
+   "performance": 1.0,
+   "crashes": 0.756,
+   "bugs": 0.722,
+   "balance": -0.026,
+   "enemies_difficulty": 0.655,
+   "content": -0.034,
+   "monetisation": 0.895,
+   "dev_trust": 0.658,
+   "account_platform": 0.0,
+   "players": 0.655
+  }
+ },
+ "adjudication": {
+  "file": "data/labels/hd2_labels_adjudicated.csv",
+  "rows": 12,
+  "changed": [
+   "H025",
+   "H093",
+   "H068",
+   "H156",
+   "H129",
+   "H066",
+   "H151",
+   "H085",
+   "H180",
+   "H192",
+   "H117"
+  ]
+ }
+}

@@ -1,0 +1,512 @@
+label_id,recommendationid,stratum,stratum_size,weight,period,created_utc,language,verdict,votes_up,votes_funny,playtime_at_review_h,edited_after_window,double_label,review,complaint,topics,labeler,notes
+H001,235135013,before_english_negative,2052,51.3,before,2026-09-12,english,negative,0,0,532.4,False,False,fuck narrowhead,no,,Casper,
+H002,235894825,before_english_negative,2052,51.3,before,2026-09-23,english,negative,0,0,304.7,False,False,"Not many hours on Helldivers 2, but with the golden age of modding showing how incompetent ArrowHead is when developing this game has massively dropped my personal review of it. Furthermore, the addition of Easy Anti Cheat to remove any chances of community patches and quality of life features that SHOULD have been in the game by default just shows how bad Arrowhead is running this game.",yes,anti_cheat;dev_trust,Casper,
+H003,239943938,after_schinese_negative,4100,292.857,after,2026-11-11,schinese,negative,0,0,654.0,False,False,司凤游戏，不知道在装什么。,no,,Casper,
+H004,239081602,after_schinese_negative,4100,292.857,after,2026-11-01,schinese,negative,1,0,311.1,False,False,"箭母和小蓝熊一起死
+
+Arrowhead's mother & EAC die together",no,,Casper,
+H005,234673221,before_english_positive,10103,336.767,before,2026-09-07,english,positive,1,0,67.2,False,True,i like grenade launcher :3,no,,Casper,
+H006,237155324,before_other_negative,886,177.2,before,2026-10-07,turkish,negative,0,0,39.5,False,False,Çinlilere götümü siktirdim bana SC verdiler,no,,Casper,
+H007,238491007,after_schinese_negative,4100,292.857,after,2026-10-24,schinese,negative,1,0,971.0,False,False,"游戏是乱改的，bug一堆，还加小蓝熊，游戏进不去，闪退，卡顿，帧率能从180掉到30,各种问题",yes,mods;performance;crashes;bugs,Casper,
+H008,232247201,before_other_negative,886,177.2,before,2026-08-07,brazilian,negative,0,0,28.5,False,True,"When my friend gifted to me about 2 months ago, when i was on destroyer, it runs smooth, 90fps with the current config, it was PERFECT mid-game, 40-60fps during heavy shooting.
+Nowdays, 30 fps on destroyer and game crashes ENTERING A MISSION, so yeah, if you have a similar config and thought it would run, nah, dont even bother trying",yes,performance;crashes,Casper,
+H009,237256851,before_english_positive,10103,336.767,before,2026-10-09,english,positive,0,0,68.6,False,False,who doesnt like forcibly spreading democracy,no,,Casper,
+H010,234061517,before_other_negative,886,177.2,before,2026-08-30,tchinese,negative,0,0,29.3,False,False,"優點:1.民主自由
+
+缺點:1.裝備防具上百個 效果就那幾種很沒意義 頭盔披風純換外觀沒用
+        2.局外成長真的不行
+        3.輸入法 :)
+        4.我沒辦法在聊天上打中文",yes,content,Casper,
+H011,238552282,after_schinese_positive,288,48.0,after,2026-10-25,schinese,positive,0,0,64.7,False,False,"萌新好玩爱玩，纯绿色玩家体验原汁原味不打MOD没有遇到过启动问题。
+除了主武器和副武器以及投掷武器以外，支援武器也很多，包括清杂的机枪火枪榴弹，以及反坦克的各类筒子都很值得探索。
+轨道打击包括各种炸弹激光毒气烟雾子弹轰炸，哨戒武器包括各种机枪火箭火焰电击迫击等炮台，应有尽有随便你选。[spoiler] 容易打死队友 [/spoiler]
+快和我一起捍卫管理式民主，传播管理式民主吧。[i] 合法广播 [/i]",no,,Casper,
+H012,235739730,before_english_negative,2052,51.3,before,2026-09-21,english,negative,1,0,89.4,False,False,"This is genuinely fucking ridiculous. Ever since the Gloom update, the game refuses to let me connect to other lobbies. I've looked for fixes online, none of which have worked. This issue has plagued the game for YEARS now, and Arrowhead has done jack shit to resolve it. 
+
+Nevermind the fact that the balancing of this game is downright ridiculous sometimes.
+
+Seriously, why the fuck do I have to become a network engineer to play the game I paid for? It sucks because there's some good content that I'd like to check out with friends, but the shit codebase of this game refuses to let me see it. 
+
+Before any balancing, Arrowhead needs to address this shit. Otherwise this game is basically a scam.",yes,connection;balance,Casper,
+H013,236595929,before_english_negative,2052,51.3,before,2026-10-01,english,negative,5,0,358.0,False,False,"After such a long time playing, it's not even very fun to hop back and play. All the new content that might be fun to play is Premium content (""YoU cAnn GriNd foR iT!!"" yeah that doesn't make me want to play it?) and even the premium content needs medals, so grind away some more! 
+New 'Commando' missions sounded fun! Except you realize, going sneaky and utilizing only what you have and retrieve isn't fun in a game where difficulty equates to more bullet sponge enemies that require loads of munitions. 
+The devs do not seem to care about anybody other than the fans who glaze their work.",yes,content;monetisation,Casper,
+H014,231497792,before_english_negative,2052,51.3,before,2026-07-28,english,negative,0,0,164.9,False,False,"Amazing game, but Arrowhead is horrendous at communication and listening to player feedback. 9/10 game, 3/10 developer.",yes,dev_trust,Casper,
+H015,237819960,before_english_positive,10103,336.767,before,2026-10-16,english,positive,0,0,10.3,False,False,"This is probably the best game if you are someone with a trigger finger, or someone who likes to run blindly into groups of enemies. Mowing down bugs, bots, and weird aliens has never been more satisfying as this, I love the realism, the small ironic jokes here and there, this game is awesome. (Although a more calm and peaceful place other than your ship would be nice. yes, I'm talking about LARPing. Laugh at me all you want, but LARPing in badass armor will always be awesome.)",no,,Casper,
+H016,234389147,before_english_positive,10103,336.767,before,2026-09-03,english,positive,0,0,16.0,False,False,Democracccccccccccccccccccccccyyyyyyyyyyyyyyyyyyyyyyyy,no,,Casper,
+H017,238938168,after_english_positive,2549,127.45,after,2026-10-30,english,positive,1,1,254.6,False,False,"Despite the vocal minority of people crying ""muh arrowhead bad"" and review bombing, the game and it's content updates are still fantastic",no,,Casper,
+H018,239964778,after_english_negative,10627,212.54,after,2026-11-11,english,negative,3,0,366.2,False,False,"I want to preface this by saying that there as a lot to love about this game. I've had a ton of fun playing with friends and strangers alike, but I honestly can't in good faith recommend this game in it's current state. I've been putting off writing a review waiting for a we're so back moment, but it's never really came. I'm just supper disappointed in the antagonistic stance the studio has towards the community, ignoring user feedback, and their resistance to making simple changes that would improve the player's experience. A game for no one is a game for no one.",yes,dev_trust,Casper,
+H019,231602965,before_english_positive,10103,336.767,before,2026-07-29,english,positive,3,1,102.0,False,False,"I really enjoy this game. I've been playing pretty often for about a month and my overall experience has been very positive.  The community in game is great, and rarely not fun to play with.
+
+Things I would like to see:
+The galactic War map should be more interactive.  We literally have a voting system let us initiate a vote to take a planet or fight in a system.
+
+Warbonds:
+A bit to much grinding. Break them up into pages please.  Sometimes I absolutely want all the things, and other times just one page has something I care about in the slightest. Expand the Helldivers Rise Warbond please.
+
+I play this game with friends and randoms and I really do have a lot of fun.  I think I missed a lot of the earlier drama stuff and I am happy that the game seems to be in a better place than before.",yes,monetisation,Casper,
+H020,233258738,before_schinese_negative,867,86.7,before,2026-08-20,schinese,negative,0,0,7.7,False,False,极度不合理的难度，成群结队的怪物追击玩家但是地图内任务目标却又强制互动，导致怪物一旦攻击玩家就会中断互动，单人根本无法正常游玩,yes,balance,Casper,
+H021,239193401,after_english_negative,10627,212.54,after,2026-11-02,english,negative,1,2,144.3,False,False,The streets are calling them the worst developers of all time,yes,dev_trust,Casper,
+H022,234825565,before_english_negative,2052,51.3,before,2026-09-09,english,negative,5,0,509.8,False,False,"This shit might as well be radioactive, from the game itself, the community that defends it to high heaven, the devs who actively hate the players. Not a single ounce of it is fun to play, and i've been around since square 1. From the creak to the defense of super earth, the gloom, cyberstan, and now with the absolute bullshit on the illuminate front. It isnt fun. Why do i want to sit down and be ragdolled for half an hour only to fail the mission and then go to the next mission where im rushed down by oversized termites, or gunned down by the sweatiest bots worse then anything in the TF2 bot crisis. The answer is i dont, and neither do you if you're looking for a good game, go elsewhere, and let the game eat itself alive.",yes,balance;content,Casper,
+H023,238645655,after_english_positive,2549,127.45,after,2026-10-26,english,positive,0,0,683.8,False,False,heldivler,no,,Casper,
+H024,238953156,after_english_positive,2549,127.45,after,2026-10-30,english,positive,0,0,440.4,False,False,"Let's start with the negatives, from someone who plays [i]a lot[/i] of PvE games and horde shooters:
+[list]
+    [*]If you're strictly in the market for hyper-fast, skill-indexed, aim-intensive experiences built around animation canceling and the like, you'll probably want to look elsewhere.  This game has a lot of built-in clunkiness like aim-sway (e.g. your gun does not snap to aim, there's a delay on where you point your mouse vs. when the thing moves and it gets better or worse with certain weapons based on your loadout).  Its base design dissuades trying to play it like a reflex-heavy shooter and it will absolutely frustrate you from time to time, as it also does to myself.
+    [*]If you are a fan of melee combat in dedicated shooters, do not play this game.  Find something else.
+    [*]The general experience, especially in the higher difficulties, can be [i]wildly[/i] inconsistent.  You can have a difficulty 10 group of randos that completely roflstomp missions back-to-front multiple times in a row, and then SOS-drop into a difficulty 7 game that is a wall-to-wall misery simulator where players fail to get anything done except call in infinite reinforcements.  The 8-10 difficulty settings kinda blend together on the general experience except that Diff 10 games have super-duper sized fortresses you have to deal with.
+    [*]Out of any other horde game I've played in recent memory, Helldivers 2 has the [i]whiniest[/i], most entitled general playerbase on public forums and the like.  If you went entirely by discussion boards you'd be convinced that the developers working on this game caught lightning in a bottle purely to lord over their playerbase out of distilled spite.  Rarely do I encounter awful people in this game proper--usually by the time you hit Diff 9/10 players have that general air of ""chill via competence,"" for lack of a better term--but avoid any sort of discussion boards like the plague.  More squealers than a pig farm.
+    [*]On that note, if you are allergic to devs nerfing cheese and believe ""no nerf only buff"" is a sound design philosophy, do not play this game, lest you become one of the aforementioned squealers somehow deeply invested in a game you clearly do not enjoy.
+[/list] 
+
+That said, as horde shooters go, it's still pretty fun.  If you can get past the more mil-sim-ish elements of the game and the learning curve that comes with all the knowledge checks, there's a lot of entertainment to be had in the general mayhem you can unleash.
+
+As of the time of writing there's three general factions: Terminids (mostly hordes that rush you in melee with pure numbers), Automatons (slow but armored tanks with guns), and Illuminates (something in between the former two enemy types).  You're not obligated to play along with the game's Major Orders or story--effectively they are glorified weeklies that try to force players out of comfort zones--but you can if you want, and I encourage you to do so in order to get the most experience at handling all the enemy factions and sub-factions.
+Some factions obviously encourage you to lean on different weapons than others.  For example, Bugs are chaff-heavy and die to anti-swarm measures but hard punish methodical aim-based players, while Bots are basically the opposite and encourage marksmanship and use of cover, smokes, etc. in gunfights.  You are free to take whatever pleases you and, if you get comfortable with the powerful yet unwieldy tools the game offers, can become quite a wizard at dealing with whatever the game throws your way.
+
+Even weapons widely derided as subpar or bad can be wielded to frightening effect, if you're willing to put the work in.  That, really, is where most of the fun with this game lies: mixing and matching your loadouts where you're not an obvious millstone on your squad, but good enough to get away with a lot that you'd think you can't.  Once you drop into failing games and turn things around armed with nothing but a humble sniper rifle, smoke grenades, and a burning desire for decommissioning computers on legs, you'll get it.",yes,bugs;balance;enemies_difficulty,Casper,
+H025,238156563,after_schinese_negative,4100,292.857,after,2026-10-20,schinese,negative,2,0,89.7,False,True,神秘更新，加个小蓝熊搞的我连游戏都进不去了，滚木反作弊挂又防不住，nc。,yes,anti_cheat,Casper,
+H026,238609109,after_schinese_positive,288,48.0,after,2026-10-26,schinese,positive,0,0,41.0,False,False,和我的民主爆破说去吧,no,,Casper,
+H027,232681893,before_other_negative,886,177.2,before,2026-08-12,dutch,negative,1,0,206.4,False,True,het is een geweldige game tot je het update en dan crasht het iedere keer wanneer je een spel start ik kan enkel nog de tutorial spelen zonder dat het crasht,yes,crashes,Casper,
+H028,238178399,after_english_negative,10627,212.54,after,2026-10-20,english,negative,0,0,228.9,False,False,but you can farm super credits,no,,Casper,
+H029,235887997,before_english_positive,10103,336.767,before,2026-09-23,english,positive,0,0,119.3,False,False,still good shit,no,,Casper,
+H030,239385482,after_english_positive,2549,127.45,after,2026-11-04,english,positive,0,1,51.8,False,False,my friend (who i legally cannot name) LOVES suicide bombing (clankers and bugs). One portable hellbomb and the map becomes levelled.,no,,Casper,
+H031,240142550,after_other_negative,2586,369.429,after,2026-11-14,italian,negative,3,0,172.9,False,False,"Fun game... and that's where the positive end.
+
+PC optimization is absolutely terrible, the game is riddled with bugs, and the development team seems nowhere to be found when it comes to fixing the numerous issues.
+
+Out of 10 matches, 2 completely freeze my PC and cause a Blue Screen of Death. And I'm running an RTX 4080 with more than enough hardware to handle this game.",yes,performance;crashes;bugs;dev_trust,Casper,
+H032,238378457,after_schinese_negative,4100,292.857,after,2026-10-23,schinese,negative,0,0,143.9,False,False,垃圾工作室，就tm纯摆烂，更新新债卷填不满就算了，反作弊还能起冲突，gta线上运营都比你通人性，最起码阿三工作室不会让玩家连游戏都玩不了，就不能开掉一些浑水摸鱼的sb吗，这么低级的错误还能出现，你现在的处境都是你自己作出来的，司马仔,yes,dev_trust,Casper,
+H033,233833977,before_english_positive,10103,336.767,before,2026-08-27,english,positive,1,0,287.5,False,False,"Very fun game to play with friends, solid gameplay loop. 
+
+Arrowhead have their ups and downs of nerfing things into oblivion, but it tends to be more good than bad.
+
+8/10 For Super Earth",no,,Casper,
+H034,238159678,after_schinese_negative,4100,292.857,after,2026-10-20,schinese,negative,3,0,583.3,False,False,2026/10/20.更新后进不去游戏，不想让人玩直说，没有任何错误提示，仅有发送报告弹窗。,yes,crashes,Casper,
+H035,233166012,before_schinese_positive,1364,136.4,before,2026-08-19,schinese,positive,0,0,20.6,False,False,好游戏(๑•̀ㅂ•́)و✧,no,,Casper,
+H036,238170881,after_schinese_negative,4100,292.857,after,2026-10-20,schinese,negative,0,0,294.2,False,False,SB游戏，我cnm，会不会更新，不会更新就别NM更新，现在游戏根本进不去，点开始游戏就是崩溃报错，根本解决不了,yes,crashes,Casper,
+H037,238997276,after_other_negative,2586,369.429,after,2026-10-31,russian,negative,6,0,293.0,False,False,"Моды обосрали, приказы преступные и невыполнимые, личные приказы намеренно отвлекают от главного, обман со стратагемой, вылеты какие-то рандомные начались. И это за последние 2 недели. Отличный подарок на хэллоуин.
+Никакого объяснения, как вообще ведется галактическая война, просто иногда рандомные планеты дрючьте, а эти не дрючьте. Может быть какие-то бонусы надо давать, показывать и объяснять, как планеты захватывать, защищать?",yes,mods;crashes;content,Casper,
+H038,234474260,before_english_positive,10103,336.767,before,2026-09-04,english,positive,0,0,149.7,False,False,"I am the ordnance
+
+My friend throws my respawn beacon directly into a massive horde of bugs, scream ""GO GET 'EM!"", and expect me to act as a giant missile. I land, get instantly swarmed, and die all while screaming SWEET LIBERTY, MY LEGGGG!!!
+
+10/10 game",no,,Casper,
+H039,238635788,after_english_negative,10627,212.54,after,2026-10-26,english,negative,0,0,158.7,False,False,Easy Anti-Cheat,yes,anti_cheat,Casper,
+H040,232683923,before_english_negative,2052,51.3,before,2026-08-12,english,negative,11,1,207.2,False,False,"Arrow Head fix you sh!t all this game does lately is crash, and when it does it locks up my computer, all my screens are black or frozen.
+Launched a mission? Crash. Finished a mission? Crash. Stood on the bridge too long? Crash. 
+I love this game but holy sh!t I just want to be able to play it, and I am unable to. FFS.",yes,performance;crashes,Casper,
+H041,239425568,after_schinese_positive,288,48.0,after,2026-11-05,schinese,positive,0,1,10.4,False,False,民主传向全宇宙！,no,,Casper,
+H042,238640343,after_english_negative,10627,212.54,after,2026-10-26,english,negative,6,0,403.5,False,False,posting this to help bomb the reviews,no,,Casper,
+H043,237886179,before_english_negative,2052,51.3,before,2026-10-16,english,negative,16,0,692.6,False,False,"1/10 in terms of the ""live service"" aspect of this game.
+
+This is the first time I have ever experienced a ""live service game"" with so many screw-ups followed by non-apology announcements that are forcefully tied to the ""lore"".  I understand that balance is important, however playtesting is also important and helps avoid making false promises and breaking cool new items.  This game needs to be studied as a ""what not to do"" when referring to the developer's community management.
+
+You can tell the developers have 2 meetings a year to discuss their HD2 live service plans while they use the rest of the year to work on their new title.  I can't imagine how else they would have these constant periods of screwing up.  The goodwill of their customers is long gone, and only getting worse every update.
+
+Sony, if you actually follow the discourse of your customers you should do everything in your power to hand a franchise with such presence and potential as this one away from these condescending and disrespectful developers and to some folks who actually LIKE and PLAY their game, as well as competent community managers who can stay professional and not talk down to their customers like children in a schoolyard.  
+
+This is a cool and silly game that was ruined very early on by the developer's obsession to convert it to a horrible excuse for a ""mil-sim"". And somehow it just gets worse. 
+
+If you want that out of a game, try ARMA or Wardogs, and beware of anything made by Arrowhead and it's leadership team (as of 2026).  You will be talked down to.  You will be disrespected.  You will not be heard.  You will be disappointed. And ultimately, you will have used your money to support incompetence and maliciousness.",yes,dev_trust,Casper,
+H044,239094419,after_english_negative,10627,212.54,after,2026-11-01,english,negative,3,1,70.8,False,False,"arrowhead straight up doesn't listen and can't do their fucking job
+mods that changed gameplay, sure, they're cheats, what's their solution? add a new, slower, buggier anticheat that now straight up outlaws mods <3
+they can't properly design things nor listen to feedback given nor fix bugs that have been in the game for a while",yes,anti_cheat;mods;performance;dev_trust,Casper,
+H045,236752199,before_english_positive,10103,336.767,before,2026-10-03,english,positive,0,0,143.5,False,False,"very fun. love spreading democracy along the galaxy. if anyone tries to convince you against it, its automaton propaganda and they should be killed immediatly. fun to mess around in trivials with friends, killing seaf is pretty fun especially when they are the ones with machine guns.",no,,Casper,
+H046,238258516,after_english_negative,10627,212.54,after,2026-10-21,english,negative,16,1,496.7,False,False,"So strange! alongside this update, a virus and a full suite of bugs were added! The virus is called Easy Anti Cheat. Hellpod steering, stratagem bouncing, and climbing are all broken again! Oh but thank god they got rid of those dirty rotten cheaters! So unfair in my tactical dying simulator! Good going Arrowhead! Great work as always! Lots of Love. XOXOXO",yes,bugs,Casper,
+H047,237515212,before_english_negative,2052,51.3,before,2026-10-12,english,negative,0,0,238.5,False,False,"Helldivers 2 was a great game, however I truly feel that every time a new enemy releases, a warbond can be purchased for $10 (or you can grind for 6 hours) just to see the new content. The biggest issue I have with this game is simply not enough free content. For a game that is $40, I would expect to see at least one new free warbond within the time since this game's launch. That has not happened. Instead we get free armor in the holidays, with perks that can already be obtained through the free warbond everyone has, and a gift on ""Liberty Day"" which usually consists of the same stuff. If you want to see any of the new content this game drops, you will have to buy the newest warbond, which should not be the case for a game that is $40.",yes,monetisation,Casper,
+H048,238205615,after_english_negative,10627,212.54,after,2026-10-20,english,negative,2,0,563.4,False,False,"Just when you think the game is fun, Arrowhead(the dev) is there to steal it and make it worse.
+They recently added Easy Anti-Cheat and messed up everything. People who used harmless cosmetic mods are now also under the risk of getting automatically banned... Arrowhead just keeps on messing up in 2026.",yes,anti_cheat;mods,Casper,
+H049,239524100,after_english_negative,10627,212.54,after,2026-11-06,english,negative,2,0,785.0,False,False,"while the game is fun the recent decisions made by arrowhead, like EAC breaking mods and lack of consistent and clear communication means i can't recommend this game at this moment",yes,anti_cheat;mods,Casper,
+H050,238647491,after_english_positive,2549,127.45,after,2026-10-27,english,positive,0,0,5.8,False,False,"---{ Graphics }---
+☐ You forget what reality is
+☑ Beautiful
+☐ Good
+☐ Decent
+☐ Bad
+☐ Don‘t look too long at it
+☐ MS-DOS
+
+---{ Gameplay }---
+☑ Very good
+☐ Good
+☐ It's just gameplay
+☐ Mehh
+☐ Watch paint dry instead
+☐ Just don't
+
+---{ Audio }---
+☐ Eargasm
+☑ Very good
+☐ Good
+☐ Not too bad
+☐ Bad
+☐ I'm now deaf
+
+---{ Audience }---
+☐ Kids
+☑ Teens
+☑ Adults
+☐ Grandma
+
+---{ PC Requirements }---
+☐ Check if you can run Paint
+☐ Potato
+☑ Decent
+☐ Fast
+☐ Rich boi
+☐ Ask NASA if they have a spare computer
+
+---{ Game Size }---
+☐ Floppy Disk
+☐ Old Fashioned
+☑ Workable
+☐ Big
+☐ Will eat 15% of your 1TB hard drive
+☐ You will want an entire hard drive to hold it
+☐ You will need to invest in a black hole to hold all the data
+
+---{ Difficulty }---
+☐ Just press 'W'
+☐ Easy
+☑ Easy to learn / Hard to master
+☐ Significant brain usage
+☐ Difficult
+☐ Dark Souls
+
+---{ Grind }---
+☐ Nothing to grind
+☐ Only if u care about leaderboards/ranks
+☐ Isn't necessary to progress
+☑ Average grind level
+☐ Too much grind
+☐ You'll need a second life for grinding
+
+---{ Story }---
+☐ No Story
+☐ Some lore
+☐ Average
+☐ Good
+☑ Lovely
+☐ It'll replace your life
+
+---{ Game Time }---
+☐ Long enough for a cup of coffee
+☐ Short
+☐ Average
+☐ Long
+☑ To infinity and beyond
+
+---{ Price }---
+☐ It's free!
+☑ Worth the price
+☐ If it's on sale
+☐ If u have some spare money left
+☐ Not recommended
+☐ You could also just burn your money
+
+---{ Bugs }---
+☐ Never heard of
+☑ Minor bugs
+☐ Can get annoying
+☐ ARK: Survival Evolved
+☐ The game itself is a big terrarium for bugs
+
+---{ ? / 10 }---
+☐ 1
+☐ 2
+☐ 3
+☐ 4
+☐ 5
+☐ 6
+☐ 7
+☐ 8
+☑ 9
+☐ 10
+
+---{ Author }---
+☑ https://vojtastruhar.github.io/steam-review-template",no,,Casper,
+H051,238407118,after_english_positive,2549,127.45,after,2026-10-23,english,positive,1,0,338.9,False,False,"I cannot stress enough how much you need to just play this game to form an opinion, I can say that the most vocal minority is also those with the least recent playtime. HD2 is in my top ten games of all time and top 3 for multiplayer. It’s online community compared to in game is black and white.  The online, while it sometimes makes good points, is more whiny than constructive and just wants to feel validated for hating the game (e.g. yeah the false advertising on the new warbond was bad but no one playing cares more than “aww well that sucks, still a unique weapon tho.”) I cannot tell you how many times I’ve gotten caught up in the hate online thinking that maybe this is bad, but then I get into a game and have a genuinely wholesome time messing around with a bs build, carrying a newbie, or having no clue what 2 people from different countries are saying in vc.",no,,Casper,
+H052,236171219,before_english_positive,10103,336.767,before,2026-09-25,english,positive,0,0,20.3,False,False,its an amazing game even if its hard it has fun gameplay and much more in short yeah its just fun :],no,,Casper,
+H053,232680104,before_english_negative,2052,51.3,before,2026-08-12,english,negative,3,0,17.3,False,False,I keep losing connection after the latest update.,yes,connection,Casper,
+H054,238166929,after_schinese_negative,4100,292.857,after,2026-10-20,schinese,negative,0,0,126.0,False,True,垃圾,no,,Casper,
+H055,238332934,after_english_negative,10627,212.54,after,2026-10-22,english,negative,11,0,206.6,False,True,Are we still hating on Sony?,no,,Casper,
+H056,236203555,before_schinese_positive,1364,136.4,before,2026-09-26,schinese,positive,0,0,84.6,False,False,arrow,no,,Casper,
+H057,238302114,after_other_negative,2586,369.429,after,2026-10-22,tchinese,negative,6,0,355.9,False,False,"[h1]列位諸公，如果你們容得下索尼在這裡肆意放肆，那就容我告老還鄉了[/h1]
+這次更新箭頭整了一個只會吃[spoiler](記憶體)[/spoiler]，什麼都不會[spoiler](抓外掛)[/spoiler]的EAC，我忍了，遊戲crash，我忍了，公告關不掉(按了也沒反應)只能重開遊戲，我也忍了，但開啟遊戲不是愛國公告而是垃圾索尼片頭糊我一臉我真的繃不住，這種嚴重被破壞沉浸感的行為簡直比去會員制餐廳用餐還難受(全惱)，索尼真的是一件人事也不幹啊，巴蘭尼科夫的含媽量都比你高，在愛國公告變回原版的片頭以前這則負評都不會改。
+
+[h1]垃圾索尼，還我愛國公告！[/h1]",yes,anti_cheat;crashes,Casper,
+H058,239694344,after_schinese_positive,288,48.0,after,2026-11-08,schinese,positive,0,0,3.7,False,False,爽,no,,Casper,
+H059,237370864,before_schinese_negative,867,86.7,before,2026-10-10,schinese,negative,1,2,8.9,False,False,这游戏蓝牙耳机和射频耳机会和反作弊冲突而掉驱动，我用的是hyperX 飓风3 无线版，启动游戏就没有声音，必须要在win11或者win10设置里的音频设备调成没有驱动和音效的耳机本体才能听见声音，而且我辛辛苦苦调的音效全都用不了了，nmd箭头。有驱动和能调节EQ和空间音频的耳机可能或多或少都有这个问题，官方到现在都不修这个bug也是没谁了，我看这个bug最早2024年就出现过,yes,anti_cheat;crashes;bugs,Casper,
+H060,235244536,before_schinese_positive,1364,136.4,before,2026-09-14,schinese,positive,1,0,18.8,False,False,爽的没话说,no,,Casper,
+H061,231078866,before_english_negative,2052,51.3,before,2026-07-22,english,negative,0,0,117.6,False,False,"All my friends hate me because of how I play the game and I would not suggest this game if you love your family. They will probably disown you after hearing you scream certain heartfelt words at your so called friends, that is all.",no,,Casper,
+H062,235561525,before_english_negative,2052,51.3,before,2026-09-18,english,negative,3,0,518.1,False,False,"I can't recommend this game in good faith. The servers are terrible and drop connections often, sometimes the game is just unplayable for us. The design choices from the devs seem extremely fan hostile, such as promising to leave the coyote alone, then nerfing fire damage as a whole (because the weapon depends on it). 
+
+Or the De-escalator bugs that only made the game more fun, outcry caused them to keep the no self damage bug, but they made sure to nerf the damage into the dirt because it's a ""non-lethal"" weapon in a game about power fantasy horde killing.
+
+And last but not least, the devs say this isn't a horde killing game, you're supposed to instantly die to an enemy sneeze because you're a stormtrooper, not a hero.",yes,bugs;connection;enemies_difficulty;dev_trust,Casper,
+H063,238459094,after_english_negative,10627,212.54,after,2026-10-24,english,negative,10,0,390.3,False,False,Contains EAC,yes,anti_cheat,Casper,
+H064,239703206,after_english_negative,10627,212.54,after,2026-11-08,english,negative,2,0,88.7,False,False,"dont get me wrong the game is good but it feels very repetitive and the graphics are amazing. if it didn't take 30min per mission and if the missions weren't the same everytime then maybe i'd recommend it, ive had it since launch basically, the most fun time was creek but i just think its too long and repetitive",yes,content,Casper,
+H065,240119435,after_english_negative,10627,212.54,after,2026-11-13,english,negative,5,0,470.4,False,False,"To snatch defeat from the jaws of victory, arrowhead seems to not care at all about the game and consistently messes up features and performance with every update.",yes,performance;content;dev_trust,Casper,
+H066,233567344,before_english_negative,2052,51.3,before,2026-08-24,english,negative,0,0,202.3,False,True,"Every now and then there's a game that's a breath of fresh air. This is one of them.
+
+Edit: 11/8/26
+Periodically the game updates and stops even working and I have to dig through game files and delete things that the devs couldn't be bothered to clean up to get the game back to a working state.",yes,crashes,Casper,
+H067,236445541,before_english_negative,2052,51.3,before,2026-09-29,english,negative,0,0,62.6,False,False,"Tienen que arreglar esta ultima actualizacion, no deja jugar, saca como 10 veces por partida y varias veces ya para terminar me saca al abordar la nave o incluso en la nave...",yes,connection,Casper,
+H068,238256955,after_english_negative,10627,212.54,after,2026-10-21,english,negative,2,0,297.7,False,True,Arrowhead will never learn That we ask for certain updates or bug fixes that they cant do for some reason yet modders can do it in 1 day but they havent in more than 5 months i dont know why they are trying to kill there game so hard its sad,yes,dev_trust,Casper,
+H069,238712763,after_english_negative,10627,212.54,after,2026-10-28,english,negative,1,0,187.7,False,False,"Great job Arrowhead, your new update now has EAC causing my PC to hard crash and reset entirely. I never even touched my game with mods either.
+
+I want my goddamn money back.
+
+EDIT: After two more days of trying to get this to work right, like it did last month before their ""updates"" and I'm done. Fuck you Arrowhead.",yes,anti_cheat;crashes,Casper,
+H070,233454423,before_english_negative,2052,51.3,before,2026-08-22,english,negative,1,0,129.4,False,False,"Bugs that existed at launch still present, lots of cut corners and genuine hate towards the playerbase from the devs.",yes,bugs;dev_trust,Casper,
+H071,232025421,before_schinese_negative,867,86.7,before,2026-08-04,schinese,negative,1,0,406.5,False,False,非常好的游戏  但等你什么时候把你那堆逼bug修好了我才会改评价  从四月份就闪退  删了以后最近下回来还是闪退  bug多到数不胜数  恶行bug更是多如牛毛  这种放在任何游戏上都会冲烂官方的bug在箭头这里却能理所应当的存在   这游戏能玩的下去的绝对是赤石大王,yes,crashes;bugs,Casper,
+H072,238650164,after_english_positive,2549,127.45,after,2026-10-27,english,positive,0,0,365.9,False,False,I love this game the only issues i have playing it are due to my internet and my poor specs and the occasional bugged animation or sprite,no,,Casper,
+H073,238269678,after_english_negative,10627,212.54,after,2026-10-21,english,negative,1,0,367.2,False,False,horrible devs killing mods that are used to fix their broken game,yes,mods;dev_trust,Casper,
+H074,235820468,before_schinese_negative,867,86.7,before,2026-09-22,schinese,negative,9,1,380.3,False,False,大粪游戏 换个jb蓝熊 你真是个畜生啊箭头,yes,anti_cheat,Casper,
+H075,235469379,before_schinese_positive,1364,136.4,before,2026-09-17,schinese,positive,0,0,164.7,False,False,一点都好玩,yes,content,Casper,
+H076,238919043,after_english_negative,10627,212.54,after,2026-10-30,english,negative,11,0,283.2,False,True,Game doesn't work after they switched to Easy Anti-Cheat....,yes,anti_cheat,Casper,
+H077,238249578,after_english_negative,10627,212.54,after,2026-10-21,english,negative,2,0,225.1,False,True,buttdivers,no,,Casper,
+H078,232333835,before_other_positive,5593,1118.6,before,2026-08-08,french,positive,0,0,1.8,False,False,Vive la liberté,no,,Casper,
+H079,239282637,after_english_negative,10627,212.54,after,2026-11-03,english,negative,0,0,84.8,False,False,"Normally, I’d recommend this game to those who like horde shooters. This games patch notes continually fight with what the game was at launch. You and three squad mates vs massive hordes of enemies on an even playing field. There is no leaderboard to show who’s the best, there is no competition between players as it’s all in the name of collective teamwork. However, the devs have made the continual erroneous decision to create challenges (be it unintended bugs or harder enemies) and offer a paid solution. It becomes people who buy the base game vs those can spend more than base game price and are toxic toward others who cannot. I can no longer recommend Helldivers 2, even though it used to be a great game.",yes,bugs;enemies_difficulty;monetisation;players,Casper,
+H080,236471375,before_english_positive,10103,336.767,before,2026-09-29,english,positive,0,0,31.0,False,False,Great sci-fi shooter. Fun with friends and randoms. Lots of different ways to play/blow crap up. I do wish you could customize your armor more.,no,,Casper,
+H081,234640026,before_english_positive,10103,336.767,before,2026-09-06,english,positive,0,0,106.4,False,True,FOR SUPERCHUD!,no,,Casper,
+H082,239817951,after_english_negative,10627,212.54,after,2026-11-09,english,negative,1,0,237.8,False,False,Come on arrowhead,no,,Casper,
+H083,238287360,after_other_negative,2586,369.429,after,2026-10-22,russian,negative,9,0,298.7,False,False,"Разраб навалил ебаную кучу гавна в рот сообщества. Убил все моды, добавил ебанные лаги когда у игры и так были проблемы с производительностью. В игре нихуя нового не появляется. Новые стратагемы это реюз старых но под видом ебать какого нового контента, в варбондах половина снаряжения не играбельный мусор, обещенные новые враги это рескин старых но тип новые, в файлах игры лежат столько контента (чего только стоят элюминаты-культисты и БТР), но ярые фанаты продолжат жрать это гавно и защищать разрабов которые ток убивают игру.",yes,mods;performance;enemies_difficulty;content;dev_trust,Casper,
+H084,238633511,after_english_negative,10627,212.54,after,2026-10-26,english,negative,5,0,295.5,False,False,"I just want to list the pros and cons 
+
+Pros-
+The community.
+It’s an over all fun game.
+Runs pretty well on most machines.
+
+Cons-
+The community.
+The developers don't have a brain.
+Constant rug pulls and lying from the devs.
+The addition of EAC.
+The removal of any form of mods.
+The refusal to add quality of life features.
+And all the bugs that happen randomly or for no reason.",yes,anti_cheat;mods;bugs;dev_trust;players,Casper,
+H085,237971803,before_english_negative,2052,51.3,before,2026-10-17,english,negative,0,0,168.4,False,True,"Good game at first, it was shit from then on. The devs outright refuse to properly balance the game. What's the point in nerfing the players to hell in a PVE game then not nerfing the enemies? Not to mention, if you have an issue, Arrowhead locks it into a warbond. Either cough up 10 dollars, or spend hours grinding Super Credits. Illuminate is a pathetic excuse for a faction. For level SEVEN, its truly pathetic to have 50 voteless, 3 fleshmobs, 3 harvesters, and too many overseer to count that just spawn out of thin air with no sign of how. And those aren't exaggerations, that's happened in the past FEW missions. They don't come from patrols, they don't come from enemy reinforcements, they just march out the trees. And don't get me started on the community. Want to play a faction on the game YOU paid for? ""Waa! Waa! Bug/Bot/Squid diver! Go help with the major order!"" The major order isn't some sort of requirement, when all you get is maybe 50 medals or, RARELY, clothing or a new stratagem. If what it takes for a developer to listen is review bombing, its a pathetic excuse for a game. They promised clearer communication, we get communication barely clearer. The fanbase gets really angry? Their sorry ass way of apologizing is giving people some dumb clothing, or a stratagem. The warbonds are another example. It's pathetic how many things are locked behind a 10 dollar warbond. Not to mention you have to spend a LONG time to get what you want out of a warbond. And the Discord? They DON'T. STOP. ROLEPLAYING. Yes, it's a lot of fun to some players to see new updates stated in a lore-like way, but its seriously aggravating when an issue is addressed as if we're in the universe. It doesn't seem genuine if the developers can't address the players directly, and instead have to hide behind acting like we're in the universe. This game needs so many changes, like LISTENING TO THE COMMUNITY.
+
+It is a few updates later. They are yet to address their lies on the warbond, and continue on like nothing happened.",yes,enemies_difficulty;monetisation;dev_trust;players,Casper,
+H086,238811286,after_schinese_positive,288,48.0,after,2026-10-29,schinese,positive,0,0,647.0,False,False,游戏性带入感无可比拟，但是国内游戏各种运营骚操作都见过，但至少晓得都是为了钱，这个神人运营不是为了钱就纯恶心人，但发现那一栋楼的工作室都是神人运营释怀了,yes,monetisation,Casper,
+H087,234013630,before_english_positive,10103,336.767,before,2026-08-29,english,positive,0,0,36.0,False,False,"Big boom, spread democracy",no,,Casper,
+H088,236251548,before_other_positive,5593,1118.6,before,2026-09-26,french,positive,0,0,16.6,False,True,trés bon jeux pour ce défoulé,no,,Casper,
+H089,235622253,before_english_negative,2052,51.3,before,2026-09-19,english,negative,0,0,343.8,False,False,yeah,no,,Casper,
+H090,239966779,after_english_negative,10627,212.54,after,2026-11-11,english,negative,4,0,191.6,False,True,"This game hasn't fallen off. That requires the game to reach it's peak, which Helldivers never did. This game is wasted potential personified. This live service is stagnant and hasn't expanded on it's foundation anywhere near as much as it should have by now. Instead you paid the developer 35.00 GBP or your equivalent to play a game and then have all your progression tied to a monthly subscription service. Dev communication is a coin toss between radio silence and straight up lies. Patches are a mix of complete mediocrity all the way to malicious intent. Like the anti-cheat change was 100% to destroy mods and you can't tell me otherwise (I don't use them I just see the intent). I'm tired of waiting for changes/upgrades that won't come and fixes that are delayed indefinitely just so they can jingle the keys and ask for the next subscription to warbond. Helldivers has stopped being a game I want to play and it has been that way for many months now. New players will have a great time, but once you've been around long enough and see the patterns of behaviour from the developer, you will also come to hate them as I have and stop playing.",yes,anti_cheat;mods;monetisation;dev_trust,Casper,
+H091,240185721,after_english_positive,2549,127.45,after,2026-11-14,english,positive,1,3,201.3,False,False,It's fun. I don't cheat and mod the game so I have no issues with them blocking cheaters.,no,,Casper,
+H092,238308222,after_other_negative,2586,369.429,after,2026-10-22,russian,negative,5,0,299.3,False,False,Очередной говно апдейт от разрабов. Убили  весь модинг из за которого игра дышала. Нахуй нам античит?,yes,anti_cheat;mods,Casper,
+H093,238678825,after_schinese_negative,4100,292.857,after,2026-10-27,schinese,negative,5,0,36.6,False,True,这次更新小蓝熊，几分钟闪退一次，最长的一次十几分钟，我已经力竭了，傻逼游戏，还有这个游戏我说没 mod 的起码能减一半日活，搞个小蓝熊直接全一刀切了，不装的也能闪退，好样的，修复了玩家过多的 bug,yes,anti_cheat;crashes;bugs,Casper,
+H094,238180088,after_english_positive,2549,127.45,after,2026-10-20,english,positive,0,0,56.6,False,False,Every game feels like a new episode from a really good sci-fi/war show.,no,,Casper,
+H095,232933877,before_english_negative,2052,51.3,before,2026-08-16,english,negative,1,1,82.4,False,False,no,no,,Casper,
+H096,235402921,before_schinese_positive,1364,136.4,before,2026-09-16,schinese,positive,0,0,880.2,False,False,超棒的500KG，使我旋转,no,,Casper,
+H097,233079695,before_english_positive,10103,336.767,before,2026-08-17,english,positive,0,0,3.6,False,False,"Great game with a squad, solo is hard to get into a good group. Overall a really good game. The game does a lot of the multiplayer aspects really good.",no,,Casper,
+H098,238182083,after_english_positive,2549,127.45,after,2026-10-20,english,positive,0,2,2.5,False,False,"Cheat mode users do not pay for credits
+Because it displays credits on the map
+The adoption of EAC will bring greater returns in the future",yes,cheaters,Casper,
+H099,239254613,after_english_negative,10627,212.54,after,2026-11-03,english,negative,5,0,257.6,False,False,"paywall, stratagem bouncing, hellpod steering, no updates",yes,content;monetisation,Casper,
+H100,239152736,after_english_negative,10627,212.54,after,2026-11-02,english,negative,6,0,451.9,False,False,A good game ruined by bad dev decisions.,yes,dev_trust,Casper,
+H101,239834601,after_other_positive,1331,443.667,after,2026-11-10,brazilian,positive,0,0,656.7,False,False,gostei do jogo é legalzin para passar um tempo com os amigos e nem joguei mt... :),no,,Casper,
+H102,238931869,after_english_positive,2549,127.45,after,2026-10-30,english,positive,0,0,480.0,False,False,"new update just broke my game. I'm only using cosmetic mods and now I can't play at all. I just spent money on the new warbond and this pisses me off.
+
+Quick edit because I forgot to mention. I uninstalled the mods, still doesn't work. Uninstalled the game and reinstalled and I still can't play.
+
+Another edit: Friend told me to remove gameguard from the files. It works now.",yes,mods;crashes,Casper,
+H103,238150065,after_english_negative,10627,212.54,after,2026-10-20,english,negative,8,0,294.7,False,False,"About 30 minutes ago, Arrowhead rolled out a new update that changed the anti-cheat software used for the game. This update was implemented specifically to combat modding in this game. Unfortunately, I guess QoL mods were limiting Arrowhead's ""design space,"" or, rather, their bottom line. I'm sure we'll be seeing a warbond that allows players to avoid their strategem balls bouncing, or the ability to change your armor's color.",yes,anti_cheat,Casper,
+H104,236173548,before_english_negative,2052,51.3,before,2026-09-25,english,negative,0,0,132.5,False,False,oyunu öldürmek için elinizden geleni yapiyonuz dimi,yes,dev_trust,Casper,
+H105,238862315,after_english_negative,10627,212.54,after,2026-10-29,english,negative,7,0,203.3,False,False,"since EAC update haven't been able to even launch the game on unmodded install, fix your game arrowhead",yes,crashes,Casper,
+H106,238219321,after_english_negative,10627,212.54,after,2026-10-21,english,negative,15,1,350.9,False,False,Narrowhead,no,,Casper,
+H107,231176285,before_english_negative,2052,51.3,before,2026-07-24,english,negative,4,0,239.0,False,False,"Love the game, but changing the Major Order rewards to punish players that didn't participate just to add FOMO armor and weapons is an awful play. Shame, cause this game used to be great.
+
+Edit: EAC was bypassed an hour and 14 minutes and modless people are getting flagged",yes,dev_trust,Casper,
+H108,231828700,before_schinese_negative,867,86.7,before,2026-08-01,schinese,negative,0,0,10.2,False,False,好玩是好玩，缺点就是各种空气墙，加上有些时候跟路人野排聊的很开心却给我整掉线，我chovy,yes,bugs;connection,Casper,
+H109,237207580,before_english_positive,10103,336.767,before,2026-10-08,english,positive,0,0,44.8,False,False,All fun and games until you realize you don't have a C-01 Permit.......,no,,Casper,
+H110,233774092,before_english_negative,2052,51.3,before,2026-08-26,english,negative,0,0,102.1,False,False,"This negative review comes from a place of love and frustration, if you have AMD GPU speciallya  7000 series just skip this game, the devs seem to either not care or cant figure out this hardware the came crashes constantly and randomly without any acknowledgment from the devs to the point that the troublshooting they give to you has you turn seetings off THAT THEY REOMVED FROM THE GAME.
+
+I like the game but every update i have to tinker fro hours just to be able to play because each new update will screw whatever they did last, this is also not a new issue it has been reported for at least a year.",yes,crashes,Casper,
+H111,232994686,before_english_negative,2052,51.3,before,2026-08-16,english,negative,0,0,228.2,False,False,They essentially banned all mods and even if you didn't mod your game (like me) it sometimes just refuses to start with an error code. Don't spend your money on this!,yes,mods,Casper,
+H112,230857465,before_english_positive,10103,336.767,before,2026-07-19,english,positive,0,0,130.5,False,False,10/10 GAME DUDE,no,,Casper,
+H113,230832580,before_other_positive,5593,1118.6,before,2026-07-19,hungarian,positive,0,0,523.1,False,False,I have played this game for a while and I still enjoy most of the gameplay. Terminids and Illuminate are still a really fun and intresting faction but going against the Automatins especially against the War stiders is just suffering. I feel like diving on level 7 or higher is just pure ragdoll experience. I love the War striders as a heavy unit but I dont think it should be this common. Its not just the striders tho. I feel like a lot of Automaton weapons just fling you away way harder than they should. We got 45 minutes for a mission and I would like to spend most of that time on my feet rather than flying across the map. (Pls take out patrols from stealth missions. It would make it less painful),no,,Casper,
+H114,238445541,after_english_negative,10627,212.54,after,2026-10-24,english,negative,12,0,343.6,False,True,switch anti cheat > fix game,yes,anti_cheat,Casper,
+H115,238245338,after_english_negative,10627,212.54,after,2026-10-21,english,negative,4,0,197.5,False,True,"The community keeps begging for QoL changes, and the devs refuse to listen. And whenever they finally do something, it's always some half-assed fix locked behind a paid Warbond. It's always two steps forward, one step back with these devs.",yes,monetisation;dev_trust,Casper,
+H116,232816155,before_schinese_positive,1364,136.4,before,2026-08-14,schinese,positive,0,0,90.2,False,False,好玩,no,,Casper,
+H117,238221110,after_schinese_negative,4100,292.857,after,2026-10-21,schinese,negative,1,0,210.2,False,True,超级地球是投注。一堆bug不修。天天整这些东西来恶心人，扫凤箭头这波眉目。外挂没受什么影响，反而把mod搞死了一片。箭头全家是滚木,yes,anti_cheat;mods;cheaters;bugs;dev_trust,Casper,
+H118,238226676,after_english_negative,10627,212.54,after,2026-10-21,english,negative,6,0,188.6,False,False,"I advise to not buy the game right now due to the recent anti-cheat update making people's game crashes , false banning , incompatible with steamdeck and so on. horrible decision from management",yes,anti_cheat;crashes;account_platform,Casper,
+H119,235375946,before_english_positive,10103,336.767,before,2026-09-16,english,positive,0,0,954.5,False,True,excellent game especially if you find a good squad but game crashes often,yes,crashes,Casper,
+H120,234087604,before_english_positive,10103,336.767,before,2026-08-30,english,positive,0,0,403.8,False,False,love,no,,Casper,
+H121,234831302,before_english_negative,2052,51.3,before,2026-09-09,english,negative,1,0,106.1,False,False,game was fun at launch but from everything ive seen it feels like the devs just hate the playerbase,yes,dev_trust,Casper,
+H122,231952226,before_schinese_negative,867,86.7,before,2026-08-03,schinese,negative,4,0,302.3,False,False,我用最直白最不绕弯子的方式告诉你这就是纯粹的啥子比游戏，单通是难上天的，不玩轮椅配装是要被追一辈子的，十八吗指挥官召唤无数老目湿红武斗的，走路是要被箭头木琴挡住的，你就玩吧，板栗游戏,yes,balance;enemies_difficulty,Casper,
+H123,232840052,before_english_negative,2052,51.3,before,2026-08-14,english,negative,4,0,444.0,False,True,Stop locking content behind warbonds,yes,monetisation,Casper,
+H124,233392846,before_english_negative,2052,51.3,before,2026-08-22,english,negative,2,0,83.2,False,False,Morale will improve when the bugs are fixed. jfc,yes,bugs,Casper,
+H125,238676101,after_other_positive,1331,443.667,after,2026-10-27,ukrainian,positive,0,0,289.6,False,True,good game,no,,Casper,
+H126,238377053,after_other_negative,2586,369.429,after,2026-10-23,german,negative,2,0,545.8,False,False,"das spiel an sich ist ganz gut aber arrowhead sorgen mit ihren Updates nicht grade dafür dass das so bleibt.
+Update ein paar tage später mein spiel hat den dienst quittiert und ich kann es nicht mehr starten ich nutze nur Kosmetik mods die vor ein paar tagen noch super funktioniert haben, ich habe die mods gereinigt und es hat nicht geholfen ich bin grade wirklich am überlegen ob ich das spiel zurück fordere.",yes,mods;crashes,Casper,
+H127,239235758,after_schinese_positive,288,48.0,after,2026-11-03,schinese,positive,0,0,40.4,False,False,yyds,no,,Casper,
+H128,238539825,after_schinese_negative,4100,292.857,after,2026-10-25,schinese,negative,1,0,376.3,False,False,更新小蓝熊之后经常闪退FK AH,yes,anti_cheat;crashes,Casper,
+H129,239051302,after_english_negative,10627,212.54,after,2026-10-31,english,negative,2,0,151.5,False,True,"In sticking with the name Arrowhead these devs perform about as well as one could expect an individual with an arrow lodged in their brain too... not well... 
+
+Also patching visual mods out for ""HACKERS"" get bent.",yes,cheaters,Casper,
+H130,239348950,after_english_negative,10627,212.54,after,2026-11-04,english,negative,8,0,508.2,False,False,"This game is getting worse over time and the devs don't care,
+The warbonds border on pay to win at times,
+The lack of public info about the upcoming updates is insane when compared to DE (Devs of Warframe: a FREE horde shooter) or the Devs behind WH40k: Darktide,
+The Lack of content they give is also laughable because we wait MONTHS for ONE new enemy just for the said new enemy to be a reskin.
+By far the worse Devs of anygame I've played and I've played a lot",yes,content;monetisation;dev_trust,Casper,
+H131,234455929,before_schinese_positive,1364,136.4,before,2026-09-04,schinese,positive,0,0,131.2,False,False,超级地球是头猪,no,,Casper,
+H132,239059479,after_english_positive,2549,127.45,after,2026-11-01,english,positive,0,0,57.2,False,False,awesome,no,,Casper,
+H133,240263729,after_english_positive,2549,127.45,after,2026-11-15,english,positive,0,0,203.8,False,False,For Democracy!,no,,Casper,
+H134,230997428,before_english_negative,2052,51.3,before,2026-07-21,english,negative,4,0,819.0,False,False,"No idea how to feel anymore. feels like their priorities are all messed up. sweet words with minimum delivery. they will patch things that benefit player asap but leave long standing bugs in until there is a community uproar. the game-play is overall fun and engaging, but things that used to seem to cool just faded with time.
+
+it used to feel like D&D storytelling with player agency but now it feels like D&D storytelling with more railroading and restrictions. the devs are constantly at odds with the player base and building a divided fanbase.
+
+playing your favorite faction actively detracts from the war effort. Some MOs are just not fun or engaging at all and leaves you wanting to do literally anything else. 
+
+why are the mission rewards, MO rewards, Optional/side MO rewards, personal order rewards all the same?? If they are going to be the same why would you cap it at 250? not even enough to not grind out a new warbond.
+
+now they are locking stratagem content behind FOMO. literally the worst kind of FOMO. I used to want to hop on for the events and get the cape to be like ""I was there"". now i hardly want to hop B/C now it feels like i am being punished for not having all the free time in the world and losing out on new content.
+
+honestly, they should just swap to a free to play model at this point. the game is still $40 and the warbonds are $169.23 in total. The SC farm actively discourages you from doing it. so to those that say ""you can just grind SC"" I retort with i can just have fun grinding a game that rewards me for actually playing it. not running around doing a mindless chore for hours while not having fun. because SC farming is boring beyond belief.
+
+There is so much potential for this game and yet it constantly squandered. the potential keeps me coming back in hope only for the next story arc to fall flat and to see the same unfixed problems.
+No galactic war tutorial
+Galactic war information outsourced to 3rd party apps
+repetitive missions
+backhanded buffs
+gamecrashing bugs
+""fixing"" SC farming but not the new terminal on the ship is crazy
+broken in game voice chat
+The tool bags on the tank being unarmored cosmetics that destroy the tank
+bouncing strat balls
+uncontrollable hellpods
+inconsistent mantling (cause in a mil sim game why would you ever want the high ground???)
+Discord being the only means to get information from the devs
+inconsistent player outreach
+excessive ragdoll
+the same missions over and over and over again
+sparse updates to enemy types or variants
+
+even people who love this game are falling off and playing less. It is one part burnout and one part being tired of the broken dev centered game loop. I hope this game makes a no mans sky comeback but i dunno if the devs have it in them to set their ego aside and stop reaching for our wallets to just make a fun game where buying the latest content isnt the priority. if i wanted that the shovel money away i would play an EA or Ubisoft title.",yes,crashes;bugs;content;monetisation;dev_trust,Casper,
+H135,239291992,after_english_negative,10627,212.54,after,2026-11-03,english,negative,8,1,327.3,False,False,arrowhead is a bunch of lobotomized grunts that like the smell of their own farts,no,,Casper,
+H136,233486460,before_other_positive,5593,1118.6,before,2026-08-23,german,positive,0,0,23.7,False,False,Bot go boom,no,,Casper,
+H137,238812926,after_english_positive,2549,127.45,after,2026-10-29,english,positive,1,0,504.1,False,False,"Great and fun game, you can jump in for fast 2-3 rounds or play longer missions and still enjoy.",no,,Casper,
+H138,234738424,before_english_negative,2052,51.3,before,2026-09-07,english,negative,2,0,743.6,False,False,"sold a hoard shooter, then later decided it was a grunt fantasy after several months of the bes hoard shooter oat",no,,Casper,
+H139,235193997,before_schinese_positive,1364,136.4,before,2026-09-13,schinese,positive,0,0,30.1,False,True,断断续续玩的也不知道各种时期的节奏，对于一个普通轻度玩家来说挺有意思的，折扣时可无脑入,no,,Casper,
+H140,233092201,before_english_negative,2052,51.3,before,2026-08-18,english,negative,0,0,73.4,False,False,you make me want to kill myself,no,,Casper,
+H141,236507695,before_english_positive,10103,336.767,before,2026-09-29,english,positive,0,0,38.4,False,False,helldivers are such hot big strong men,no,,Casper,
+H142,233090643,before_english_positive,10103,336.767,before,2026-08-18,english,positive,1,0,274.3,False,False,I am heavy weapons guy,no,,Casper,
+H143,238215516,after_english_negative,10627,212.54,after,2026-10-21,english,negative,3,0,59.0,False,True,"i was gonna play it again with a friend, but maybe i shouldn't",no,,Casper,
+H144,234278710,before_english_negative,2052,51.3,before,2026-09-02,english,negative,1,0,3.9,False,False,Pretty much just DRG but worse in every possible way.,no,,Casper,
+H145,238316821,after_english_negative,10627,212.54,after,2026-10-22,english,negative,12,0,520.5,False,True,"Create a problem, sell the solution. The Game™",yes,monetisation,Casper,
+H146,231565358,before_schinese_negative,867,86.7,before,2026-07-29,schinese,negative,1,0,111.6,False,False,箭÷优化也不优化依托打分,yes,performance,Casper,
+H147,235500588,before_english_negative,2052,51.3,before,2026-09-17,english,negative,0,0,130.2,False,False,no mods );,yes,mods,Casper,
+H148,238639418,after_english_positive,2549,127.45,after,2026-10-26,english,positive,0,0,66.4,False,False,this game is a good game for you and your friends to die over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over over and over and over again.,no,,Casper,
+H149,236923362,before_english_positive,10103,336.767,before,2026-10-04,english,positive,0,0,1000.2,False,True,It's okay.,no,,Casper,
+H150,238478772,after_other_negative,2586,369.429,after,2026-10-24,ukrainian,negative,0,1,1.0,False,True,гавно повне,no,,Casper,
+H151,231704247,before_english_negative,2052,51.3,before,2026-07-30,english,negative,2,0,75.0,False,True,"The game was so fun at launch... But they continually nerfed players and buffed enemies to the point that it became very unfun. Every once in awhile I check in to see if they've corrected things. Nope. 
+
+Wild to have spent the money on a game like this, enjoy it thoroughly, and then the devs just ruin it entirely through patches and changes? Never buying anything Arrowhead again.",yes,enemies_difficulty;dev_trust,Casper,
+H152,232913564,before_english_negative,2052,51.3,before,2026-08-15,english,negative,1,0,1.2,False,True,i do not recommend,no,,Casper,
+H153,233090151,before_english_positive,10103,336.767,before,2026-08-18,english,positive,0,0,167.6,False,False,great game and most of the gliches are ones that fling you or something but it's very grindy so. Bug go bye bye too,yes,bugs;content,Casper,
+H154,236670406,before_english_positive,10103,336.767,before,2026-10-02,english,positive,0,0,538.0,False,True,Free of thought,no,,Casper,
+H155,240198138,after_english_negative,10627,212.54,after,2026-11-14,english,negative,3,0,267.4,False,False,"幹你娘的 一個正常的遊戲給他媽的操蛋團隊改成亂七八糟很難玩 其他遊戲迎來更新都是充滿希望 大概只有這款遊戲迎來更新是一片罵聲 你他媽更新小組的眼睛真的是24k鈦合金狗眼 玩家要甚麼都沒看到 幹你娘的
+
+FUCK YOU. You took a perfectly decent game and let your fucking incompetent team turn it into a complete fucking mess that's barely even playable.
+
+Every other game gets an update and players welcome it with excitement and hope. But somehow, this is probably the only fucking game where every update is met with nothing but an avalanche of complaints.
+
+Are the people on your fucking update team wearing 24K titanium-plated dogshit for eyes?! You can't see a single fucking thing that the players actually want!
+
+FUCK YOU.",yes,dev_trust,Casper,
+H156,231935970,before_english_negative,2052,51.3,before,2026-08-03,english,negative,2,1,194.5,False,True,"One day humanity will be united and will  explore the stars, but Arrowhead still won't figure out how to make a good endgame loop.",yes,dev_trust,Casper,
+H157,233967378,before_schinese_positive,1364,136.4,before,2026-08-29,schinese,positive,0,0,35.0,False,False,非常好爱来自民主自由,no,,Casper,
+H158,239127169,after_english_negative,10627,212.54,after,2026-11-01,english,negative,17,0,48.3,False,False,"what is there to say. the devs once again kneecapped the community until the mod community is made whole avoid this game at all costs
+
+(saying this as a person who never modded the  game)",yes,mods,Casper,
+H159,240243803,after_english_negative,10627,212.54,after,2026-11-15,english,negative,8,0,638.0,False,True,"I want to give a long speech about how much they messed things up with broken promises about ""improving"" and ""getting better"" and how I kept coming back... The clearest form of a toxic relationship, I'm just glad I didn't buy the Super Citizen Pass. 
+They chose the worst approach to ""the cheating problem"" and still didn't roll back anything even though it did more damage than it fixed, as cheating caught up in the same day, and people who didn't even use mods were locked out of the game...
+
+What a shame; it was fun while it lasted.",yes,anti_cheat;mods;cheaters;dev_trust,Casper,
+H160,239998400,after_english_negative,10627,212.54,after,2026-11-12,english,negative,2,0,260.1,False,False,said i needed to update drives i did now i keep getting error code love the game but this crash is bs,yes,crashes,Casper,
+H161,238325123,after_english_negative,10627,212.54,after,2026-10-22,english,negative,5,0,362.7,False,False,"Congratulations on your decisions AH.
+I'm very excited for the task force to return later with their results. 
+Continuously improving the game. smh
+
+Jokes aside:
+Fun Game sometimes but the list of bugs and frustrations grows ever longer but AH has its vision...",yes,bugs,Casper,
+H162,233083751,before_schinese_negative,867,86.7,before,2026-08-17,schinese,negative,0,0,360.4,False,False,垃圾,no,,Casper,
+H163,239889691,after_english_negative,10627,212.54,after,2026-11-10,english,negative,7,0,1071.6,False,False,Defeat snatched from the jaws of victory,no,,Casper,
+H164,238157528,after_english_negative,10627,212.54,after,2026-10-20,english,negative,5,0,81.1,False,False,I ain't installing EAC for a PvE game.,yes,anti_cheat,Casper,
+H165,237259371,before_english_negative,2052,51.3,before,2026-10-09,english,negative,2,0,207.3,False,False,"for a live service game, this game doesn't have enough content. The typical content updates for this game consist of warbonds that feel dry and lacking, we used to get so much value for the price of one warbond, and it feels like we get less and less for the same prices as time goes on. Super Credits (in game currency) can be found in gameplay, but they are so stingey and always have been that it takes days to collect enough for even a single warbond, so it compels players to use bugs and exploits to get anything worth our time. meaning if you want to collect enough super credits to buy a warbond, to actually have new items/unlocks to grind for beyond upgrading your super destroyer, you have to dump an absurd number of hours into the game just playing it regularly hoping you or your friends collect warbonds in every level, or you run around with a mech or a warp pack and spam missions and cancel out of them after you've collected all of the scraps, which also takes HOURS UPON FUCKING HOURS to even farm enough for a single regular warbond. the game just GIVES you war bond medals for logging in, like a metric fuck ton, making the warbond grind also completely too easy, because if you just log in for an hour every day you'll have the whole warbond completed before the week ends. So the entire system where you purchase weapons and armor with in game currency that can be found in games, is rigged to be so unfulfilling and tiresome, that you'll hopefully just cough up $10/15 every month for content that isnt purely cosmetic. A third of every warbond is thrown into the super credit store, which to get the content that shouldve been in the warbond, you end up paying the half the price of the entire warbond to unlock that skimmed content. Its supposedly okay to put gameplay behind a paywall with these warbonds, because you CAN find super credits in game, but its so insufferable trying to get them from just playing normally that you end up just playing the game mindlessly with no progression unless you exploit and glitch to get them faster, which still takes forever, or you just cave in and open your wallet. Forget balancing issues, optimization issues, a lack of actual content, the illusion of player choice, this game if pay to win GARBAGE. There is no ""we need to pay our bills"" excuse that will work for this, your monetization is deliberately structured to milk and mooch everyone fucking dry for simply playing the game you already sell at full price. perhaps, if you just released fucking content regularly, like big meaningful events, with plot progression, player choice actually impacted the galactic war, give us a new faction to fight, give us new and interesting biomes, stop paywalling stratigems and guns, and you allowed us to grind for the content in this game tastefully, meaning it doesnt take an entire month of playing the game normally to unlock a warbond that you then have to play the game more to unlock the items in, maybe people will keep buying your game, maybe people will stay longer, maybe you monetize the game through collabs and create dedicated servers that can be rented by players, so we can host our own galactic wars if we arent totally satisfied with the direction you are trying to take the player-base. Content, the game needs content, we want increased player count, we want cool immersive stuff like SEAF platoons and companion robots, we want more vehicles, we want the game to be fun. so stop lying to us, stop scamming us, and stop ruining everyone's fun.",yes,performance;bugs;content;monetisation;dev_trust,Casper,
+H166,239643880,after_other_positive,1331,443.667,after,2026-11-07,brazilian,positive,0,0,206.2,False,True,Simplesmente Incrível. O melhor jogo FPS JvE que eu já joguei.,no,,Casper,
+H167,238650996,after_english_positive,2549,127.45,after,2026-10-27,english,positive,0,0,19.8,False,False,Peak,no,,Casper,
+H168,239883261,after_english_negative,10627,212.54,after,2026-11-10,english,negative,12,0,311.4,False,False,"At it's core, helldivers 2 is a very fun coop game but the devs are actively trying to sabotage any chance of this game getting better by refusing to adress major complaints and shutting down anyone who tries to adress them.",yes,dev_trust,Casper,
+H169,238080559,before_other_positive,5593,1118.6,before,2026-10-19,french,positive,0,0,3.8,False,False,tres tres bon jeux,no,,Casper,
+H170,240090684,after_schinese_negative,4100,292.857,after,2026-11-13,schinese,negative,0,0,150.1,False,False,箭头，你个狗吧，外挂搞不定，开始拿正常玩家开刀，什么赛博鬼子啊。也别玩了，等褒姒吧,yes,anti_cheat;cheaters,Casper,
+H171,231266344,before_other_negative,886,177.2,before,2026-07-25,russian,negative,11,1,129.4,False,False,"Хоть игра мне и понравилась, в последнее время стала неграбленой из-за постоянных крашей",yes,crashes,Casper,
+H172,233024582,before_english_positive,10103,336.767,before,2026-08-17,english,positive,0,0,5.8,False,False,for democracy,no,,Casper,
+H173,238153410,after_schinese_negative,4100,292.857,after,2026-10-20,schinese,negative,0,0,95.8,False,False,"修复了玩家可以进入游戏的BUG,我怀疑箭头是内鬼",yes,connection;dev_trust,Casper,
+H174,239904283,after_english_negative,10627,212.54,after,2026-11-11,english,negative,15,0,51.1,False,False,Arrowhead became ban happy against modders for some reason,yes,mods,Casper,
+H175,239924109,after_english_negative,10627,212.54,after,2026-11-11,english,negative,11,0,85.3,False,False,Arrowhead has made the wrong choice time and time again for this game and its hard to recommend it in its current state. any devs that are anti mod like arrowhead is dont have my support. this game is $40 and its marketed as if it was a free game. while super credit farming exits it is not an excuse for a $40 product not adding a single free warbond besides the one that launched with the game itself. Hopefully this review doesnt limit thier design space too much,yes,mods;monetisation,Casper,
+H176,234233655,before_english_negative,2052,51.3,before,2026-09-01,english,negative,0,0,256.6,False,False,"Everything was fine and ran smoothly before today's update, if my device can play Monster Hunter Wilds and Ace Combat 8 smoothly, why this game couldn't? i already set everything to the lowest yet it still run like a self centered elderly person that's trying to cross the road while refusing any help they're offered to. I really like the game, genuinely does. but man does this update really annoys me. Until they're able to resolve whatever issues they're trying to solve, this review will not change.",yes,performance,Casper,
+H177,235717861,before_english_positive,10103,336.767,before,2026-09-20,english,positive,0,0,67.6,False,False,"i dont know how to say it but this game like many other coop shooters as long as you actually have friends its a blast, watching your friends run through a 380 and die trying to extract is peak comedy",no,,Casper,
+H178,231410194,before_english_positive,10103,336.767,before,2026-07-27,english,positive,1,0,18.0,False,False,I've played this game for a while now and i love it the only thing i hate is the stupid bad revies they just sound like crybabies,yes,players,Casper,
+H179,234647095,before_english_negative,2052,51.3,before,2026-09-06,english,negative,0,0,22.8,False,False,i cant start the game anymore good shit arrowhead :),yes,crashes,Casper,
+H180,235419517,before_english_negative,2052,51.3,before,2026-09-16,english,negative,5,0,61.1,False,True,"Despite the dev's best efforts the game is still fun. Unfortunately every update seems to try to undermine the fun a little more:
+
+Performance issues and random crashes that somehow have gotten worse over time instead of better.
+Every run has enemies clipping through terrain, strategems randomly bouncing all over the place, the minimap completely bugging out, suddenly not being able to vault over terrain, etc. These bugs have been around for months, but they will fix any bug that makes the game more enjoyable instantly.
+Constant weapon nerfs that make over half the arsenal feel like garbage to use.
+War bonds that are 90% filler, but have one really OP piece of gear to sell it, which will then be nerfed into the ground after a few months.
+New map effects and other systems (like massive amounts of fog) that make the game less fun to play without adding anything.
+
+I honestly do not know who the devs are making the game for at this point. They seem to hate everything that makes the game fun and enjoyable for the player and want to appeal to a harder core tactical shooter crowd. But, the game is not hard, even at difficulty 10, and doesn't have most of the systems you would need for a hardcore tactical shooter.",yes,performance;bugs;balance;content,Casper,
+H181,234425941,before_schinese_negative,867,86.7,before,2026-09-04,schinese,negative,0,0,58.8,False,False,nmsl,no,,Casper,
+H182,235147399,before_english_positive,10103,336.767,before,2026-09-13,english,positive,0,0,33.4,False,False,its just a graet game,no,,Casper,
+H183,234821016,before_schinese_negative,867,86.7,before,2026-09-09,schinese,negative,1,0,755.8,False,False,"★☆☆☆☆ 
+超级气球是支柱！",no,,Casper,
+H184,232021735,before_english_negative,2052,51.3,before,2026-08-04,english,negative,4,0,135.0,False,False,horribly unpotimized frankly overpriced and gets worse every update lock in arrowhead this game used to be good,yes,performance,Casper,
+H185,232612224,before_english_negative,2052,51.3,before,2026-08-11,english,negative,3,0,355.5,False,False,"Forgive my rant but I loved HD1 and was so happy with HD2 when it launced, then I wanted so badly for it to do well, but it just has not.
+
+The balance in the game is awful. It's either wayy too easy or wayy too broken (not hard). This game is balanced specifically by the devs to counter the OP weapons and strats, which means that you're locked into using just the OP/META to remain viable, meanwhile all the other regular weapons you might want to use for fun/variety are worthless on anything higher level. Then things get even worse when they nerf the OP/META weapons, cause then you're left fighting the same issues, but now you don't have any way to do it.
+
+The bugs and awful features are what really break it for me. I really wanted to enjoy HD2 but every game these stupid things keep happening and ruining any enjoyment I was having.
+
+- Because of awful game balance, you will just get 1 shot killed, ragdolled or blocked by invisible enemy corpses at random, with no explanation and there is nothing you can do about it.
+- Enemies will spawn out of thin air in front of you, because you are not the host.
+- Likewise every enemy on the map may just decide to ignore every other player just to hunt you down, something caused by hosting bugs and armor passives.
+- Want to throw a grenade or heal?  Too bad, half the time the button press won't register.
+
+
+Game was fun once upon a time(2024), when it was solid, stable and looked like it had lots of fun potential in it's future. That potential is long since dead now. The devs have constantly screwed over the community goodwill and balanced the game to spite players rather than to make the game more fun. It's been 2 years Arrowhead, 2 years. What have you guys accomplished with this game, basically nothing. 
+
+The story is railroaded, and hasn't progresed in years. There have only been 2 new features in all that time too: 
+- Weapon custimization, which they also never developed past a very basic state and a lot of the new weapons don't even get customizations.
+- Vehicles, which mostly are unusable (due to poor design, handling and survivability) except for the walkers (and they're making us pay for the new walkers)
+
+All we get is a slow drip of war bonds, for us to pay for and enjoy the new gear for a week or two. 
+
+There was soo much potential, just wasted, it breaks my heart honestly...",yes,bugs;balance;enemies_difficulty;content;dev_trust,Casper,
+H186,238675693,after_english_positive,2549,127.45,after,2026-10-27,english,positive,0,0,405.7,False,True,"A REALLY GOOD CO-OP GAME and community is great, I was there when the squids attacked Super Earth and saw how many players working together to protect our home. HAVE A CUP OF LIBERTY",no,,Casper,
+H187,238653397,after_english_negative,10627,212.54,after,2026-10-27,english,negative,4,0,173.4,False,True,After the EAC i cant play and i only use cosmetic mods was told it was ok to use these types of mods but now i can even launch the game,yes,anti_cheat;mods;crashes,Casper,
+H188,240215734,after_english_negative,10627,212.54,after,2026-11-14,english,negative,5,0,256.8,False,False,"Mid ahh game, dog shit warbond system, and game gets boring after ur done grinding the first warbond. Then ur stuck playing the same loudouts or instead buy warbond after warbond to find a new fun weapon or chasing meta to keep up. 
+The game gets boring playing with the same effective loadouts over and over again until the next step is to grind many hours solo diving in low levels for super credits or spend real money to unlock 1 good weapon out of many items inside the many warbonds that exist.
+I wouldn't recommend this game if you're a free2play.",yes,content;monetisation,Casper,
+H189,239194329,after_schinese_negative,4100,292.857,after,2026-11-02,schinese,negative,1,0,228.8,False,False,电脑里有一款启动不了的游戏,yes,crashes,Casper,
+H190,232653902,before_english_positive,10103,336.767,before,2026-08-12,english,positive,0,0,17.4,False,False,HOLD MY CUP OF LIBER-TEA!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!,no,,Casper,
+H191,239178034,after_english_positive,2549,127.45,after,2026-11-02,english,positive,1,2,89.3,False,True,Would,no,,Casper,
+H192,238649427,after_english_negative,10627,212.54,after,2026-10-27,english,negative,3,0,222.3,False,True,"Honestly I love this game and I think it has a very toxic player base that is overly harsh to the devs. I am leaving a negative review because of the most recent update, and the fact that it broke them game on Steam Machine/ Linux. Now my gf and I can't play the game together. Won't be spending another cent on this game till it gets fixed.",yes,account_platform;players,Casper,
+H193,238186011,after_english_negative,10627,212.54,after,2026-10-20,english,negative,2,0,108.1,False,True,"Took away our modding capabilities for no reason. 
+was mainly modding it for QOL, Bug fixes and Audio improvements.
+Thanks Arrow Head.",yes,mods;bugs,Casper,
+H194,239290542,after_english_negative,10627,212.54,after,2026-11-03,english,negative,7,1,293.2,False,False,"New content behind a paywall, as always. And EAC issues.
+You buy the game and still have to spend 10 bucks every time an update drops, or spend HOURS farming for it (15H+).
+
+No, I won't play 20 hours just to BE ABLE to unlock new stuff, and then have to farm EVEN MORE just to get it.
+
+I never understood players who claim it's ""free"", it's clearly NOT. If you really want to farm super credits faster, you'll have to play in a specific way, which is not the real HD2 gameplay.",yes,anti_cheat;monetisation,Casper,
+H195,233036329,before_english_positive,10103,336.767,before,2026-08-17,english,positive,0,0,11.0,False,True,Absolute Liberty,no,,Casper,
+H196,235106634,before_schinese_positive,1364,136.4,before,2026-09-12,schinese,positive,0,0,15.1,False,False,👍,no,,Casper,
+H197,232680651,before_english_negative,2052,51.3,before,2026-08-12,english,negative,2,1,343.9,False,False,"I really did love this game and have been playing it on and off for over a year now. Lately though it keeps crashing my PC to force me to hard reset it just to get it going again. I've taken all steps with their support and they gave very little help besides ""Go to our discord and have the community assist you."" This crash happens as I head to a planet to start a mission. I've taken shader steps, driver updates, folder note changes they recommended, and nothing has worked except uninstalling this game. I never had this happen and need others to know that this can happen and nothing but lost money as it's too late for a refund.",yes,crashes;dev_trust,Casper,
+H198,234572381,before_english_positive,10103,336.767,before,2026-09-05,english,positive,1,2,217.0,False,False,"This is a bad game because my friends Chickenman and Frogguy keep griefing me. They do not care how much I cry or snivle in VC, they just keep going. This game has such a toxic atmosphere.",yes,players,Casper,
+H199,238532307,after_english_positive,2549,127.45,after,2026-10-25,english,positive,0,0,19.6,False,False,"I'm sorry for myself for not played this game so early , Absolutely amazing game .",no,,Casper,
+H200,240040256,after_english_positive,2549,127.45,after,2026-11-12,english,positive,0,0,222.6,False,False,pew pew... DEMOCRASHYYY,no,,Casper,
