@@ -96,6 +96,7 @@ Instead, write the final label for each disputed row in `<prefix>_labels_adjudic
 |---|---|
 | `label_id`, `complaint`, `topics` | The final label, same rules as above |
 | `first_labeler`, `first_topics`, `second_labeler`, `second_topics` | What each labeler gave, for the record |
+| `first_revised_topics` | Optional. The first labeler's view after looking at the disputed rows again. Kept here, not in `<prefix>_labels.csv`, because the disagreements were already known |
 | `status` | `proposed` until both labelers have agreed, then `agreed` |
 | `reason` | Why, usually with reference to the TOPICS file |
 
