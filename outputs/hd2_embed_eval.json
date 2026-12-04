@@ -1,0 +1,491 @@
+{
+ "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "train_reviews": 31770,
+ "hand_labels": 200,
+ "keyword": {
+  "all_languages": {
+   "reviews": 200,
+   "hand_topic_pairs": 218,
+   "keyword_topic_pairs": 221,
+   "precision": 0.679,
+   "recall": 0.688,
+   "f1": 0.683
+  },
+  "by_language": {
+   "english": {
+    "reviews": 140,
+    "hand_topic_pairs": 158,
+    "keyword_topic_pairs": 177,
+    "precision": 0.684,
+    "recall": 0.766,
+    "f1": 0.722
+   },
+   "other": {
+    "reviews": 20,
+    "hand_topic_pairs": 23,
+    "keyword_topic_pairs": 0,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null
+   },
+   "schinese": {
+    "reviews": 40,
+    "hand_topic_pairs": 37,
+    "keyword_topic_pairs": 44,
+    "precision": 0.659,
+    "recall": 0.784,
+    "f1": 0.716
+   }
+  },
+  "complaint_detection": {
+   "any_keyword_topic": {
+    "precision": 0.921,
+    "recall": 0.838,
+    "f1": 0.877
+   },
+   "negative_review_baseline": {
+    "precision": 0.802,
+    "recall": 0.91,
+    "f1": 0.852
+   }
+  },
+  "topics": [
+   {
+    "topic": "anti_cheat",
+    "hand": 25,
+    "flagged": 28,
+    "precision": 0.75,
+    "recall": 0.84,
+    "f1": 0.792
+   },
+   {
+    "topic": "mods",
+    "hand": 22,
+    "flagged": 24,
+    "precision": 0.708,
+    "recall": 0.773,
+    "f1": 0.739
+   },
+   {
+    "topic": "cheaters",
+    "hand": 6,
+    "flagged": 8,
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.857
+   },
+   {
+    "topic": "performance",
+    "hand": 12,
+    "flagged": 6,
+    "precision": 0.833,
+    "recall": 0.417,
+    "f1": 0.556
+   },
+   {
+    "topic": "crashes",
+    "hand": 30,
+    "flagged": 23,
+    "precision": 0.913,
+    "recall": 0.7,
+    "f1": 0.792
+   },
+   {
+    "topic": "bugs",
+    "hand": 21,
+    "flagged": 25,
+    "precision": 0.64,
+    "recall": 0.762,
+    "f1": 0.696
+   },
+   {
+    "topic": "connection",
+    "hand": 6,
+    "flagged": 4,
+    "precision": 1.0,
+    "recall": 0.667,
+    "f1": 0.8
+   },
+   {
+    "topic": "balance",
+    "hand": 7,
+    "flagged": 14,
+    "precision": 0.286,
+    "recall": 0.571,
+    "f1": 0.381
+   },
+   {
+    "topic": "enemies_difficulty",
+    "hand": 8,
+    "flagged": 10,
+    "precision": 0.5,
+    "recall": 0.625,
+    "f1": 0.556
+   },
+   {
+    "topic": "content",
+    "hand": 17,
+    "flagged": 8,
+    "precision": 0.75,
+    "recall": 0.353,
+    "f1": 0.48
+   },
+   {
+    "topic": "monetisation",
+    "hand": 18,
+    "flagged": 20,
+    "precision": 0.65,
+    "recall": 0.722,
+    "f1": 0.684
+   },
+   {
+    "topic": "dev_trust",
+    "hand": 38,
+    "flagged": 47,
+    "precision": 0.596,
+    "recall": 0.737,
+    "f1": 0.659
+   },
+   {
+    "topic": "account_platform",
+    "hand": 2,
+    "flagged": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   {
+    "topic": "players",
+    "hand": 6,
+    "flagged": 2,
+    "precision": 1.0,
+    "recall": 0.333,
+    "f1": 0.5
+   }
+  ]
+ },
+ "embedding": {
+  "all_languages": {
+   "reviews": 200,
+   "hand_topic_pairs": 218,
+   "keyword_topic_pairs": 222,
+   "precision": 0.59,
+   "recall": 0.601,
+   "f1": 0.595
+  },
+  "by_language": {
+   "english": {
+    "reviews": 140,
+    "hand_topic_pairs": 158,
+    "keyword_topic_pairs": 165,
+    "precision": 0.606,
+    "recall": 0.633,
+    "f1": 0.619
+   },
+   "other": {
+    "reviews": 20,
+    "hand_topic_pairs": 23,
+    "keyword_topic_pairs": 17,
+    "precision": 0.588,
+    "recall": 0.435,
+    "f1": 0.5
+   },
+   "schinese": {
+    "reviews": 40,
+    "hand_topic_pairs": 37,
+    "keyword_topic_pairs": 40,
+    "precision": 0.525,
+    "recall": 0.568,
+    "f1": 0.545
+   }
+  },
+  "complaint_detection": {
+   "any_keyword_topic": {
+    "precision": 0.919,
+    "recall": 0.82,
+    "f1": 0.867
+   },
+   "negative_review_baseline": {
+    "precision": 0.802,
+    "recall": 0.91,
+    "f1": 0.852
+   }
+  },
+  "topics": [
+   {
+    "topic": "anti_cheat",
+    "hand": 25,
+    "flagged": 35,
+    "precision": 0.6,
+    "recall": 0.84,
+    "f1": 0.7
+   },
+   {
+    "topic": "mods",
+    "hand": 22,
+    "flagged": 31,
+    "precision": 0.581,
+    "recall": 0.818,
+    "f1": 0.679
+   },
+   {
+    "topic": "cheaters",
+    "hand": 6,
+    "flagged": 4,
+    "precision": 0.25,
+    "recall": 0.167,
+    "f1": 0.2
+   },
+   {
+    "topic": "performance",
+    "hand": 12,
+    "flagged": 8,
+    "precision": 0.75,
+    "recall": 0.5,
+    "f1": 0.6
+   },
+   {
+    "topic": "crashes",
+    "hand": 30,
+    "flagged": 25,
+    "precision": 0.8,
+    "recall": 0.667,
+    "f1": 0.727
+   },
+   {
+    "topic": "bugs",
+    "hand": 21,
+    "flagged": 26,
+    "precision": 0.577,
+    "recall": 0.714,
+    "f1": 0.638
+   },
+   {
+    "topic": "connection",
+    "hand": 6,
+    "flagged": 3,
+    "precision": 0.333,
+    "recall": 0.167,
+    "f1": 0.222
+   },
+   {
+    "topic": "balance",
+    "hand": 7,
+    "flagged": 12,
+    "precision": 0.25,
+    "recall": 0.429,
+    "f1": 0.316
+   },
+   {
+    "topic": "enemies_difficulty",
+    "hand": 8,
+    "flagged": 10,
+    "precision": 0.5,
+    "recall": 0.625,
+    "f1": 0.556
+   },
+   {
+    "topic": "content",
+    "hand": 17,
+    "flagged": 13,
+    "precision": 0.615,
+    "recall": 0.471,
+    "f1": 0.533
+   },
+   {
+    "topic": "monetisation",
+    "hand": 18,
+    "flagged": 14,
+    "precision": 0.714,
+    "recall": 0.556,
+    "f1": 0.625
+   },
+   {
+    "topic": "dev_trust",
+    "hand": 38,
+    "flagged": 39,
+    "precision": 0.564,
+    "recall": 0.579,
+    "f1": 0.571
+   },
+   {
+    "topic": "account_platform",
+    "hand": 2,
+    "flagged": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667
+   },
+   {
+    "topic": "players",
+    "hand": 6,
+    "flagged": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": NaN
+   }
+  ]
+ },
+ "combined": {
+  "all_languages": {
+   "reviews": 200,
+   "hand_topic_pairs": 218,
+   "keyword_topic_pairs": 238,
+   "precision": 0.672,
+   "recall": 0.734,
+   "f1": 0.702
+  },
+  "by_language": {
+   "english": {
+    "reviews": 140,
+    "hand_topic_pairs": 158,
+    "keyword_topic_pairs": 177,
+    "precision": 0.684,
+    "recall": 0.766,
+    "f1": 0.722
+   },
+   "other": {
+    "reviews": 20,
+    "hand_topic_pairs": 23,
+    "keyword_topic_pairs": 17,
+    "precision": 0.588,
+    "recall": 0.435,
+    "f1": 0.5
+   },
+   "schinese": {
+    "reviews": 40,
+    "hand_topic_pairs": 37,
+    "keyword_topic_pairs": 44,
+    "precision": 0.659,
+    "recall": 0.784,
+    "f1": 0.716
+   }
+  },
+  "complaint_detection": {
+   "any_keyword_topic": {
+    "precision": 0.919,
+    "recall": 0.919,
+    "f1": 0.919
+   },
+   "negative_review_baseline": {
+    "precision": 0.802,
+    "recall": 0.91,
+    "f1": 0.852
+   }
+  },
+  "topics": [
+   {
+    "topic": "anti_cheat",
+    "hand": 25,
+    "flagged": 29,
+    "precision": 0.724,
+    "recall": 0.84,
+    "f1": 0.778
+   },
+   {
+    "topic": "mods",
+    "hand": 22,
+    "flagged": 27,
+    "precision": 0.704,
+    "recall": 0.864,
+    "f1": 0.776
+   },
+   {
+    "topic": "cheaters",
+    "hand": 6,
+    "flagged": 8,
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.857
+   },
+   {
+    "topic": "performance",
+    "hand": 12,
+    "flagged": 8,
+    "precision": 0.875,
+    "recall": 0.583,
+    "f1": 0.7
+   },
+   {
+    "topic": "crashes",
+    "hand": 30,
+    "flagged": 27,
+    "precision": 0.926,
+    "recall": 0.833,
+    "f1": 0.877
+   },
+   {
+    "topic": "bugs",
+    "hand": 21,
+    "flagged": 26,
+    "precision": 0.615,
+    "recall": 0.762,
+    "f1": 0.681
+   },
+   {
+    "topic": "connection",
+    "hand": 6,
+    "flagged": 4,
+    "precision": 1.0,
+    "recall": 0.667,
+    "f1": 0.8
+   },
+   {
+    "topic": "balance",
+    "hand": 7,
+    "flagged": 14,
+    "precision": 0.286,
+    "recall": 0.571,
+    "f1": 0.381
+   },
+   {
+    "topic": "enemies_difficulty",
+    "hand": 8,
+    "flagged": 11,
+    "precision": 0.455,
+    "recall": 0.625,
+    "f1": 0.526
+   },
+   {
+    "topic": "content",
+    "hand": 17,
+    "flagged": 10,
+    "precision": 0.7,
+    "recall": 0.412,
+    "f1": 0.519
+   },
+   {
+    "topic": "monetisation",
+    "hand": 18,
+    "flagged": 21,
+    "precision": 0.619,
+    "recall": 0.722,
+    "f1": 0.667
+   },
+   {
+    "topic": "dev_trust",
+    "hand": 38,
+    "flagged": 49,
+    "precision": 0.592,
+    "recall": 0.763,
+    "f1": 0.667
+   },
+   {
+    "topic": "account_platform",
+    "hand": 2,
+    "flagged": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   {
+    "topic": "players",
+    "hand": 6,
+    "flagged": 2,
+    "precision": 1.0,
+    "recall": 0.333,
+    "f1": 0.5
+   }
+  ]
+ }
+}

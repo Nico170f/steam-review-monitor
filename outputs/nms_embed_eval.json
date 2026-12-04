@@ -1,0 +1,491 @@
+{
+ "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "train_reviews": 34769,
+ "hand_labels": 200,
+ "keyword": {
+  "all_languages": {
+   "reviews": 200,
+   "hand_topic_pairs": 192,
+   "keyword_topic_pairs": 153,
+   "precision": 0.712,
+   "recall": 0.568,
+   "f1": 0.632
+  },
+  "by_language": {
+   "english": {
+    "reviews": 140,
+    "hand_topic_pairs": 130,
+    "keyword_topic_pairs": 124,
+    "precision": 0.702,
+    "recall": 0.669,
+    "f1": 0.685
+   },
+   "other": {
+    "reviews": 20,
+    "hand_topic_pairs": 23,
+    "keyword_topic_pairs": 0,
+    "precision": null,
+    "recall": 0.0,
+    "f1": null
+   },
+   "schinese": {
+    "reviews": 40,
+    "hand_topic_pairs": 39,
+    "keyword_topic_pairs": 29,
+    "precision": 0.759,
+    "recall": 0.564,
+    "f1": 0.647
+   }
+  },
+  "complaint_detection": {
+   "any_keyword_topic": {
+    "precision": 0.933,
+    "recall": 0.737,
+    "f1": 0.824
+   },
+   "negative_review_baseline": {
+    "precision": 0.782,
+    "recall": 0.816,
+    "f1": 0.798
+   }
+  },
+  "topics": [
+   {
+    "topic": "performance",
+    "hand": 24,
+    "flagged": 15,
+    "precision": 0.867,
+    "recall": 0.542,
+    "f1": 0.667
+   },
+   {
+    "topic": "crashes",
+    "hand": 12,
+    "flagged": 13,
+    "precision": 0.615,
+    "recall": 0.667,
+    "f1": 0.64
+   },
+   {
+    "topic": "save_progress",
+    "hand": 8,
+    "flagged": 6,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.857
+   },
+   {
+    "topic": "bugs",
+    "hand": 30,
+    "flagged": 28,
+    "precision": 0.821,
+    "recall": 0.767,
+    "f1": 0.793
+   },
+   {
+    "topic": "multiplayer",
+    "hand": 8,
+    "flagged": 6,
+    "precision": 0.667,
+    "recall": 0.5,
+    "f1": 0.571
+   },
+   {
+    "topic": "controls_ui",
+    "hand": 6,
+    "flagged": 9,
+    "precision": 0.444,
+    "recall": 0.667,
+    "f1": 0.533
+   },
+   {
+    "topic": "vr",
+    "hand": 0,
+    "flagged": 1,
+    "precision": 0.0,
+    "recall": NaN,
+    "f1": NaN
+   },
+   {
+    "topic": "grind",
+    "hand": 10,
+    "flagged": 12,
+    "precision": 0.5,
+    "recall": 0.6,
+    "f1": 0.545
+   },
+   {
+    "topic": "content_depth",
+    "hand": 47,
+    "flagged": 31,
+    "precision": 0.839,
+    "recall": 0.553,
+    "f1": 0.667
+   },
+   {
+    "topic": "combat",
+    "hand": 2,
+    "flagged": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667
+   },
+   {
+    "topic": "survival_onboarding",
+    "hand": 9,
+    "flagged": 4,
+    "precision": 0.75,
+    "recall": 0.333,
+    "f1": 0.462
+   },
+   {
+    "topic": "localisation",
+    "hand": 1,
+    "flagged": 0,
+    "precision": NaN,
+    "recall": 0.0,
+    "f1": NaN
+   },
+   {
+    "topic": "price_value",
+    "hand": 20,
+    "flagged": 10,
+    "precision": 0.7,
+    "recall": 0.35,
+    "f1": 0.467
+   },
+   {
+    "topic": "trust_hype",
+    "hand": 15,
+    "flagged": 17,
+    "precision": 0.471,
+    "recall": 0.533,
+    "f1": 0.5
+   }
+  ]
+ },
+ "embedding": {
+  "all_languages": {
+   "reviews": 200,
+   "hand_topic_pairs": 192,
+   "keyword_topic_pairs": 163,
+   "precision": 0.601,
+   "recall": 0.51,
+   "f1": 0.552
+  },
+  "by_language": {
+   "english": {
+    "reviews": 140,
+    "hand_topic_pairs": 130,
+    "keyword_topic_pairs": 119,
+    "precision": 0.63,
+    "recall": 0.577,
+    "f1": 0.602
+   },
+   "other": {
+    "reviews": 20,
+    "hand_topic_pairs": 23,
+    "keyword_topic_pairs": 11,
+    "precision": 0.545,
+    "recall": 0.261,
+    "f1": 0.353
+   },
+   "schinese": {
+    "reviews": 40,
+    "hand_topic_pairs": 39,
+    "keyword_topic_pairs": 33,
+    "precision": 0.515,
+    "recall": 0.436,
+    "f1": 0.472
+   }
+  },
+  "complaint_detection": {
+   "any_keyword_topic": {
+    "precision": 0.897,
+    "recall": 0.684,
+    "f1": 0.776
+   },
+   "negative_review_baseline": {
+    "precision": 0.782,
+    "recall": 0.816,
+    "f1": 0.798
+   }
+  },
+  "topics": [
+   {
+    "topic": "performance",
+    "hand": 24,
+    "flagged": 15,
+    "precision": 0.867,
+    "recall": 0.542,
+    "f1": 0.667
+   },
+   {
+    "topic": "crashes",
+    "hand": 12,
+    "flagged": 13,
+    "precision": 0.385,
+    "recall": 0.417,
+    "f1": 0.4
+   },
+   {
+    "topic": "save_progress",
+    "hand": 8,
+    "flagged": 5,
+    "precision": 0.6,
+    "recall": 0.375,
+    "f1": 0.462
+   },
+   {
+    "topic": "bugs",
+    "hand": 30,
+    "flagged": 34,
+    "precision": 0.676,
+    "recall": 0.767,
+    "f1": 0.719
+   },
+   {
+    "topic": "multiplayer",
+    "hand": 8,
+    "flagged": 12,
+    "precision": 0.417,
+    "recall": 0.625,
+    "f1": 0.5
+   },
+   {
+    "topic": "controls_ui",
+    "hand": 6,
+    "flagged": 8,
+    "precision": 0.375,
+    "recall": 0.5,
+    "f1": 0.429
+   },
+   {
+    "topic": "vr",
+    "hand": 0,
+    "flagged": 0,
+    "precision": NaN,
+    "recall": NaN,
+    "f1": NaN
+   },
+   {
+    "topic": "grind",
+    "hand": 10,
+    "flagged": 12,
+    "precision": 0.333,
+    "recall": 0.4,
+    "f1": 0.364
+   },
+   {
+    "topic": "content_depth",
+    "hand": 47,
+    "flagged": 30,
+    "precision": 0.7,
+    "recall": 0.447,
+    "f1": 0.545
+   },
+   {
+    "topic": "combat",
+    "hand": 2,
+    "flagged": 2,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": NaN
+   },
+   {
+    "topic": "survival_onboarding",
+    "hand": 9,
+    "flagged": 2,
+    "precision": 1.0,
+    "recall": 0.222,
+    "f1": 0.364
+   },
+   {
+    "topic": "localisation",
+    "hand": 1,
+    "flagged": 0,
+    "precision": NaN,
+    "recall": 0.0,
+    "f1": NaN
+   },
+   {
+    "topic": "price_value",
+    "hand": 20,
+    "flagged": 15,
+    "precision": 0.533,
+    "recall": 0.4,
+    "f1": 0.457
+   },
+   {
+    "topic": "trust_hype",
+    "hand": 15,
+    "flagged": 15,
+    "precision": 0.733,
+    "recall": 0.733,
+    "f1": 0.733
+   }
+  ]
+ },
+ "combined": {
+  "all_languages": {
+   "reviews": 200,
+   "hand_topic_pairs": 192,
+   "keyword_topic_pairs": 164,
+   "precision": 0.701,
+   "recall": 0.599,
+   "f1": 0.646
+  },
+  "by_language": {
+   "english": {
+    "reviews": 140,
+    "hand_topic_pairs": 130,
+    "keyword_topic_pairs": 124,
+    "precision": 0.702,
+    "recall": 0.669,
+    "f1": 0.685
+   },
+   "other": {
+    "reviews": 20,
+    "hand_topic_pairs": 23,
+    "keyword_topic_pairs": 11,
+    "precision": 0.545,
+    "recall": 0.261,
+    "f1": 0.353
+   },
+   "schinese": {
+    "reviews": 40,
+    "hand_topic_pairs": 39,
+    "keyword_topic_pairs": 29,
+    "precision": 0.759,
+    "recall": 0.564,
+    "f1": 0.647
+   }
+  },
+  "complaint_detection": {
+   "any_keyword_topic": {
+    "precision": 0.927,
+    "recall": 0.781,
+    "f1": 0.848
+   },
+   "negative_review_baseline": {
+    "precision": 0.782,
+    "recall": 0.816,
+    "f1": 0.798
+   }
+  },
+  "topics": [
+   {
+    "topic": "performance",
+    "hand": 24,
+    "flagged": 16,
+    "precision": 0.875,
+    "recall": 0.583,
+    "f1": 0.7
+   },
+   {
+    "topic": "crashes",
+    "hand": 12,
+    "flagged": 15,
+    "precision": 0.533,
+    "recall": 0.667,
+    "f1": 0.593
+   },
+   {
+    "topic": "save_progress",
+    "hand": 8,
+    "flagged": 6,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.857
+   },
+   {
+    "topic": "bugs",
+    "hand": 30,
+    "flagged": 31,
+    "precision": 0.839,
+    "recall": 0.867,
+    "f1": 0.852
+   },
+   {
+    "topic": "multiplayer",
+    "hand": 8,
+    "flagged": 7,
+    "precision": 0.714,
+    "recall": 0.625,
+    "f1": 0.667
+   },
+   {
+    "topic": "controls_ui",
+    "hand": 6,
+    "flagged": 11,
+    "precision": 0.364,
+    "recall": 0.667,
+    "f1": 0.471
+   },
+   {
+    "topic": "vr",
+    "hand": 0,
+    "flagged": 1,
+    "precision": 0.0,
+    "recall": NaN,
+    "f1": NaN
+   },
+   {
+    "topic": "grind",
+    "hand": 10,
+    "flagged": 12,
+    "precision": 0.5,
+    "recall": 0.6,
+    "f1": 0.545
+   },
+   {
+    "topic": "content_depth",
+    "hand": 47,
+    "flagged": 32,
+    "precision": 0.844,
+    "recall": 0.574,
+    "f1": 0.684
+   },
+   {
+    "topic": "combat",
+    "hand": 2,
+    "flagged": 1,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.667
+   },
+   {
+    "topic": "survival_onboarding",
+    "hand": 9,
+    "flagged": 4,
+    "precision": 0.75,
+    "recall": 0.333,
+    "f1": 0.462
+   },
+   {
+    "topic": "localisation",
+    "hand": 1,
+    "flagged": 0,
+    "precision": NaN,
+    "recall": 0.0,
+    "f1": NaN
+   },
+   {
+    "topic": "price_value",
+    "hand": 20,
+    "flagged": 11,
+    "precision": 0.636,
+    "recall": 0.35,
+    "f1": 0.452
+   },
+   {
+    "topic": "trust_hype",
+    "hand": 15,
+    "flagged": 17,
+    "precision": 0.471,
+    "recall": 0.533,
+    "f1": 0.5
+   }
+  ]
+ }
+}
