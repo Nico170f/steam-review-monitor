@@ -177,7 +177,7 @@ def standin_alerts(series, min_lift=MIN_LIFT, rank_by="lift"):
 def team_rule_alerts(all_weeks):
     """Alerts from alert_rule.py on the team series, in the shape standin_alerts() returns."""
     import alert_rule
-    a = alert_rule.alerts(pd.read_csv(OUT / "hd2_weekly_topics.csv"))
+    a = alert_rule.flags(pd.read_csv(OUT / "hd2_weekly_topics.csv"))  # alerts() plus the numbers behind each flag
     a = a.rename(columns={"week": "week_number", "week_start": "week", "complaint_share": "share",
                           "history_share": "prior", "ratio": "lift", "negative_with_topic": "count"})
     return a[a["week"].isin(all_weeks)]

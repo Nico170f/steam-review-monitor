@@ -224,26 +224,22 @@ def team_comparison():
 
 
 def team_rule_notes():
-    """Why the team rule stays silent where the stand-in fires (unweighted), from its own numbers."""
+    """Why the team rule stays silent after some updates (unweighted), from its own numbers.
+    Partial weeks are left out, as alert_rule.py does."""
     import alert_rule
+    base = pd.read_csv(OUT / "hd2_weekly_baseline.csv")
     w = pd.read_csv(OUT / "hd2_weekly_topics.csv")
-    w = w[w["weighting"] == "none"].sort_values(["topic", "week"]).copy()
+    w = w.merge(base[["week", "days"]], on="week")
+    w = w[(w["weighting"] == "none") & (w["days"] >= alert_rule.FULL_WEEK)].sort_values(["topic", "week"]).copy()
     w["history"] = w.groupby("topic")["complaint_share"].transform(alert_rule.history_mean)
     w["ratio"] = w["complaint_share"] / w["history"]
     w["rise"] = w["complaint_share"] - w["history"]
-    pick = {("2026-08-11", "crashes"): "7.0.0", ("2026-09-22", "dev_trust"): "7.1.0",
-            ("2026-11-10", "mods"): "7.2.3", ("2026-11-10", "dev_trust"): "7.2.3"}
+    pick = {("2026-09-22", "dev_trust"): "7.1.0", ("2026-11-10", "mods"): "7.2.3", ("2026-11-10", "dev_trust"): "7.2.3"}
     rows = {f"{v} {t} ({wk})": {k: round(float(x), 3) for k, x in
                                 w[(w["week_start"] == wk) & (w["topic"] == t)][["complaint_share", "history", "ratio", "rise"]].iloc[0].items()}
             for (wk, t), v in pick.items()}
-    c = w[w["topic"] == "crashes"].set_index("week_start")["complaint_share"]
-    full = c[["2026-07-21", "2026-07-28", "2026-08-04"]].mean()
     return {"needs": f"ratio >= {alert_rule.RATIO}, rise >= {alert_rule.MIN_RISE}, count >= {alert_rule.MIN_COUNT}",
-            "near_misses": rows,
-            "partial_first_week": {"note": "history_mean() counts the 2-day bin of 14-15 Jul as a week",
-                                   "crash_share_14_jul_bin": round(float(c["2026-07-14"]), 4),
-                                   "7.0.0_crash_ratio_with_partial_week": rows["7.0.0 crashes (2026-08-11)"]["ratio"],
-                                   "7.0.0_crash_ratio_without_it": round(float(c["2026-08-11"] / full), 3)}}
+            "near_misses": rows}
 
 
 def main():

@@ -3,19 +3,19 @@
   "lag0": {
    "all": {
     "updates": 9,
-    "any_alert": 3,
-    "strict_hits": 1,
-    "lenient_hits": 1,
-    "top3_hits": 1,
+    "any_alert": 5,
+    "strict_hits": 2,
+    "lenient_hits": 3,
+    "top3_hits": 2,
     "baseline_fired": 2,
     "expected_strict_by_chance": 1.14,
     "expected_lenient_by_chance": 2.28
    },
    "major": {
     "updates": 3,
-    "any_alert": 1,
+    "any_alert": 2,
     "strict_hits": 1,
-    "lenient_hits": 1,
+    "lenient_hits": 2,
     "top3_hits": 1,
     "baseline_fired": 1,
     "expected_strict_by_chance": 0.64,
@@ -23,10 +23,10 @@
    },
    "patch": {
     "updates": 6,
-    "any_alert": 2,
-    "strict_hits": 0,
-    "lenient_hits": 0,
-    "top3_hits": 0,
+    "any_alert": 3,
+    "strict_hits": 1,
+    "lenient_hits": 1,
+    "top3_hits": 1,
     "baseline_fired": 1,
     "expected_strict_by_chance": 0.5,
     "expected_lenient_by_chance": 0.71
@@ -77,19 +77,19 @@
   "lag0": {
    "all": {
     "updates": 9,
-    "any_alert": 3,
-    "strict_hits": 1,
-    "lenient_hits": 1,
-    "top3_hits": 1,
+    "any_alert": 5,
+    "strict_hits": 2,
+    "lenient_hits": 3,
+    "top3_hits": 2,
     "baseline_fired": 2,
     "expected_strict_by_chance": 1.14,
     "expected_lenient_by_chance": 2.28
    },
    "major": {
     "updates": 3,
-    "any_alert": 1,
+    "any_alert": 2,
     "strict_hits": 1,
-    "lenient_hits": 1,
+    "lenient_hits": 2,
     "top3_hits": 1,
     "baseline_fired": 1,
     "expected_strict_by_chance": 0.64,
@@ -97,10 +97,10 @@
    },
    "patch": {
     "updates": 6,
-    "any_alert": 2,
-    "strict_hits": 0,
-    "lenient_hits": 0,
-    "top3_hits": 0,
+    "any_alert": 3,
+    "strict_hits": 1,
+    "lenient_hits": 1,
+    "top3_hits": 1,
     "baseline_fired": 1,
     "expected_strict_by_chance": 0.5,
     "expected_lenient_by_chance": 0.71

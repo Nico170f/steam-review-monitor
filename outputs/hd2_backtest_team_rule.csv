@@ -1,7 +1,7 @@
 weighting,version,kind,lag,week,alerts,top_alert,top3,headline_topics,changed_topics,strict_hit,lenient_hit,top3_hit,baseline_fired,chance_strict,chance_lenient
-none,7.0.0,major,0,2026-08-11,0,,,content;monetisation,balance;bugs;content;crashes;enemies_difficulty;monetisation;performance,False,False,False,False,0.143,0.5
+none,7.0.0,major,0,2026-08-11,1,crashes,crashes,content;monetisation,balance;bugs;content;crashes;enemies_difficulty;monetisation;performance,False,True,False,False,0.143,0.5
 none,7.0.0,major,1,2026-08-18,0,,,content;monetisation,balance;bugs;content;crashes;enemies_difficulty;monetisation;performance,False,False,False,False,0.143,0.5
-none,7.0.1,patch,0,2026-08-11,0,,,crashes,bugs;crashes,False,False,False,False,0.071,0.143
+none,7.0.1,patch,0,2026-08-11,1,crashes,crashes,crashes,bugs;crashes,True,True,True,False,0.071,0.143
 none,7.0.1,patch,1,2026-08-18,0,,,crashes,bugs;crashes,False,False,False,False,0.071,0.143
 none,7.0.2,patch,0,2026-08-25,0,,,crashes,crashes,False,False,False,False,0.071,0.071
 none,7.0.2,patch,1,2026-09-01,0,,,crashes,crashes,False,False,False,False,0.071,0.071
@@ -16,9 +16,9 @@ none,7.2.1,patch,1,2026-10-27,5,anti_cheat,anti_cheat;crashes;dev_trust,crashes,
 none,7.2.2,patch,0,2026-10-27,5,anti_cheat,anti_cheat;crashes;dev_trust,balance,balance;crashes,False,False,False,False,0.071,0.143
 none,7.2.2,patch,1,2026-11-03,0,,,balance,balance;crashes,False,False,False,False,0.071,0.143
 none,7.2.3,patch,0,2026-11-10,0,,,crashes;mods,bugs;crashes;mods,False,False,False,False,0.143,0.214
-playtime,7.0.0,major,0,2026-08-11,0,,,content;monetisation,balance;bugs;content;crashes;enemies_difficulty;monetisation;performance,False,False,False,False,0.143,0.5
+playtime,7.0.0,major,0,2026-08-11,1,crashes,crashes,content;monetisation,balance;bugs;content;crashes;enemies_difficulty;monetisation;performance,False,True,False,False,0.143,0.5
 playtime,7.0.0,major,1,2026-08-18,0,,,content;monetisation,balance;bugs;content;crashes;enemies_difficulty;monetisation;performance,False,False,False,False,0.143,0.5
-playtime,7.0.1,patch,0,2026-08-11,0,,,crashes,bugs;crashes,False,False,False,False,0.071,0.143
+playtime,7.0.1,patch,0,2026-08-11,1,crashes,crashes,crashes,bugs;crashes,True,True,True,False,0.071,0.143
 playtime,7.0.1,patch,1,2026-08-18,0,,,crashes,bugs;crashes,False,False,False,False,0.071,0.143
 playtime,7.0.2,patch,0,2026-08-25,0,,,crashes,crashes,False,False,False,False,0.071,0.071
 playtime,7.0.2,patch,1,2026-09-01,0,,,crashes,crashes,False,False,False,False,0.071,0.071

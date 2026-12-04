@@ -394,15 +394,15 @@
   "team rule (alert_rule.py), team series": {
    "by_weighting": {
     "none": {
-     "strict_hits": 1,
-     "lenient_hits": 1,
-     "top3_hits": 1,
+     "strict_hits": 2,
+     "lenient_hits": 3,
+     "top3_hits": 2,
      "quiet_week_alerts": 0
     },
     "playtime": {
-     "strict_hits": 1,
-     "lenient_hits": 1,
-     "top3_hits": 1,
+     "strict_hits": 2,
+     "lenient_hits": 3,
+     "top3_hits": 2,
      "quiet_week_alerts": 2
     },
     "votes": {
@@ -413,11 +413,12 @@
     }
    },
    "strict_hits": [
+    "7.0.1",
     "7.2.0"
    ],
    "top_alert_by_update": {
-    "7.0.0": "-",
-    "7.0.1": "-",
+    "7.0.0": "crashes",
+    "7.0.1": "crashes",
     "7.0.2": "-",
     "7.1.0": "-",
     "7.1.1": "-",
@@ -443,12 +444,6 @@
  "team_rule_near_misses": {
   "needs": "ratio >= 2.0, rise >= 0.02, count >= 10",
   "near_misses": {
-   "7.0.0 crashes (2026-08-11)": {
-    "complaint_share": 0.065,
-    "history": 0.037,
-    "ratio": 1.777,
-    "rise": 0.028
-   },
    "7.1.0 dev_trust (2026-09-22)": {
     "complaint_share": 0.071,
     "history": 0.045,
@@ -467,12 +462,6 @@
     "ratio": 1.657,
     "rise": 0.153
    }
-  },
-  "partial_first_week": {
-   "note": "history_mean() counts the 2-day bin of 14-15 Jul as a week",
-   "crash_share_14_jul_bin": 0.0607,
-   "7.0.0_crash_ratio_with_partial_week": 1.777,
-   "7.0.0_crash_ratio_without_it": 2.272
   }
  }
 }
