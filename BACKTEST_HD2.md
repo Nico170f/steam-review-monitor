@@ -1,6 +1,6 @@
 # Backtest and error analysis: Helldivers 2
 
-Casper, 4 Dec 2026. All results use the stand-in alert rule below: the team's alert rule was not on GitHub when this was written (main at 0003f48). Rerun when it is in.
+Casper, 4 Dec 2026. The main result is the team pipeline: Nicolai's weekly series (`weekly_topics.py`) with Viktor's alert rule (`alert_rule.py`), run with `backtest.py --rule team`. The stand-in rule I wrote while the team rule was not yet in is kept as a comparison; the error analysis below was done on it first, and its causes hold for the team rule (see "The team's alert rule").
 Numbers come from `backtest.py` and `error_analysis.py`. Outputs are in `outputs/hd2_backtest*.csv/json`,
 `outputs/hd2_error_cases.csv` and `outputs/hd2_error_analysis.json`. The backtest's own weekly series is
 `outputs/hd2_backtest_weekly.csv`; the team's series from `weekly_topics.py` is `outputs/hd2_weekly_topics.csv`.
@@ -14,7 +14,19 @@ Numbers come from `backtest.py` and `error_analysis.py`. Outputs are in `outputs
 - Baseline: the same rule on the weekly share of negative reviews.
 - A hit means the top alert in the week of the update is a headline topic.
 
-## Result
+## Main result: the team pipeline
+
+Viktor's rule: a topic alerts when its complaint share is at least 2 times its mean over the previous four weeks, at least 2 percentage points above it, and carried by at least 10 negative reviews. Topics that grew faster than negative reviews overall rank first, then by the rise.
+
+| Weighting | Top alert = headline topic | Top alert = any changed topic | Alerts in weeks with no update |
+|---|---|---|---|
+| none | 1 of 9 (7.2.0) | 1 | 0 |
+| votes | 2 of 9 (7.0.1, 7.2.0) | 3 | 5 |
+| playtime | 1 of 9 (7.2.0) | 1 | 2 |
+
+Unweighted, the team rule fires in only two weeks: the 20 Oct week and the week after it. It finds the anti-cheat change (anti_cheat, mods, cheaters as the top three) and nothing else, and it never fires in a quiet week. The baseline (negative share) fires in the same 20 Oct week. The 7.0.1 hit with vote weighting is not real: in weeks that start on Tuesdays, 7.0.1 (Mon 17 Aug) shares a week with 7.0.0, so the crash wave 7.0.0 caused is credited to the hotfix that fixed it.
+
+## The stand-in rule on our own series
 
 | | Updates | Top alert = headline topic | Top alert = any changed topic | Baseline fired |
 |---|---|---|---|---|
@@ -83,9 +95,25 @@ These variants were chosen after seeing the misses. They show what limits the ru
 
 Dropping the lift bar catches the 7.2.3 reaction (mods in the top three, dev_trust first) and puts crashes first after 7.0.0, with content (a headline topic) in the top three. It costs twice as many quiet-week alerts. Strict hits stay at 1 because dev_trust tops most weeks after 20 Oct.
 
+## The team's alert rule
+
+The team rule misses the same updates as the stand-in, for the same reasons. Unweighted, three near misses show where:
+
+| Update | Topic | Share vs 4-week mean | Ratio (needs 2.0) | Rise |
+|---|---|---|---|---|
+| 7.0.0 | crashes | 6.5% vs 3.7% | 1.78 | +2.8 pp |
+| 7.1.0 | dev_trust | 7.1% vs 4.5% | 1.57 | +2.6 pp |
+| 7.2.3 | mods | 30.3% vs 18.5% | 1.63 | +11.7 pp |
+| 7.2.3 | dev_trust | 38.7% vs 23.3% | 1.66 | +15.3 pp |
+
+- **7.0.0 is missed partly because of a bug.** The rule's history counts the 2-day bin of 14–15 Jul as a full week. Its crash share is 6.1%, which lifts the mean before 7.0.0 from 2.9% to 3.7%. Without that bin the ratio is 2.27 and crashes would alert. That would be a lenient hit (the notes list crash fixes). Reported to Viktor; not fixed here.
+- **7.2.3 is "rule blind after the wave" again.** mods rose by 11.7 points on the day of the mods-ban blog, but a ratio of 2 cannot be reached from a base of 18%. A rise-only test (it already asks for 2 points) would catch it.
+- **The quiet weeks are clean unweighted.** The 2× ratio and the 2-point minimum remove the small alerts the stand-in raised (enemies_difficulty on 7 Sep, mods on 12 Oct). With vote weighting the team rule still fires on 15 Sep (monetisation, warbond release), 29 Sep (anti_cheat and mods) and 13 Oct (mods and cheaters). The last two are the edited-review leak: reviews dated by creation carry text written after 20 Oct.
+- The committed `outputs/hd2_alerts.csv` has a `score` column that the current `alert_rule.py` does not write. It is from an earlier version and should be regenerated. The backtest calls `alert_rule.alerts()` directly, so it is not affected.
+
 ## On the team's weekly series
 
-`backtest.py --series team` runs the same rule on Nicolai's series from `weekly_topics.py`. That series differs in four ways. Its weeks start on 20 Oct, a Tuesday. Topic shares count only negative reviews. Reviews are dated by creation. The weightings are votes and playtime. The vote weight is the same in both series (1 + ln(1 + helpful votes)).
+`backtest.py --series team` runs the stand-in rule on Nicolai's series from `weekly_topics.py`. That series differs in four ways. Its weeks start on 20 Oct, a Tuesday. Topic shares count only negative reviews. Reviews are dated by creation. The weightings are votes and playtime. The vote weight is the same in both series (1 + ln(1 + helpful votes)).
 
 | | Own series | Team series |
 |---|---|---|

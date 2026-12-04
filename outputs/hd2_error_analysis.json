@@ -262,7 +262,51 @@
   }
  },
  "own_vs_team_series": {
-  "own series (Monday weeks, all labelled reviews, dated by last edit)": {
+  "stand-in rule, own series (Monday weeks, all labelled reviews, dated by last edit)": {
+   "by_weighting": {
+    "lam=0": {
+     "strict_hits": 1,
+     "lenient_hits": 1,
+     "top3_hits": 1,
+     "quiet_week_alerts": 4
+    },
+    "lam=0.25": {
+     "strict_hits": 1,
+     "lenient_hits": 1,
+     "top3_hits": 1,
+     "quiet_week_alerts": 4
+    },
+    "lam=0.5": {
+     "strict_hits": 1,
+     "lenient_hits": 1,
+     "top3_hits": 1,
+     "quiet_week_alerts": 4
+    },
+    "lam=0.75": {
+     "strict_hits": 1,
+     "lenient_hits": 1,
+     "top3_hits": 1,
+     "quiet_week_alerts": 4
+    },
+    "lam=1": {
+     "strict_hits": 1,
+     "lenient_hits": 1,
+     "top3_hits": 1,
+     "quiet_week_alerts": 4
+    },
+    "none": {
+     "strict_hits": 1,
+     "lenient_hits": 1,
+     "top3_hits": 1,
+     "quiet_week_alerts": 3
+    },
+    "votes": {
+     "strict_hits": 1,
+     "lenient_hits": 1,
+     "top3_hits": 1,
+     "quiet_week_alerts": 4
+    }
+   },
    "strict_hits": [
     "7.2.0"
    ],
@@ -294,7 +338,27 @@
     "2026-11-02": "content"
    }
   },
-  "team series (weeks from 20 Oct, negative reviews only, dated by creation)": {
+  "stand-in rule, team series (weeks from 20 Oct, negative reviews only, dated by creation)": {
+   "by_weighting": {
+    "none": {
+     "strict_hits": 2,
+     "lenient_hits": 3,
+     "top3_hits": 2,
+     "quiet_week_alerts": 7
+    },
+    "playtime": {
+     "strict_hits": 2,
+     "lenient_hits": 3,
+     "top3_hits": 2,
+     "quiet_week_alerts": 10
+    },
+    "votes": {
+     "strict_hits": 2,
+     "lenient_hits": 3,
+     "top3_hits": 2,
+     "quiet_week_alerts": 11
+    }
+   },
    "strict_hits": [
     "7.0.1",
     "7.2.0"
@@ -326,6 +390,89 @@
     "2026-09-29": "anti_cheat;mods",
     "2026-10-13": "cheaters;monetisation;mods"
    }
+  },
+  "team rule (alert_rule.py), team series": {
+   "by_weighting": {
+    "none": {
+     "strict_hits": 1,
+     "lenient_hits": 1,
+     "top3_hits": 1,
+     "quiet_week_alerts": 0
+    },
+    "playtime": {
+     "strict_hits": 1,
+     "lenient_hits": 1,
+     "top3_hits": 1,
+     "quiet_week_alerts": 2
+    },
+    "votes": {
+     "strict_hits": 2,
+     "lenient_hits": 3,
+     "top3_hits": 2,
+     "quiet_week_alerts": 5
+    }
+   },
+   "strict_hits": [
+    "7.2.0"
+   ],
+   "top_alert_by_update": {
+    "7.0.0": "-",
+    "7.0.1": "-",
+    "7.0.2": "-",
+    "7.1.0": "-",
+    "7.1.1": "-",
+    "7.2.0": "anti_cheat",
+    "7.2.1": "anti_cheat",
+    "7.2.2": "anti_cheat",
+    "7.2.3": "-"
+   },
+   "update_week_by_version": {
+    "7.0.0": "2026-08-11",
+    "7.0.1": "2026-08-11",
+    "7.0.2": "2026-08-25",
+    "7.1.0": "2026-09-22",
+    "7.1.1": "2026-09-22",
+    "7.2.0": "2026-10-20",
+    "7.2.1": "2026-10-20",
+    "7.2.2": "2026-10-27",
+    "7.2.3": "2026-11-10"
+   },
+   "quiet_week_alerts": {}
+  }
+ },
+ "team_rule_near_misses": {
+  "needs": "ratio >= 2.0, rise >= 0.02, count >= 10",
+  "near_misses": {
+   "7.0.0 crashes (2026-08-11)": {
+    "complaint_share": 0.065,
+    "history": 0.037,
+    "ratio": 1.777,
+    "rise": 0.028
+   },
+   "7.1.0 dev_trust (2026-09-22)": {
+    "complaint_share": 0.071,
+    "history": 0.045,
+    "ratio": 1.569,
+    "rise": 0.026
+   },
+   "7.2.3 mods (2026-11-10)": {
+    "complaint_share": 0.303,
+    "history": 0.185,
+    "ratio": 1.632,
+    "rise": 0.117
+   },
+   "7.2.3 dev_trust (2026-11-10)": {
+    "complaint_share": 0.387,
+    "history": 0.233,
+    "ratio": 1.657,
+    "rise": 0.153
+   }
+  },
+  "partial_first_week": {
+   "note": "history_mean() counts the 2-day bin of 14-15 Jul as a week",
+   "crash_share_14_jul_bin": 0.0607,
+   "7.0.0_crash_ratio_with_partial_week": 1.777,
+   "7.0.0_crash_ratio_without_it": 2.272
   }
  }
 }

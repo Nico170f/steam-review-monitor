@@ -3,6 +3,8 @@
     .venv/bin/python backtest.py                    reviews dated by their last edit (default)
     .venv/bin/python backtest.py --date created     reviews dated by when they were first posted
     .venv/bin/python backtest.py --series team      on the team's weekly series from weekly_topics.py
+    .venv/bin/python backtest.py --rule team        the team's alert rule (alert_rule.py) on the team
+                                                    series: the pipeline the dashboard shows
 
 Primary outcome (fixed in the proposal): for how many updates does the top alert in the week of
 the update match a topic the update changed? Also: how many alerts fire in weeks with no update.
@@ -30,6 +32,10 @@ weeks are 7-day bins starting on 20 Oct (Tuesdays), topic shares count only nega
 (complaint_share), reviews are dated by creation, and the weightings are none, votes and playtime.
 Its weighted rows have no effective sample size, so z uses the labelled review count for every
 weighting (slightly too large for weighted rows). The 2-day bin starting 14 Jul is dropped.
+
+--rule team ranks topics with alert_rule.alerts() (Viktor) instead of the stand-in rule. It
+needs the team series, so it implies --series team, and writes outputs ending in _team_rule. The
+negative-share baseline still uses the stand-in rule, so it is the same as with --series team.
 
 Weeks in our own series run Monday to Sunday (UTC), 20 Jul to 15 Nov: 17 full weeks. Only English and Simplified
 Chinese reviews have keyword topics, so shares are over those reviews.
@@ -168,6 +174,15 @@ def standin_alerts(series, min_lift=MIN_LIFT, rank_by="lift"):
     return a, baseline
 
 
+def team_rule_alerts(all_weeks):
+    """Alerts from alert_rule.py on the team series, in the shape standin_alerts() returns."""
+    import alert_rule
+    a = alert_rule.alerts(pd.read_csv(OUT / "hd2_weekly_topics.csv"))
+    a = a.rename(columns={"week": "week_number", "week_start": "week", "complaint_share": "share",
+                          "history_share": "prior", "ratio": "lift", "negative_with_topic": "count"})
+    return a[a["week"].isin(all_weeks)]
+
+
 def backtest(alerts, baseline, all_weeks):
     updates = pd.read_csv("data/helldivers2_updates.csv", dtype={"version": str})
     coded = pd.read_csv("data/helldivers2_patch_topics.csv", dtype={"version": str})
@@ -240,10 +255,13 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--date", choices=["updated", "created"], default="updated")
     p.add_argument("--series", choices=["own", "team"], default="own")
+    p.add_argument("--rule", choices=["standin", "team"], default="standin")
     a = p.parse_args()
     global WEEK_ANCHOR
+    if a.rule == "team":
+        a.series = "team"
     if a.series == "team":
-        sfx, WEEK_ANCHOR = "_team", "2026-10-20"
+        sfx, WEEK_ANCHOR = ("_team_rule" if a.rule == "team" else "_team"), "2026-10-20"
         series = team_series()
     else:
         sfx = "" if a.date == "updated" else "_created"
@@ -252,6 +270,8 @@ def main():
         series = weekly(d)
     all_weeks = sorted(series["week"].unique())
     alerts, baseline = standin_alerts(series)
+    if a.rule == "team":
+        alerts = team_rule_alerts(all_weeks)
     bt = backtest(alerts, baseline, all_weeks)
     quiet = quiet_alerts(alerts, baseline, all_weeks)
     OUT.mkdir(exist_ok=True)

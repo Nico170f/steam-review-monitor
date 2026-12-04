@@ -6,6 +6,7 @@ alerts fired in weeks with no update. Run backtest.py first.
 Reads  outputs/hd2_backtest.csv, hd2_backtest_alerts.csv, hd2_quiet_alerts.csv, hd2_backtest_weekly.csv
        outputs/hd2_backtest_created.json        the same backtest with reviews dated by creation
        outputs/hd2_backtest_team*.csv/json     the backtest on the team's weekly series (--series team)
+       outputs/hd2_backtest_team_rule*.csv/json  the team's alert rule on the team series (--rule team)
        outputs/hd2_label_eval_topics.csv        keyword precision and recall per topic
        data/helldivers2_patch_topics.csv
 Writes outputs/hd2_error_cases.csv             one row per case, with the cause and the evidence
@@ -204,17 +205,45 @@ def dating():
 def team_comparison():
     """Our series against the team's (weekly_topics.py), same stand-in rule, unweighted."""
     out = {}
-    for name, sfx in (("own series (Monday weeks, all labelled reviews, dated by last edit)", ""),
-                      ("team series (weeks from 20 Oct, negative reviews only, dated by creation)", "_team")):
+    for name, sfx in (("stand-in rule, own series (Monday weeks, all labelled reviews, dated by last edit)", ""),
+                      ("stand-in rule, team series (weeks from 20 Oct, negative reviews only, dated by creation)", "_team"),
+                      ("team rule (alert_rule.py), team series", "_team_rule")):
         b = pd.read_csv(OUT / f"hd2_backtest{sfx}.csv", dtype={"version": str})
         b = b[(b["weighting"] == "none") & (b["lag"] == 0)]
         q = pd.read_csv(OUT / f"hd2_quiet_alerts{sfx}.csv")
         q = q[(q["weighting"] == "none") & (q["alerts"] > 0)]
-        out[name] = {"strict_hits": sorted(b.loc[b["strict_hit"], "version"]),
+        j = json.loads((OUT / f"hd2_backtest{sfx}.json").read_text())
+        out[name] = {"by_weighting": {w: {"strict_hits": v["lag0"]["all"]["strict_hits"], "lenient_hits": v["lag0"]["all"]["lenient_hits"],
+                                          "top3_hits": v["lag0"]["all"]["top3_hits"], "quiet_week_alerts": v["quiet_weeks"]["alerts"]}
+                                      for w, v in j.items()},
+                     "strict_hits": sorted(b.loc[b["strict_hit"], "version"]),
                      "top_alert_by_update": dict(zip(b["version"], b["top_alert"].fillna("-"))),
                      "update_week_by_version": dict(zip(b["version"], b["week"])),
                      "quiet_week_alerts": dict(zip(q["week"], q["topics"]))}
     return out
+
+
+def team_rule_notes():
+    """Why the team rule stays silent where the stand-in fires (unweighted), from its own numbers."""
+    import alert_rule
+    w = pd.read_csv(OUT / "hd2_weekly_topics.csv")
+    w = w[w["weighting"] == "none"].sort_values(["topic", "week"]).copy()
+    w["history"] = w.groupby("topic")["complaint_share"].transform(alert_rule.history_mean)
+    w["ratio"] = w["complaint_share"] / w["history"]
+    w["rise"] = w["complaint_share"] - w["history"]
+    pick = {("2026-08-11", "crashes"): "7.0.0", ("2026-09-22", "dev_trust"): "7.1.0",
+            ("2026-11-10", "mods"): "7.2.3", ("2026-11-10", "dev_trust"): "7.2.3"}
+    rows = {f"{v} {t} ({wk})": {k: round(float(x), 3) for k, x in
+                                w[(w["week_start"] == wk) & (w["topic"] == t)][["complaint_share", "history", "ratio", "rise"]].iloc[0].items()}
+            for (wk, t), v in pick.items()}
+    c = w[w["topic"] == "crashes"].set_index("week_start")["complaint_share"]
+    full = c[["2026-07-21", "2026-07-28", "2026-08-04"]].mean()
+    return {"needs": f"ratio >= {alert_rule.RATIO}, rise >= {alert_rule.MIN_RISE}, count >= {alert_rule.MIN_COUNT}",
+            "near_misses": rows,
+            "partial_first_week": {"note": "history_mean() counts the 2-day bin of 14-15 Jul as a week",
+                                   "crash_share_14_jul_bin": round(float(c["2026-07-14"]), 4),
+                                   "7.0.0_crash_ratio_with_partial_week": rows["7.0.0 crashes (2026-08-11)"]["ratio"],
+                                   "7.0.0_crash_ratio_without_it": round(float(c["2026-08-11"] / full), 3)}}
 
 
 def main():
@@ -233,6 +262,7 @@ def main():
         "hypotheses": {"H1": h1, "H2": h2, "H3": h3},
         "rule_sensitivity_post_hoc": sensitivity(series, all_weeks),
         "own_vs_team_series": team_comparison(),
+        "team_rule_near_misses": team_rule_notes(),
     }
     (OUT / "hd2_error_analysis.json").write_text(json.dumps(res, indent=1, ensure_ascii=False, default=str))
     pd.set_option("display.width", 250)

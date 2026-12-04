@@ -123,7 +123,8 @@ python3 collect_steam.py news --appid 553850 --count 60 --out data/helldivers2_n
 ```bash
 .venv/bin/python backtest.py                  # reviews dated by their last edit
 .venv/bin/python backtest.py --date created   # dated by when they were first posted
-.venv/bin/python backtest.py --series team    # on the team series from weekly_topics.py (run that first)
+.venv/bin/python backtest.py --series team    # stand-in rule on the team series from weekly_topics.py
+.venv/bin/python backtest.py --rule team      # the team pipeline: alert_rule.py on that series (main result)
 ```
 
 It builds the weekly topic shares (unweighted, vote-weighted, and votes plus reviewer expertise for λ from 0 to 1), runs a stand-in alert rule and the negative-share baseline, and checks the top alert in each update's week against the coded topics. Outputs: `outputs/hd2_backtest_weekly.csv`, `hd2_backtest_alerts.csv`, `hd2_backtest.csv`, `hd2_quiet_alerts.csv` (alerts in weeks with no version, with that week's announcements) and `hd2_backtest.json`. The docstring in `backtest.py` gives the rule and the hit definitions.
