@@ -105,7 +105,7 @@ Foundation,-2,2016-11-13,vr,none,0,0.0,0.0
 Foundation,-2,2016-11-13,vr,votes,0,0.0,0.0
 Foundation,-2,2016-11-13,vr,playtime,0,0.0,0.0
 Foundation,-2,2016-11-13,grind,none,12,0.0494,0.0902
-Foundation,-2,2016-11-13,grind,votes,12,0.0668,0.0991
+Foundation,-2,2016-11-13,grind,votes,12,0.0668,0.0992
 Foundation,-2,2016-11-13,grind,playtime,12,0.0543,0.1113
 Foundation,-2,2016-11-13,content_depth,none,32,0.1317,0.2406
 Foundation,-2,2016-11-13,content_depth,votes,32,0.1679,0.2494
@@ -261,7 +261,7 @@ Foundation,2,2016-12-11,save_progress,none,1,0.0072,0.0278
 Foundation,2,2016-12-11,save_progress,votes,1,0.0077,0.0275
 Foundation,2,2016-12-11,save_progress,playtime,1,0.0088,0.0387
 Foundation,2,2016-12-11,bugs,none,2,0.0144,0.0556
-Foundation,2,2016-12-11,bugs,votes,2,0.01,0.0356
+Foundation,2,2016-12-11,bugs,votes,2,0.01,0.0355
 Foundation,2,2016-12-11,bugs,playtime,2,0.0166,0.0726
 Foundation,2,2016-12-11,multiplayer,none,1,0.0072,0.0278
 Foundation,2,2016-12-11,multiplayer,votes,1,0.0099,0.0351
@@ -423,7 +423,7 @@ Foundation,6,2017-01-08,performance,none,1,0.0086,0.0294
 Foundation,6,2017-01-08,performance,votes,1,0.0135,0.0371
 Foundation,6,2017-01-08,performance,playtime,1,0.012,0.0506
 Foundation,6,2017-01-08,crashes,none,1,0.0086,0.0294
-Foundation,6,2017-01-08,crashes,votes,1,0.0117,0.032
+Foundation,6,2017-01-08,crashes,votes,1,0.0116,0.032
 Foundation,6,2017-01-08,crashes,playtime,1,0.0101,0.0428
 Foundation,6,2017-01-08,save_progress,none,0,0.0,0.0
 Foundation,6,2017-01-08,save_progress,votes,0,0.0,0.0
@@ -528,7 +528,7 @@ Atlas Rises,-4,2017-07-14,grind,none,1,0.0112,0.027
 Atlas Rises,-4,2017-07-14,grind,votes,1,0.0045,0.0101
 Atlas Rises,-4,2017-07-14,grind,playtime,1,0.0141,0.04
 Atlas Rises,-4,2017-07-14,content_depth,none,4,0.0449,0.1081
-Atlas Rises,-4,2017-07-14,content_depth,votes,4,0.0525,0.1187
+Atlas Rises,-4,2017-07-14,content_depth,votes,4,0.0524,0.1187
 Atlas Rises,-4,2017-07-14,content_depth,playtime,4,0.0432,0.1223
 Atlas Rises,-4,2017-07-14,combat,none,0,0.0,0.0
 Atlas Rises,-4,2017-07-14,combat,votes,0,0.0,0.0
@@ -582,7 +582,7 @@ Atlas Rises,-3,2017-07-21,localisation,none,0,0.0,0.0
 Atlas Rises,-3,2017-07-21,localisation,votes,0,0.0,0.0
 Atlas Rises,-3,2017-07-21,localisation,playtime,0,0.0,0.0
 Atlas Rises,-3,2017-07-21,price_value,none,4,0.0556,0.1667
-Atlas Rises,-3,2017-07-21,price_value,votes,4,0.0809,0.2157
+Atlas Rises,-3,2017-07-21,price_value,votes,4,0.081,0.2158
 Atlas Rises,-3,2017-07-21,price_value,playtime,4,0.0399,0.1455
 Atlas Rises,-3,2017-07-21,trust_hype,none,2,0.0278,0.0833
 Atlas Rises,-3,2017-07-21,trust_hype,votes,2,0.0201,0.0535
@@ -708,7 +708,7 @@ Atlas Rises,0,2017-08-11,localisation,none,0,0.0,0.0
 Atlas Rises,0,2017-08-11,localisation,votes,0,0.0,0.0
 Atlas Rises,0,2017-08-11,localisation,playtime,0,0.0,0.0
 Atlas Rises,0,2017-08-11,price_value,none,25,0.0104,0.0992
-Atlas Rises,0,2017-08-11,price_value,votes,25,0.0132,0.1207
+Atlas Rises,0,2017-08-11,price_value,votes,25,0.0132,0.1208
 Atlas Rises,0,2017-08-11,price_value,playtime,25,0.0071,0.0962
 Atlas Rises,0,2017-08-11,trust_hype,none,27,0.0113,0.1071
 Atlas Rises,0,2017-08-11,trust_hype,votes,27,0.0122,0.1115
@@ -750,7 +750,7 @@ Atlas Rises,1,2017-08-18,localisation,none,1,0.0017,0.0149
 Atlas Rises,1,2017-08-18,localisation,votes,1,0.0014,0.0121
 Atlas Rises,1,2017-08-18,localisation,playtime,1,0.0006,0.0068
 Atlas Rises,1,2017-08-18,price_value,none,8,0.0135,0.1194
-Atlas Rises,1,2017-08-18,price_value,votes,8,0.0118,0.1058
+Atlas Rises,1,2017-08-18,price_value,votes,8,0.0118,0.1059
 Atlas Rises,1,2017-08-18,price_value,playtime,8,0.0122,0.1339
 Atlas Rises,1,2017-08-18,trust_hype,none,6,0.0101,0.0896
 Atlas Rises,1,2017-08-18,trust_hype,votes,6,0.011,0.0989
@@ -765,10 +765,10 @@ Atlas Rises,2,2017-08-25,save_progress,none,0,0.0,0.0
 Atlas Rises,2,2017-08-25,save_progress,votes,0,0.0,0.0
 Atlas Rises,2,2017-08-25,save_progress,playtime,0,0.0,0.0
 Atlas Rises,2,2017-08-25,bugs,none,2,0.0068,0.0588
-Atlas Rises,2,2017-08-25,bugs,votes,2,0.0082,0.0739
+Atlas Rises,2,2017-08-25,bugs,votes,2,0.0082,0.0738
 Atlas Rises,2,2017-08-25,bugs,playtime,2,0.0065,0.0698
 Atlas Rises,2,2017-08-25,multiplayer,none,2,0.0068,0.0588
-Atlas Rises,2,2017-08-25,multiplayer,votes,2,0.0055,0.0494
+Atlas Rises,2,2017-08-25,multiplayer,votes,2,0.0055,0.0493
 Atlas Rises,2,2017-08-25,multiplayer,playtime,2,0.0086,0.0927
 Atlas Rises,2,2017-08-25,controls_ui,none,0,0.0,0.0
 Atlas Rises,2,2017-08-25,controls_ui,votes,0,0.0,0.0
@@ -1065,10 +1065,10 @@ NEXT,-11,2018-05-08,multiplayer,none,1,0.0217,0.125
 NEXT,-11,2018-05-08,multiplayer,votes,1,0.0312,0.1506
 NEXT,-11,2018-05-08,multiplayer,playtime,1,0.017,0.1114
 NEXT,-11,2018-05-08,controls_ui,none,1,0.0217,0.125
-NEXT,-11,2018-05-08,controls_ui,votes,1,0.0325,0.1566
+NEXT,-11,2018-05-08,controls_ui,votes,1,0.0325,0.1567
 NEXT,-11,2018-05-08,controls_ui,playtime,1,0.0151,0.0992
 NEXT,-11,2018-05-08,vr,none,1,0.0217,0.125
-NEXT,-11,2018-05-08,vr,votes,1,0.0325,0.1566
+NEXT,-11,2018-05-08,vr,votes,1,0.0325,0.1567
 NEXT,-11,2018-05-08,vr,playtime,1,0.0151,0.0992
 NEXT,-11,2018-05-08,grind,none,0,0.0,0.0
 NEXT,-11,2018-05-08,grind,votes,0,0.0,0.0
@@ -1221,7 +1221,7 @@ NEXT,-7,2018-06-05,performance,none,1,0.0213,0.1429
 NEXT,-7,2018-06-05,performance,votes,1,0.0087,0.0573
 NEXT,-7,2018-06-05,performance,playtime,1,0.0173,0.1533
 NEXT,-7,2018-06-05,crashes,none,1,0.0213,0.1429
-NEXT,-7,2018-06-05,crashes,votes,1,0.0267,0.1765
+NEXT,-7,2018-06-05,crashes,votes,1,0.0267,0.1764
 NEXT,-7,2018-06-05,crashes,playtime,1,0.0152,0.1345
 NEXT,-7,2018-06-05,save_progress,none,0,0.0,0.0
 NEXT,-7,2018-06-05,save_progress,votes,0,0.0,0.0
@@ -1275,7 +1275,7 @@ NEXT,-6,2018-06-12,multiplayer,none,0,0.0,0.0
 NEXT,-6,2018-06-12,multiplayer,votes,0,0.0,0.0
 NEXT,-6,2018-06-12,multiplayer,playtime,0,0.0,0.0
 NEXT,-6,2018-06-12,controls_ui,none,1,0.0256,0.1429
-NEXT,-6,2018-06-12,controls_ui,votes,1,0.0163,0.0771
+NEXT,-6,2018-06-12,controls_ui,votes,1,0.0163,0.077
 NEXT,-6,2018-06-12,controls_ui,playtime,1,0.0209,0.1437
 NEXT,-6,2018-06-12,vr,none,0,0.0,0.0
 NEXT,-6,2018-06-12,vr,votes,0,0.0,0.0
@@ -1296,7 +1296,7 @@ NEXT,-6,2018-06-12,localisation,none,0,0.0,0.0
 NEXT,-6,2018-06-12,localisation,votes,0,0.0,0.0
 NEXT,-6,2018-06-12,localisation,playtime,0,0.0,0.0
 NEXT,-6,2018-06-12,price_value,none,1,0.0256,0.1429
-NEXT,-6,2018-06-12,price_value,votes,1,0.0583,0.2759
+NEXT,-6,2018-06-12,price_value,votes,1,0.0584,0.2759
 NEXT,-6,2018-06-12,price_value,playtime,1,0.0131,0.0898
 NEXT,-6,2018-06-12,trust_hype,none,2,0.0513,0.2857
 NEXT,-6,2018-06-12,trust_hype,votes,2,0.0432,0.2041
@@ -1323,7 +1323,7 @@ NEXT,-5,2018-06-19,vr,none,0,0.0,0.0
 NEXT,-5,2018-06-19,vr,votes,0,0.0,0.0
 NEXT,-5,2018-06-19,vr,playtime,0,0.0,0.0
 NEXT,-5,2018-06-19,grind,none,1,0.0093,0.0435
-NEXT,-5,2018-06-19,grind,votes,1,0.0081,0.0376
+NEXT,-5,2018-06-19,grind,votes,1,0.0081,0.0377
 NEXT,-5,2018-06-19,grind,playtime,1,0.0052,0.034
 NEXT,-5,2018-06-19,content_depth,none,7,0.0648,0.3043
 NEXT,-5,2018-06-19,content_depth,votes,7,0.077,0.3561
@@ -1395,7 +1395,7 @@ NEXT,-3,2018-07-03,save_progress,none,0,0.0,0.0
 NEXT,-3,2018-07-03,save_progress,votes,0,0.0,0.0
 NEXT,-3,2018-07-03,save_progress,playtime,0,0.0,0.0
 NEXT,-3,2018-07-03,bugs,none,2,0.022,0.2
-NEXT,-3,2018-07-03,bugs,votes,2,0.0418,0.3235
+NEXT,-3,2018-07-03,bugs,votes,2,0.0418,0.3236
 NEXT,-3,2018-07-03,bugs,playtime,2,0.0345,0.2958
 NEXT,-3,2018-07-03,multiplayer,none,0,0.0,0.0
 NEXT,-3,2018-07-03,multiplayer,votes,0,0.0,0.0
@@ -1464,7 +1464,7 @@ NEXT,-2,2018-07-10,localisation,none,0,0.0,0.0
 NEXT,-2,2018-07-10,localisation,votes,0,0.0,0.0
 NEXT,-2,2018-07-10,localisation,playtime,0,0.0,0.0
 NEXT,-2,2018-07-10,price_value,none,4,0.0482,0.2857
-NEXT,-2,2018-07-10,price_value,votes,4,0.064,0.3888
+NEXT,-2,2018-07-10,price_value,votes,4,0.064,0.3889
 NEXT,-2,2018-07-10,price_value,playtime,4,0.035,0.2344
 NEXT,-2,2018-07-10,trust_hype,none,1,0.012,0.0714
 NEXT,-2,2018-07-10,trust_hype,votes,1,0.0154,0.0933
@@ -1608,7 +1608,7 @@ NEXT,2,2018-08-07,bugs,none,116,0.0896,0.407
 NEXT,2,2018-08-07,bugs,votes,116,0.0964,0.4144
 NEXT,2,2018-08-07,bugs,playtime,116,0.0935,0.4632
 NEXT,2,2018-08-07,multiplayer,none,15,0.0116,0.0526
-NEXT,2,2018-08-07,multiplayer,votes,15,0.0147,0.0631
+NEXT,2,2018-08-07,multiplayer,votes,15,0.0147,0.0632
 NEXT,2,2018-08-07,multiplayer,playtime,15,0.0123,0.0611
 NEXT,2,2018-08-07,controls_ui,none,35,0.027,0.1228
 NEXT,2,2018-08-07,controls_ui,votes,35,0.0301,0.1293
@@ -1617,10 +1617,10 @@ NEXT,2,2018-08-07,vr,none,2,0.0015,0.007
 NEXT,2,2018-08-07,vr,votes,2,0.0018,0.0076
 NEXT,2,2018-08-07,vr,playtime,2,0.0014,0.0067
 NEXT,2,2018-08-07,grind,none,58,0.0448,0.2035
-NEXT,2,2018-08-07,grind,votes,58,0.0541,0.2328
+NEXT,2,2018-08-07,grind,votes,58,0.0541,0.2329
 NEXT,2,2018-08-07,grind,playtime,58,0.0446,0.2209
 NEXT,2,2018-08-07,content_depth,none,65,0.0502,0.2281
-NEXT,2,2018-08-07,content_depth,votes,65,0.0607,0.261
+NEXT,2,2018-08-07,content_depth,votes,65,0.0607,0.2611
 NEXT,2,2018-08-07,content_depth,playtime,65,0.0469,0.2321
 NEXT,2,2018-08-07,combat,none,11,0.0085,0.0386
 NEXT,2,2018-08-07,combat,votes,11,0.0083,0.0359
@@ -1743,7 +1743,7 @@ NEXT,5,2018-08-28,vr,none,0,0.0,0.0
 NEXT,5,2018-08-28,vr,votes,0,0.0,0.0
 NEXT,5,2018-08-28,vr,playtime,0,0.0,0.0
 NEXT,5,2018-08-28,grind,none,5,0.0187,0.0794
-NEXT,5,2018-08-28,grind,votes,5,0.0338,0.1433
+NEXT,5,2018-08-28,grind,votes,5,0.0338,0.1432
 NEXT,5,2018-08-28,grind,playtime,5,0.0188,0.082
 NEXT,5,2018-08-28,content_depth,none,13,0.0485,0.2063
 NEXT,5,2018-08-28,content_depth,votes,13,0.0674,0.2857
@@ -1779,7 +1779,7 @@ NEXT,6,2018-09-04,multiplayer,none,3,0.0178,0.0769
 NEXT,6,2018-09-04,multiplayer,votes,3,0.0314,0.139
 NEXT,6,2018-09-04,multiplayer,playtime,3,0.0178,0.0893
 NEXT,6,2018-09-04,controls_ui,none,3,0.0178,0.0769
-NEXT,6,2018-09-04,controls_ui,votes,3,0.0192,0.085
+NEXT,6,2018-09-04,controls_ui,votes,3,0.0192,0.0851
 NEXT,6,2018-09-04,controls_ui,playtime,3,0.0151,0.0756
 NEXT,6,2018-09-04,vr,none,0,0.0,0.0
 NEXT,6,2018-09-04,vr,votes,0,0.0,0.0
@@ -1830,7 +1830,7 @@ NEXT,7,2018-09-11,grind,none,5,0.0515,0.1923
 NEXT,7,2018-09-11,grind,votes,5,0.0459,0.1701
 NEXT,7,2018-09-11,grind,playtime,5,0.0465,0.1791
 NEXT,7,2018-09-11,content_depth,none,7,0.0722,0.2692
-NEXT,7,2018-09-11,content_depth,votes,7,0.0768,0.2846
+NEXT,7,2018-09-11,content_depth,votes,7,0.0768,0.2847
 NEXT,7,2018-09-11,content_depth,playtime,7,0.0648,0.2498
 NEXT,7,2018-09-11,combat,none,1,0.0103,0.0385
 NEXT,7,2018-09-11,combat,votes,1,0.0054,0.0201
@@ -1884,7 +1884,7 @@ NEXT,8,2018-09-18,localisation,none,0,0.0,0.0
 NEXT,8,2018-09-18,localisation,votes,0,0.0,0.0
 NEXT,8,2018-09-18,localisation,playtime,0,0.0,0.0
 NEXT,8,2018-09-18,price_value,none,1,0.0094,0.0323
-NEXT,8,2018-09-18,price_value,votes,1,0.0131,0.0429
+NEXT,8,2018-09-18,price_value,votes,1,0.0131,0.0428
 NEXT,8,2018-09-18,price_value,playtime,1,0.0133,0.051
 NEXT,8,2018-09-18,trust_hype,none,1,0.0094,0.0323
 NEXT,8,2018-09-18,trust_hype,votes,1,0.012,0.0392
@@ -1944,7 +1944,7 @@ NEXT,10,2018-10-02,bugs,none,6,0.0625,0.3529
 NEXT,10,2018-10-02,bugs,votes,6,0.0816,0.4001
 NEXT,10,2018-10-02,bugs,playtime,6,0.069,0.4489
 NEXT,10,2018-10-02,multiplayer,none,3,0.0312,0.1765
-NEXT,10,2018-10-02,multiplayer,votes,3,0.0567,0.2777
+NEXT,10,2018-10-02,multiplayer,votes,3,0.0567,0.2778
 NEXT,10,2018-10-02,multiplayer,playtime,3,0.0364,0.2371
 NEXT,10,2018-10-02,controls_ui,none,4,0.0417,0.2353
 NEXT,10,2018-10-02,controls_ui,votes,4,0.0514,0.2518
@@ -1953,7 +1953,7 @@ NEXT,10,2018-10-02,vr,none,0,0.0,0.0
 NEXT,10,2018-10-02,vr,votes,0,0.0,0.0
 NEXT,10,2018-10-02,vr,playtime,0,0.0,0.0
 NEXT,10,2018-10-02,grind,none,2,0.0208,0.1176
-NEXT,10,2018-10-02,grind,votes,2,0.0304,0.149
+NEXT,10,2018-10-02,grind,votes,2,0.0304,0.1491
 NEXT,10,2018-10-02,grind,playtime,2,0.0255,0.1657
 NEXT,10,2018-10-02,content_depth,none,6,0.0625,0.3529
 NEXT,10,2018-10-02,content_depth,votes,6,0.0834,0.4088
@@ -1983,7 +1983,7 @@ NEXT,11,2018-10-09,save_progress,none,0,0.0,0.0
 NEXT,11,2018-10-09,save_progress,votes,0,0.0,0.0
 NEXT,11,2018-10-09,save_progress,playtime,0,0.0,0.0
 NEXT,11,2018-10-09,bugs,none,5,0.061,0.2632
-NEXT,11,2018-10-09,bugs,votes,5,0.1009,0.3568
+NEXT,11,2018-10-09,bugs,votes,5,0.101,0.3568
 NEXT,11,2018-10-09,bugs,playtime,5,0.0643,0.3419
 NEXT,11,2018-10-09,multiplayer,none,0,0.0,0.0
 NEXT,11,2018-10-09,multiplayer,votes,0,0.0,0.0
@@ -2079,7 +2079,7 @@ Beyond,-3,2019-07-25,vr,none,1,0.0123,0.0667
 Beyond,-3,2019-07-25,vr,votes,1,0.01,0.0551
 Beyond,-3,2019-07-25,vr,playtime,1,0.0131,0.0843
 Beyond,-3,2019-07-25,grind,none,3,0.037,0.2
-Beyond,-3,2019-07-25,grind,votes,3,0.0381,0.2104
+Beyond,-3,2019-07-25,grind,votes,3,0.0381,0.2103
 Beyond,-3,2019-07-25,grind,playtime,3,0.0283,0.1826
 Beyond,-3,2019-07-25,content_depth,none,3,0.037,0.2
 Beyond,-3,2019-07-25,content_depth,votes,3,0.0364,0.201
@@ -2106,7 +2106,7 @@ Beyond,-2,2019-08-01,crashes,none,3,0.0275,0.12
 Beyond,-2,2019-08-01,crashes,votes,3,0.0341,0.1574
 Beyond,-2,2019-08-01,crashes,playtime,3,0.0182,0.1062
 Beyond,-2,2019-08-01,save_progress,none,3,0.0275,0.12
-Beyond,-2,2019-08-01,save_progress,votes,3,0.0238,0.1099
+Beyond,-2,2019-08-01,save_progress,votes,3,0.0238,0.1098
 Beyond,-2,2019-08-01,save_progress,playtime,3,0.0195,0.1134
 Beyond,-2,2019-08-01,bugs,none,5,0.0459,0.2
 Beyond,-2,2019-08-01,bugs,votes,5,0.0481,0.2218
@@ -2340,7 +2340,7 @@ Beyond,3,2019-09-05,combat,none,3,0.0146,0.0714
 Beyond,3,2019-09-05,combat,votes,3,0.0347,0.1525
 Beyond,3,2019-09-05,combat,playtime,3,0.0152,0.0777
 Beyond,3,2019-09-05,survival_onboarding,none,4,0.0194,0.0952
-Beyond,3,2019-09-05,survival_onboarding,votes,4,0.0241,0.1058
+Beyond,3,2019-09-05,survival_onboarding,votes,4,0.0241,0.1059
 Beyond,3,2019-09-05,survival_onboarding,playtime,4,0.0188,0.0963
 Beyond,3,2019-09-05,localisation,none,0,0.0,0.0
 Beyond,3,2019-09-05,localisation,votes,0,0.0,0.0
@@ -2349,10 +2349,10 @@ Beyond,3,2019-09-05,price_value,none,3,0.0146,0.0714
 Beyond,3,2019-09-05,price_value,votes,3,0.0344,0.1512
 Beyond,3,2019-09-05,price_value,playtime,3,0.0128,0.0655
 Beyond,3,2019-09-05,trust_hype,none,5,0.0243,0.119
-Beyond,3,2019-09-05,trust_hype,votes,5,0.0516,0.227
+Beyond,3,2019-09-05,trust_hype,votes,5,0.0516,0.2271
 Beyond,3,2019-09-05,trust_hype,playtime,5,0.0232,0.1187
 Beyond,4,2019-09-12,performance,none,3,0.0191,0.0682
-Beyond,4,2019-09-12,performance,votes,3,0.0193,0.067
+Beyond,4,2019-09-12,performance,votes,3,0.0193,0.0669
 Beyond,4,2019-09-12,performance,playtime,3,0.0184,0.0751
 Beyond,4,2019-09-12,crashes,none,9,0.0573,0.2045
 Beyond,4,2019-09-12,crashes,votes,9,0.0477,0.1656
@@ -2484,7 +2484,7 @@ Beyond,7,2019-10-03,crashes,none,2,0.0165,0.0645
 Beyond,7,2019-10-03,crashes,votes,2,0.0271,0.0951
 Beyond,7,2019-10-03,crashes,playtime,2,0.017,0.0753
 Beyond,7,2019-10-03,save_progress,none,1,0.0083,0.0323
-Beyond,7,2019-10-03,save_progress,votes,1,0.0073,0.0257
+Beyond,7,2019-10-03,save_progress,votes,1,0.0073,0.0256
 Beyond,7,2019-10-03,save_progress,playtime,1,0.0081,0.036
 Beyond,7,2019-10-03,bugs,none,5,0.0413,0.1613
 Beyond,7,2019-10-03,bugs,votes,5,0.0353,0.1239
@@ -2514,7 +2514,7 @@ Beyond,7,2019-10-03,localisation,none,0,0.0,0.0
 Beyond,7,2019-10-03,localisation,votes,0,0.0,0.0
 Beyond,7,2019-10-03,localisation,playtime,0,0.0,0.0
 Beyond,7,2019-10-03,price_value,none,2,0.0165,0.0645
-Beyond,7,2019-10-03,price_value,votes,2,0.0224,0.0785
+Beyond,7,2019-10-03,price_value,votes,2,0.0224,0.0784
 Beyond,7,2019-10-03,price_value,playtime,2,0.0119,0.0526
 Beyond,7,2019-10-03,trust_hype,none,2,0.0165,0.0645
 Beyond,7,2019-10-03,trust_hype,votes,2,0.02,0.0703
@@ -2541,7 +2541,7 @@ Expeditions,-4,2021-03-03,vr,none,1,0.0026,0.0357
 Expeditions,-4,2021-03-03,vr,votes,1,0.0041,0.0443
 Expeditions,-4,2021-03-03,vr,playtime,1,0.0011,0.0174
 Expeditions,-4,2021-03-03,grind,none,3,0.0077,0.1071
-Expeditions,-4,2021-03-03,grind,votes,3,0.0072,0.078
+Expeditions,-4,2021-03-03,grind,votes,3,0.0072,0.0779
 Expeditions,-4,2021-03-03,grind,playtime,3,0.0088,0.1387
 Expeditions,-4,2021-03-03,content_depth,none,7,0.0179,0.25
 Expeditions,-4,2021-03-03,content_depth,votes,7,0.0305,0.3294
@@ -2661,7 +2661,7 @@ Expeditions,-1,2021-03-24,multiplayer,none,5,0.0136,0.1111
 Expeditions,-1,2021-03-24,multiplayer,votes,5,0.0167,0.0963
 Expeditions,-1,2021-03-24,multiplayer,playtime,5,0.0144,0.1464
 Expeditions,-1,2021-03-24,controls_ui,none,5,0.0136,0.1111
-Expeditions,-1,2021-03-24,controls_ui,votes,5,0.0183,0.1056
+Expeditions,-1,2021-03-24,controls_ui,votes,5,0.0183,0.1055
 Expeditions,-1,2021-03-24,controls_ui,playtime,5,0.0151,0.1544
 Expeditions,-1,2021-03-24,vr,none,2,0.0054,0.0444
 Expeditions,-1,2021-03-24,vr,votes,2,0.0087,0.0504
@@ -2688,7 +2688,7 @@ Expeditions,-1,2021-03-24,trust_hype,none,2,0.0054,0.0444
 Expeditions,-1,2021-03-24,trust_hype,votes,2,0.0191,0.1105
 Expeditions,-1,2021-03-24,trust_hype,playtime,2,0.0047,0.0474
 Expeditions,0,2021-03-31,performance,none,9,0.0072,0.0682
-Expeditions,0,2021-03-31,performance,votes,9,0.0095,0.0716
+Expeditions,0,2021-03-31,performance,votes,9,0.0095,0.0715
 Expeditions,0,2021-03-31,performance,playtime,9,0.0047,0.0559
 Expeditions,0,2021-03-31,crashes,none,23,0.0185,0.1742
 Expeditions,0,2021-03-31,crashes,votes,23,0.0259,0.1944
@@ -2739,7 +2739,7 @@ Expeditions,1,2021-04-07,save_progress,none,2,0.003,0.0339
 Expeditions,1,2021-04-07,save_progress,votes,2,0.0023,0.0232
 Expeditions,1,2021-04-07,save_progress,playtime,2,0.0033,0.0431
 Expeditions,1,2021-04-07,bugs,none,16,0.024,0.2712
-Expeditions,1,2021-04-07,bugs,votes,16,0.0303,0.3033
+Expeditions,1,2021-04-07,bugs,votes,16,0.0303,0.3032
 Expeditions,1,2021-04-07,bugs,playtime,16,0.0197,0.2569
 Expeditions,1,2021-04-07,multiplayer,none,6,0.009,0.1017
 Expeditions,1,2021-04-07,multiplayer,votes,6,0.0119,0.1194
@@ -2781,7 +2781,7 @@ Expeditions,2,2021-04-14,save_progress,none,1,0.0021,0.0286
 Expeditions,2,2021-04-14,save_progress,votes,1,0.0016,0.0178
 Expeditions,2,2021-04-14,save_progress,playtime,1,0.0019,0.0288
 Expeditions,2,2021-04-14,bugs,none,12,0.0254,0.3429
-Expeditions,2,2021-04-14,bugs,votes,12,0.0315,0.3491
+Expeditions,2,2021-04-14,bugs,votes,12,0.0315,0.349
 Expeditions,2,2021-04-14,bugs,playtime,12,0.0238,0.3563
 Expeditions,2,2021-04-14,multiplayer,none,5,0.0106,0.1429
 Expeditions,2,2021-04-14,multiplayer,votes,5,0.0199,0.2211
@@ -2877,7 +2877,7 @@ Expeditions,4,2021-04-28,vr,none,1,0.0031,0.0333
 Expeditions,4,2021-04-28,vr,votes,1,0.0039,0.0359
 Expeditions,4,2021-04-28,vr,playtime,1,0.004,0.0486
 Expeditions,4,2021-04-28,grind,none,5,0.0155,0.1667
-Expeditions,4,2021-04-28,grind,votes,5,0.0221,0.2058
+Expeditions,4,2021-04-28,grind,votes,5,0.0221,0.2059
 Expeditions,4,2021-04-28,grind,playtime,5,0.0169,0.2051
 Expeditions,4,2021-04-28,content_depth,none,6,0.0186,0.2
 Expeditions,4,2021-04-28,content_depth,votes,6,0.0221,0.2056
@@ -2958,7 +2958,7 @@ Expeditions,6,2021-05-12,controls_ui,none,4,0.0122,0.1429
 Expeditions,6,2021-05-12,controls_ui,votes,4,0.0155,0.1912
 Expeditions,6,2021-05-12,controls_ui,playtime,4,0.0082,0.1068
 Expeditions,6,2021-05-12,vr,none,2,0.0061,0.0714
-Expeditions,6,2021-05-12,vr,votes,2,0.0058,0.0718
+Expeditions,6,2021-05-12,vr,votes,2,0.0058,0.0717
 Expeditions,6,2021-05-12,vr,playtime,2,0.0039,0.0508
 Expeditions,6,2021-05-12,grind,none,2,0.0061,0.0714
 Expeditions,6,2021-05-12,grind,votes,2,0.0082,0.101
@@ -2970,7 +2970,7 @@ Expeditions,6,2021-05-12,combat,none,0,0.0,0.0
 Expeditions,6,2021-05-12,combat,votes,0,0.0,0.0
 Expeditions,6,2021-05-12,combat,playtime,0,0.0,0.0
 Expeditions,6,2021-05-12,survival_onboarding,none,2,0.0061,0.0714
-Expeditions,6,2021-05-12,survival_onboarding,votes,2,0.0058,0.0718
+Expeditions,6,2021-05-12,survival_onboarding,votes,2,0.0058,0.0717
 Expeditions,6,2021-05-12,survival_onboarding,playtime,2,0.0034,0.044
 Expeditions,6,2021-05-12,localisation,none,0,0.0,0.0
 Expeditions,6,2021-05-12,localisation,votes,0,0.0,0.0
@@ -2985,7 +2985,7 @@ Expeditions,7,2021-05-19,performance,none,3,0.007,0.1
 Expeditions,7,2021-05-19,performance,votes,3,0.0077,0.1098
 Expeditions,7,2021-05-19,performance,playtime,3,0.0055,0.0863
 Expeditions,7,2021-05-19,crashes,none,5,0.0116,0.1667
-Expeditions,7,2021-05-19,crashes,votes,5,0.0124,0.1773
+Expeditions,7,2021-05-19,crashes,votes,5,0.0124,0.1772
 Expeditions,7,2021-05-19,crashes,playtime,5,0.013,0.2059
 Expeditions,7,2021-05-19,save_progress,none,0,0.0,0.0
 Expeditions,7,2021-05-19,save_progress,votes,0,0.0,0.0
