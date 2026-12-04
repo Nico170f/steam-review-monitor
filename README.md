@@ -17,7 +17,7 @@ We build weekly complaint topics from Steam reviews. The goal is to help a game 
 | `data/helldivers2_*.csv`, `data/raw/helldivers2_reviews_120d.jsonl.gz` | Helldivers 2 data from the proposal (16 Nov 2026) |
 | `data/helldivers2_updates.csv` | The nine Helldivers 2 versions in the window, major or patch, for the backtest |
 | `data/labels/` | Hand-label samples and labels for both games, and the labeling guide |
-| `outputs/` | Profiles (`*_profile.json`) and figures |
+| `outputs/` | Profiles (`*_profile.json`), topic labels, data quality, weekly series and figures |
 
 Update windows (UTC dates; the end date is exclusive):
 
@@ -91,6 +91,22 @@ Compare the hand labels with the keyword labels (works on a partly labeled file 
 ```
 
 It writes precision and recall per topic to `outputs/<game>_label_eval_topics.csv`, the totals per language, complaint detection against the negative-review baseline and labeler agreement to `outputs/<game>_label_eval.json`, and every false positive and false negative to `outputs/<game>_label_errors.csv`. Agreement compares the two labelers' original files; rows they disagreed on are settled in `data/labels/<prefix>_labels_adjudicated.csv`, which precision and recall use instead of the first labels (see the labeling guide).
+
+### Cleaning, weekly series and baseline
+
+Run these after `label_reviews.py` for each game (`--game hd2` or `--game nms`):
+
+```bash
+.venv/bin/python clean_reviews.py --game hd2
+.venv/bin/python weekly_topics.py --game hd2
+.venv/bin/python make_progress_figures.py
+```
+
+`clean_reviews.py` writes `outputs/<game>_data_quality.json`: how many reviews are duplicates, empty, under 20 characters, carry Steam formatting tags, were edited more than a day later, have no playtime, were free or refunded, or are in a language without keyword patterns. It also counts how many keyword topics would change if the text were cleaned first (`clean_text()` strips the formatting tags and can be imported).
+
+`weekly_topics.py` writes two tables. `outputs/<game>_weekly_baseline.csv` has one row per week: reviews, the negative share (the baseline), labelled reviews, and the updates and Steam posts in that week. `outputs/<game>_weekly_topics.csv` has one row per week, topic and weighting (`none`, `votes`, `playtime`), with the complaint share, the share of negative reviews and the count behind them. Weeks are 7-day bins counted from the key update, so week 0 starts on the update day. The script's docstring defines both shares and the weights. Helpful votes are counted on the day of the pull, not in the week of the review, so vote weighting can see votes from the future; playtime at review does not have that problem.
+
+`make_progress_figures.py` draws the baseline above the three fastest-growing complaint topics for Helldivers 2 and for the No Man's Sky NEXT window (`outputs/fig_weekly_topics_*.png`).
 
 `data/helldivers2_updates.csv` lists the nine Helldivers 2 versions in the window (7.0.0 to 7.2.3) for the backtest. Steam tags only the six patches as patch notes; the three major updates (7.0.0, 7.1.0 and 7.2.0 with the anti-cheat change) are untagged, so the list marks each as `major` or `patch`.
 
