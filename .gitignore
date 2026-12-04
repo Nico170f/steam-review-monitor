@@ -9,3 +9,6 @@ ZOOM_QA.md
 .venv/
 __pycache__/
 .DS_Store
+
+# Embedding cache (embed_reviews.py rebuilds it)
+cache/
