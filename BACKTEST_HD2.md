@@ -8,7 +8,11 @@ Numbers come from `backtest.py` and `error_analysis.py`. Outputs are in `outputs
 ## Set-up
 
 - Nine versions between 12 Aug and 11 Nov 2026: three major updates (7.0.0, 7.1.0, 7.2.0) and six patches.
-- Ground truth: for each version, the topics its patch notes changed, coded from the full text before any alert was computed (`data/helldivers2_patch_topics.csv`). A "headline" topic is in the post's intro or highlights, or in the same-day anti-cheat announcement. A "listed" topic appears only in the body. Checked by Casper on 4 Dec, after the results were seen: all 33 quotes were found in the notes or the anti-cheat post, no missing changes, and the six judgement calls (7.1.0 headline topics; 7.2.0 mods, cheaters and monetisation as headline; 7.0.0 performance, 7.1.0 connection and content as listed) were kept. No row changed. Viktor checks it independently.
+- Ground truth: for each version, the topics its patch notes changed, coded from the full text before any alert was computed (`data/helldivers2_patch_topics.csv`). 34 rows: 32 in the first draft, 2 added after the check (below).
+  - Headline: a topic named in the post's intro or highlights. A post with neither (7.0.1, 7.0.2, 7.1.0, 7.2.2) counts its main changes as headline. Listed: a topic that appears only in the body.
+  - Same-day posts: an official post about the update on the same day counts as part of its notes. This brings in "Changing anti-cheat in HELLDIVERS 2" for 7.2.0.
+  - Checked by Casper and, independently, by Viktor on 4 Dec, both after the alert rule was final. Casper had seen the results; Viktor had not. All 32 draft rows: quote found and topic fits, for both (32 of 32 agreed). The six judgement calls (7.1.0 headline topics; 7.2.0 mods, cheaters and monetisation as headline; 7.0.0 performance, 7.1.0 connection and content kept): same answer from both (6 of 6), all as drafted. Missing changes: Casper found none; Viktor proposed two, which Casper accepted: 7.2.0 connection (sync and disconnect fixes) and 7.1.0 players (the Melta Mine change names griefing), both listed.
+  - Effect of the two additions: the main result (team pipeline, week of the update) does not change. With the stand-in rule, the week after 7.2.0 has connection as its top alert, so 7.2.0 becomes a lenient hit at a one-week lag.
 - Weekly topic shares are taken over English and Simplified Chinese reviews (Monday to Sunday, 20 Jul to 15 Nov, 17 weeks).
 - Stand-in rule: a topic alerts when its share is at least 1.5 times its average over the previous four weeks, with z ≥ 3 and at least 10 reviews. Alerts are ranked by that ratio (lift).
 - Baseline: the same rule on the weekly share of negative reviews.
@@ -134,7 +138,7 @@ Suggestion for the team series: date reviews by last edit (`timestamp_updated`),
 ## Limits to state in the report
 
 - Nine cases, three of them major. These are cases, not a statistical test.
-- The ground truth was drafted from the notes before any alert was computed, then checked by Casper (no changes). Viktor's independent check comes after his alert rule was final; agreement between the two checks goes here.
+- The ground truth was drafted from the notes before any alert was computed. Two people checked it after the alert rule was final and agreed on every draft row and every judgement call; two listed topics were added. One checker (Casper) had seen the results.
 - Topic shares rest on keywords with precision 0.68 and recall 0.77 (English and Chinese). Those numbers come after Viktor tuned the keywords on the same 200 hand labels, so they are optimistic. Before tuning: 0.645 and 0.697.
 - Other languages (about 25% of reviews) have no topics.
 - 7.0.0 has three weeks of history before it in the window.

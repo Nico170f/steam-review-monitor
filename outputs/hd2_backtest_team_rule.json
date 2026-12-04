@@ -9,7 +9,7 @@
     "top3_hits": 2,
     "baseline_fired": 2,
     "expected_strict_by_chance": 1.14,
-    "expected_lenient_by_chance": 2.28
+    "expected_lenient_by_chance": 2.43
    },
    "major": {
     "updates": 3,
@@ -19,7 +19,7 @@
     "top3_hits": 1,
     "baseline_fired": 1,
     "expected_strict_by_chance": 0.64,
-    "expected_lenient_by_chance": 1.57
+    "expected_lenient_by_chance": 1.71
    },
    "patch": {
     "updates": 6,
@@ -41,7 +41,7 @@
     "top3_hits": 2,
     "baseline_fired": 0,
     "expected_strict_by_chance": 1.0,
-    "expected_lenient_by_chance": 2.07
+    "expected_lenient_by_chance": 2.21
    },
    "major": {
     "updates": 3,
@@ -51,7 +51,7 @@
     "top3_hits": 1,
     "baseline_fired": 0,
     "expected_strict_by_chance": 0.64,
-    "expected_lenient_by_chance": 1.57
+    "expected_lenient_by_chance": 1.71
    },
    "patch": {
     "updates": 5,
@@ -83,7 +83,7 @@
     "top3_hits": 2,
     "baseline_fired": 2,
     "expected_strict_by_chance": 1.14,
-    "expected_lenient_by_chance": 2.28
+    "expected_lenient_by_chance": 2.43
    },
    "major": {
     "updates": 3,
@@ -93,7 +93,7 @@
     "top3_hits": 1,
     "baseline_fired": 1,
     "expected_strict_by_chance": 0.64,
-    "expected_lenient_by_chance": 1.57
+    "expected_lenient_by_chance": 1.71
    },
    "patch": {
     "updates": 6,
@@ -115,7 +115,7 @@
     "top3_hits": 2,
     "baseline_fired": 0,
     "expected_strict_by_chance": 1.0,
-    "expected_lenient_by_chance": 2.07
+    "expected_lenient_by_chance": 2.21
    },
    "major": {
     "updates": 3,
@@ -125,7 +125,7 @@
     "top3_hits": 1,
     "baseline_fired": 0,
     "expected_strict_by_chance": 0.64,
-    "expected_lenient_by_chance": 1.57
+    "expected_lenient_by_chance": 1.71
    },
    "patch": {
     "updates": 5,
@@ -157,7 +157,7 @@
     "top3_hits": 2,
     "baseline_fired": 2,
     "expected_strict_by_chance": 1.14,
-    "expected_lenient_by_chance": 2.28
+    "expected_lenient_by_chance": 2.43
    },
    "major": {
     "updates": 3,
@@ -167,7 +167,7 @@
     "top3_hits": 1,
     "baseline_fired": 1,
     "expected_strict_by_chance": 0.64,
-    "expected_lenient_by_chance": 1.57
+    "expected_lenient_by_chance": 1.71
    },
    "patch": {
     "updates": 6,
@@ -189,7 +189,7 @@
     "top3_hits": 2,
     "baseline_fired": 0,
     "expected_strict_by_chance": 1.0,
-    "expected_lenient_by_chance": 2.07
+    "expected_lenient_by_chance": 2.21
    },
    "major": {
     "updates": 3,
@@ -199,7 +199,7 @@
     "top3_hits": 1,
     "baseline_fired": 0,
     "expected_strict_by_chance": 0.64,
-    "expected_lenient_by_chance": 1.57
+    "expected_lenient_by_chance": 1.71
    },
    "patch": {
     "updates": 5,
