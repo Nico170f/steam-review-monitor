@@ -1,0 +1,520 @@
+{
+ "lam=0": {
+  "lag0": {
+   "all": {
+    "updates": 9,
+    "any_alert": 6,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 2,
+    "expected_strict_by_chance": 1.14,
+    "expected_lenient_by_chance": 2.28
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 3,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 6,
+    "any_alert": 3,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.5,
+    "expected_lenient_by_chance": 0.71
+   }
+  },
+  "lag1": {
+   "all": {
+    "updates": 8,
+    "any_alert": 4,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 1,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 1.0,
+    "expected_lenient_by_chance": 2.07
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 5,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 1,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.36,
+    "expected_lenient_by_chance": 0.5
+   }
+  },
+  "quiet_weeks": {
+   "weeks": 10,
+   "weeks_with_alert": 4,
+   "alerts": 10,
+   "baseline_fired": 0,
+   "weeks_with_alert_and_announcement": 4,
+   "weeks_with_alert_right_after_update_week": 1
+  }
+ },
+ "lam=0.25": {
+  "lag0": {
+   "all": {
+    "updates": 9,
+    "any_alert": 6,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 2,
+    "expected_strict_by_chance": 1.14,
+    "expected_lenient_by_chance": 2.28
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 3,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 6,
+    "any_alert": 3,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.5,
+    "expected_lenient_by_chance": 0.71
+   }
+  },
+  "lag1": {
+   "all": {
+    "updates": 8,
+    "any_alert": 4,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 1,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 1.0,
+    "expected_lenient_by_chance": 2.07
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 5,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 1,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.36,
+    "expected_lenient_by_chance": 0.5
+   }
+  },
+  "quiet_weeks": {
+   "weeks": 10,
+   "weeks_with_alert": 3,
+   "alerts": 7,
+   "baseline_fired": 0,
+   "weeks_with_alert_and_announcement": 3,
+   "weeks_with_alert_right_after_update_week": 1
+  }
+ },
+ "lam=0.5": {
+  "lag0": {
+   "all": {
+    "updates": 9,
+    "any_alert": 6,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 2,
+    "expected_strict_by_chance": 1.14,
+    "expected_lenient_by_chance": 2.28
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 3,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 6,
+    "any_alert": 3,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.5,
+    "expected_lenient_by_chance": 0.71
+   }
+  },
+  "lag1": {
+   "all": {
+    "updates": 8,
+    "any_alert": 4,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 1,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 1.0,
+    "expected_lenient_by_chance": 2.07
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 5,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 1,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.36,
+    "expected_lenient_by_chance": 0.5
+   }
+  },
+  "quiet_weeks": {
+   "weeks": 10,
+   "weeks_with_alert": 3,
+   "alerts": 5,
+   "baseline_fired": 0,
+   "weeks_with_alert_and_announcement": 3,
+   "weeks_with_alert_right_after_update_week": 1
+  }
+ },
+ "lam=0.75": {
+  "lag0": {
+   "all": {
+    "updates": 9,
+    "any_alert": 6,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 2,
+    "expected_strict_by_chance": 1.14,
+    "expected_lenient_by_chance": 2.28
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 3,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 6,
+    "any_alert": 3,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.5,
+    "expected_lenient_by_chance": 0.71
+   }
+  },
+  "lag1": {
+   "all": {
+    "updates": 8,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 1,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 1.0,
+    "expected_lenient_by_chance": 2.07
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 1,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 5,
+    "any_alert": 1,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 1,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.36,
+    "expected_lenient_by_chance": 0.5
+   }
+  },
+  "quiet_weeks": {
+   "weeks": 10,
+   "weeks_with_alert": 2,
+   "alerts": 3,
+   "baseline_fired": 0,
+   "weeks_with_alert_and_announcement": 2,
+   "weeks_with_alert_right_after_update_week": 0
+  }
+ },
+ "lam=1": {
+  "lag0": {
+   "all": {
+    "updates": 9,
+    "any_alert": 6,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 2,
+    "expected_strict_by_chance": 1.14,
+    "expected_lenient_by_chance": 2.28
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 3,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 6,
+    "any_alert": 3,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.5,
+    "expected_lenient_by_chance": 0.71
+   }
+  },
+  "lag1": {
+   "all": {
+    "updates": 8,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 1.0,
+    "expected_lenient_by_chance": 2.07
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 1,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 5,
+    "any_alert": 1,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.36,
+    "expected_lenient_by_chance": 0.5
+   }
+  },
+  "quiet_weeks": {
+   "weeks": 10,
+   "weeks_with_alert": 2,
+   "alerts": 2,
+   "baseline_fired": 0,
+   "weeks_with_alert_and_announcement": 2,
+   "weeks_with_alert_right_after_update_week": 0
+  }
+ },
+ "none": {
+  "lag0": {
+   "all": {
+    "updates": 9,
+    "any_alert": 6,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 2,
+    "expected_strict_by_chance": 1.14,
+    "expected_lenient_by_chance": 2.28
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 3,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 6,
+    "any_alert": 3,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.5,
+    "expected_lenient_by_chance": 0.71
+   }
+  },
+  "lag1": {
+   "all": {
+    "updates": 8,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 1.0,
+    "expected_lenient_by_chance": 2.07
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 1,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 5,
+    "any_alert": 1,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.36,
+    "expected_lenient_by_chance": 0.5
+   }
+  },
+  "quiet_weeks": {
+   "weeks": 10,
+   "weeks_with_alert": 1,
+   "alerts": 1,
+   "baseline_fired": 0,
+   "weeks_with_alert_and_announcement": 1,
+   "weeks_with_alert_right_after_update_week": 0
+  }
+ },
+ "votes": {
+  "lag0": {
+   "all": {
+    "updates": 9,
+    "any_alert": 6,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 2,
+    "expected_strict_by_chance": 1.14,
+    "expected_lenient_by_chance": 2.28
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 3,
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "top3_hits": 1,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 6,
+    "any_alert": 3,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 1,
+    "expected_strict_by_chance": 0.5,
+    "expected_lenient_by_chance": 0.71
+   }
+  },
+  "lag1": {
+   "all": {
+    "updates": 8,
+    "any_alert": 4,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 1,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 1.0,
+    "expected_lenient_by_chance": 2.07
+   },
+   "major": {
+    "updates": 3,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 0,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.64,
+    "expected_lenient_by_chance": 1.57
+   },
+   "patch": {
+    "updates": 5,
+    "any_alert": 2,
+    "strict_hits": 0,
+    "lenient_hits": 0,
+    "top3_hits": 1,
+    "baseline_fired": 0,
+    "expected_strict_by_chance": 0.36,
+    "expected_lenient_by_chance": 0.5
+   }
+  },
+  "quiet_weeks": {
+   "weeks": 10,
+   "weeks_with_alert": 4,
+   "alerts": 10,
+   "baseline_fired": 0,
+   "weeks_with_alert_and_announcement": 4,
+   "weeks_with_alert_right_after_update_week": 1
+  }
+ }
+}

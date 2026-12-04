@@ -110,4 +110,28 @@ Run these after `label_reviews.py` for each game (`--game hd2` or `--game nms`):
 
 `data/helldivers2_updates.csv` lists the nine Helldivers 2 versions in the window (7.0.0 to 7.2.3) for the backtest. Steam tags only the six patches as patch notes; the three major updates (7.0.0, 7.1.0 and 7.2.0 with the anti-cheat change) are untagged, so the list marks each as `major` or `patch`.
 
+### Backtest
+
+`data/helldivers2_patch_topics.csv` records which topics each version changed, with a quote from the notes as evidence. It was coded before any alert was computed. `headline` topics are in the post's intro or highlights (or the same-day anti-cheat announcement), `listed` topics only in the body. The full text of each announcement comes from:
+
+```bash
+python3 collect_steam.py news --appid 553850 --count 60 --out data/helldivers2_news.csv --contents data/raw/helldivers2_news.jsonl.gz
+```
+
+(On a python.org install of Python on macOS, run `Install Certificates.command` first or set `SSL_CERT_FILE=/etc/ssl/cert.pem`, or the request fails with a certificate error.)
+
+```bash
+.venv/bin/python backtest.py                  # reviews dated by their last edit
+.venv/bin/python backtest.py --date created   # dated by when they were first posted
+.venv/bin/python backtest.py --series team    # on the team series from weekly_topics.py (run that first)
+```
+
+It builds the weekly topic shares (unweighted, vote-weighted, and votes plus reviewer expertise for λ from 0 to 1), runs a stand-in alert rule and the negative-share baseline, and checks the top alert in each update's week against the coded topics. Outputs: `outputs/hd2_backtest_weekly.csv`, `hd2_backtest_alerts.csv`, `hd2_backtest.csv`, `hd2_quiet_alerts.csv` (alerts in weeks with no version, with that week's announcements) and `hd2_backtest.json`. The docstring in `backtest.py` gives the rule and the hit definitions.
+
+```bash
+.venv/bin/python error_analysis.py   # after backtest.py, both --date versions
+```
+
+It writes the cause of each hit, miss and quiet-week alert to `outputs/hd2_error_cases.csv`, and the hypothesis checks, a post-hoc rule sensitivity check and the effect of review dating to `outputs/hd2_error_analysis.json`. `BACKTEST_HD2.md` is the write-up.
+
 Tested with Python 3.14.7, pandas 3.0.6 and matplotlib 3.11.2 on macOS.

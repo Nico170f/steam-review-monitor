@@ -1,0 +1,331 @@
+{
+ "cases": [
+  {
+   "type": "quiet week",
+   "cause": "announcement",
+   "n": 2
+  },
+  {
+   "type": "quiet week",
+   "cause": "keyword_noise",
+   "n": 1
+  },
+  {
+   "type": "quiet week",
+   "cause": "unexplained",
+   "n": 1
+  },
+  {
+   "type": "update",
+   "cause": "blame_not_topic",
+   "n": 1
+  },
+  {
+   "type": "update",
+   "cause": "fix_worked",
+   "n": 2
+  },
+  {
+   "type": "update",
+   "cause": "hit",
+   "n": 1
+  },
+  {
+   "type": "update",
+   "cause": "not_in_notes",
+   "n": 1
+  },
+  {
+   "type": "update",
+   "cause": "rule_blind",
+   "n": 2
+  },
+  {
+   "type": "update",
+   "cause": "shared_week",
+   "n": 2
+  }
+ ],
+ "edited_reviews": {
+  "share_edited": 0.087,
+  "written_before_19_oct_edited_after": 781,
+  "results_by_dating": {
+   "last edit": {
+    "strict_hits": 1,
+    "lenient_hits": 1,
+    "quiet_week_alerts": 3
+   },
+   "created": {
+    "strict_hits": 1,
+    "lenient_hits": 2,
+    "quiet_week_alerts": 1
+   }
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "claim": "After 20 Oct anti-cheat grows fastest, but most negative reviews are about other topics",
+   "fastest_growing_topic_20oct_week": "anti_cheat",
+   "lift_by_topic_20oct_week": {
+    "anti_cheat": 110.2,
+    "mods": 37.0,
+    "cheaters": 13.6,
+    "dev_trust": 5.1,
+    "crashes": 4.8,
+    "account_platform": 4.7,
+    "performance": 3.4,
+    "bugs": 3.1,
+    "balance": 2.5,
+    "monetisation": 2.4,
+    "connection": 1.8,
+    "enemies_difficulty": 1.7,
+    "content": 1.4,
+    "players": 0.8
+   },
+   "share_of_negative_reviews_after_20oct_by_topic": {
+    "dev_trust": 0.377,
+    "anti_cheat": 0.353,
+    "mods": 0.336,
+    "bugs": 0.185,
+    "crashes": 0.177,
+    "balance": 0.112,
+    "monetisation": 0.084,
+    "cheaters": 0.072,
+    "content": 0.051,
+    "performance": 0.05,
+    "enemies_difficulty": 0.049,
+    "connection": 0.02,
+    "account_platform": 0.018,
+    "players": 0.005
+   },
+   "negative_reviews_after_20oct": 15345,
+   "negative_with_anti_cheat": 0.353,
+   "negative_with_other_topic_but_not_anti_cheat": 0.413,
+   "negative_with_no_topic": 0.234
+  },
+  "H2": {
+   "claim": "Vote weighting changes the top topics in some weeks",
+   "weeks": 17,
+   "lam=0": {
+    "weeks_top_topic_differs": 1,
+    "weeks_top3_set_differs": 3,
+    "examples": {
+     "2026-10-19": "anti_cheat -> mods"
+    }
+   },
+   "lam=0.25": {
+    "weeks_top_topic_differs": 1,
+    "weeks_top3_set_differs": 3,
+    "examples": {
+     "2026-10-19": "anti_cheat -> mods"
+    }
+   },
+   "lam=0.5": {
+    "weeks_top_topic_differs": 0,
+    "weeks_top3_set_differs": 3,
+    "examples": {}
+   },
+   "lam=0.75": {
+    "weeks_top_topic_differs": 1,
+    "weeks_top3_set_differs": 2,
+    "examples": {
+     "2026-09-07": "dev_trust -> enemies_difficulty"
+    }
+   },
+   "lam=1": {
+    "weeks_top_topic_differs": 1,
+    "weeks_top3_set_differs": 1,
+    "examples": {
+     "2026-09-07": "dev_trust -> enemies_difficulty"
+    }
+   },
+   "votes": {
+    "weeks_top_topic_differs": 1,
+    "weeks_top3_set_differs": 3,
+    "examples": {
+     "2026-10-19": "anti_cheat -> mods"
+    }
+   },
+   "largest_single_review_share_of_vote_weight": {
+    "median_week": 0.005,
+    "max_week": 0.009
+   }
+  },
+  "H3": {
+   "claim": "Update 7.0.0 triggers no large alert",
+   "baseline_fired": false,
+   "alerts": [
+    {
+     "topic": "anti_cheat",
+     "lift": 3.23,
+     "z": 4.3,
+     "count": 12
+    },
+    {
+     "topic": "crashes",
+     "lift": 2.58,
+     "z": 11.0,
+     "count": 122
+    }
+   ],
+   "compare_20oct_top_lift": 110.2
+  }
+ },
+ "rule_sensitivity_post_hoc": {
+  "stand-in (lift >= 1.5, rank by lift)": {
+   "strict_hits": 1,
+   "lenient_hits": 1,
+   "top3_hits": 1,
+   "of": 9,
+   "hits": [
+    "7.2.0"
+   ],
+   "quiet_week_alerts": 3,
+   "quiet_weeks_with_alert": 3,
+   "top_alert_by_update": {
+    "7.0.0": "anti_cheat",
+    "7.0.1": "-",
+    "7.0.2": "-",
+    "7.1.0": "dev_trust",
+    "7.1.1": "dev_trust",
+    "7.2.0": "anti_cheat",
+    "7.2.1": "anti_cheat",
+    "7.2.2": "connection",
+    "7.2.3": "-"
+   }
+  },
+  "lift >= 1.2, rank by lift": {
+   "strict_hits": 1,
+   "lenient_hits": 1,
+   "top3_hits": 2,
+   "of": 9,
+   "hits": [
+    "7.2.0"
+   ],
+   "quiet_week_alerts": 5,
+   "quiet_weeks_with_alert": 3,
+   "top_alert_by_update": {
+    "7.0.0": "anti_cheat",
+    "7.0.1": "-",
+    "7.0.2": "-",
+    "7.1.0": "dev_trust",
+    "7.1.1": "dev_trust",
+    "7.2.0": "anti_cheat",
+    "7.2.1": "anti_cheat",
+    "7.2.2": "connection",
+    "7.2.3": "dev_trust"
+   }
+  },
+  "no lift gate, rank by z": {
+   "strict_hits": 1,
+   "lenient_hits": 3,
+   "top3_hits": 3,
+   "of": 9,
+   "hits": [
+    "7.2.0"
+   ],
+   "quiet_week_alerts": 6,
+   "quiet_weeks_with_alert": 3,
+   "top_alert_by_update": {
+    "7.0.0": "crashes",
+    "7.0.1": "-",
+    "7.0.2": "-",
+    "7.1.0": "dev_trust",
+    "7.1.1": "dev_trust",
+    "7.2.0": "anti_cheat",
+    "7.2.1": "anti_cheat",
+    "7.2.2": "crashes",
+    "7.2.3": "dev_trust"
+   }
+  },
+  "no lift gate, rank by rise in share": {
+   "strict_hits": 1,
+   "lenient_hits": 2,
+   "top3_hits": 3,
+   "of": 9,
+   "hits": [
+    "7.2.0"
+   ],
+   "quiet_week_alerts": 6,
+   "quiet_weeks_with_alert": 3,
+   "top_alert_by_update": {
+    "7.0.0": "crashes",
+    "7.0.1": "-",
+    "7.0.2": "-",
+    "7.1.0": "dev_trust",
+    "7.1.1": "dev_trust",
+    "7.2.0": "anti_cheat",
+    "7.2.1": "anti_cheat",
+    "7.2.2": "anti_cheat",
+    "7.2.3": "dev_trust"
+   }
+  }
+ },
+ "own_vs_team_series": {
+  "own series (Monday weeks, all labelled reviews, dated by last edit)": {
+   "strict_hits": [
+    "7.2.0"
+   ],
+   "top_alert_by_update": {
+    "7.0.0": "anti_cheat",
+    "7.0.1": "-",
+    "7.0.2": "-",
+    "7.1.0": "dev_trust",
+    "7.1.1": "dev_trust",
+    "7.2.0": "anti_cheat",
+    "7.2.1": "anti_cheat",
+    "7.2.2": "connection",
+    "7.2.3": "-"
+   },
+   "update_week_by_version": {
+    "7.0.0": "2026-08-10",
+    "7.0.1": "2026-08-17",
+    "7.0.2": "2026-08-24",
+    "7.1.0": "2026-09-21",
+    "7.1.1": "2026-09-21",
+    "7.2.0": "2026-10-19",
+    "7.2.1": "2026-10-19",
+    "7.2.2": "2026-10-26",
+    "7.2.3": "2026-11-09"
+   },
+   "quiet_week_alerts": {
+    "2026-09-07": "enemies_difficulty",
+    "2026-10-12": "mods",
+    "2026-11-02": "content"
+   }
+  },
+  "team series (weeks from 20 Oct, negative reviews only, dated by creation)": {
+   "strict_hits": [
+    "7.0.1",
+    "7.2.0"
+   ],
+   "top_alert_by_update": {
+    "7.0.0": "crashes",
+    "7.0.1": "crashes",
+    "7.0.2": "-",
+    "7.1.0": "dev_trust",
+    "7.1.1": "dev_trust",
+    "7.2.0": "anti_cheat",
+    "7.2.1": "anti_cheat",
+    "7.2.2": "connection",
+    "7.2.3": "-"
+   },
+   "update_week_by_version": {
+    "7.0.0": "2026-08-11",
+    "7.0.1": "2026-08-11",
+    "7.0.2": "2026-08-25",
+    "7.1.0": "2026-09-22",
+    "7.1.1": "2026-09-22",
+    "7.2.0": "2026-10-20",
+    "7.2.1": "2026-10-20",
+    "7.2.2": "2026-10-27",
+    "7.2.3": "2026-11-10"
+   },
+   "quiet_week_alerts": {
+    "2026-09-15": "monetisation;dev_trust",
+    "2026-09-29": "anti_cheat;mods",
+    "2026-10-13": "cheaters;monetisation;mods"
+   }
+  }
+ }
+}

@@ -3,20 +3,20 @@
  "of": 200,
  "topics_keyword_languages": {
   "reviews": 180,
-  "hand_topic_pairs": 192,
-  "keyword_topic_pairs": 211,
-  "precision": 0.64,
-  "recall": 0.703,
-  "f1": 0.67
+  "hand_topic_pairs": 195,
+  "keyword_topic_pairs": 221,
+  "precision": 0.679,
+  "recall": 0.769,
+  "f1": 0.721
  },
  "topics_by_language": {
   "english": {
    "reviews": 140,
-   "hand_topic_pairs": 155,
-   "keyword_topic_pairs": 174,
-   "precision": 0.632,
-   "recall": 0.71,
-   "f1": 0.669
+   "hand_topic_pairs": 158,
+   "keyword_topic_pairs": 177,
+   "precision": 0.684,
+   "recall": 0.766,
+   "f1": 0.722
   },
   "other": {
    "reviews": 20,
@@ -29,10 +29,10 @@
   "schinese": {
    "reviews": 40,
    "hand_topic_pairs": 37,
-   "keyword_topic_pairs": 37,
-   "precision": 0.676,
-   "recall": 0.676,
-   "f1": 0.676
+   "keyword_topic_pairs": 44,
+   "precision": 0.659,
+   "recall": 0.784,
+   "f1": 0.716
   }
  },
  "complaint_detection": {
@@ -40,9 +40,9 @@
   "complaints": 111,
   "complaints_weighted_share": 0.457,
   "any_keyword_topic": {
-   "precision": 0.878,
-   "recall": 0.775,
-   "f1": 0.823
+   "precision": 0.921,
+   "recall": 0.838,
+   "f1": 0.877
   },
   "negative_review_baseline": {
    "precision": 0.802,
@@ -85,8 +85,8 @@
    "H151",
    "H085",
    "H180",
-   "H192",
-   "H117"
+   "H117",
+   "H114"
   ]
  }
 }

@@ -7,7 +7,7 @@ Commands
 
 Examples
   python collect_steam.py weekly  --appid 553850 --weeks 26 --out data/helldivers2_weekly.csv
-  python collect_steam.py news    --appid 553850 --out data/helldivers2_news.csv
+  python collect_steam.py news    --appid 553850 --out data/helldivers2_news.csv --contents data/raw/helldivers2_news.jsonl.gz
   python collect_steam.py reviews --appid 553850 --days 90 --out data/raw/helldivers2_reviews.jsonl.gz
   python collect_steam.py weekly  --appid 275850 --start 2016-08-08 --end 2026-11-23 --out data/nms_weekly.csv
   python collect_steam.py news    --appid 275850 --all --out data/nms_news.csv
@@ -103,6 +103,11 @@ def cmd_news(a):
         w = csv.writer(f); w.writerow(["date", "title", "is_patchnotes", "url"])
         for n in items:
             w.writerow([day(n["date"]), n["title"], "patchnotes" in (n.get("tags") or []), n["url"]])
+    if a.contents:  # full post text, for coding what each update changed
+        with gzip.open(a.contents, "wt", encoding="utf-8") as f:
+            for n in items:
+                f.write(json.dumps({"date": day(n["date"]), "gid": n["gid"], "title": n["title"], "tags": n.get("tags") or [],
+                                    "url": n["url"], "contents": n.get("contents", "")}, ensure_ascii=False) + "\n")
     print(len(items), "announcements", file=sys.stderr)
 
 
@@ -146,6 +151,7 @@ if __name__ == "__main__":
     sub.choices["weekly"].add_argument("--resume", action="store_true", help="skip weeks already in --out")
     sub.choices["news"].add_argument("--count", type=int, default=100)
     sub.choices["news"].add_argument("--all", action="store_true", help="page back through every announcement")
+    sub.choices["news"].add_argument("--contents", help="also save each post's full text to this .jsonl.gz")
     sub.choices["reviews"].add_argument("--days", type=int, default=90)
     a = p.parse_args()
     {"weekly": cmd_weekly, "news": cmd_news, "reviews": cmd_reviews}[a.cmd](a)
