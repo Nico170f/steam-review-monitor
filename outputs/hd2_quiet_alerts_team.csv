@@ -1,0 +1,34 @@
+weighting,week,alerts,topics,baseline_fired,after_update_week,announcements_this_or_last_week
+none,2026-07-21,0,,False,False,2026-07-23 The Supply FRV comes home for good in October
+none,2026-07-28,0,,False,False,"2026-07-30 HELLDIVERS™ 2 x Warhammer 40,000 Legendary Warbond arrives August 12th | 2026-07-23 The Supply FRV comes home for good in October"
+none,2026-08-04,0,,False,False,"2026-08-06 HELLDIVERS 2 Is Raising the Level Cap to 300 | 2026-07-30 HELLDIVERS™ 2 x Warhammer 40,000 Legendary Warbond arrives August 12th"
+none,2026-08-18,0,,False,True,2026-08-18 Helldivers 2: A deep dive into the Illuminate Void | 2026-08-12 HELLDIVERS 2 Devoid of Liberty Update Out Now
+none,2026-09-01,0,,False,True,2026-09-03 Behind the scenes: The Hive Lord
+none,2026-09-08,0,,False,False,2026-09-03 Behind the scenes: The Hive Lord
+none,2026-09-15,2,monetisation;dev_trust,False,False,2026-09-15 Let shockwaves of Freedom roll across the battlefield with Ironclad Democracy!
+none,2026-09-29,2,anti_cheat;mods,False,True,2026-10-05 Galactic Network Maintenance | 2026-09-25 Launching Devoid of Liberty: A Look Back
+none,2026-10-06,0,,False,False,2026-10-05 Galactic Network Maintenance
+none,2026-10-13,3,cheaters;monetisation;mods,False,False,2026-10-13 Line Up the Perfect Shot with the Scope of Authority Premium Warbond!
+none,2026-11-03,0,,False,True,"2026-11-03 Helldivers 2: new poisonous Terminid types, bug caves spawn across the galaxy"
+playtime,2026-07-21,0,,False,False,2026-07-23 The Supply FRV comes home for good in October
+playtime,2026-07-28,0,,False,False,"2026-07-30 HELLDIVERS™ 2 x Warhammer 40,000 Legendary Warbond arrives August 12th | 2026-07-23 The Supply FRV comes home for good in October"
+playtime,2026-08-04,0,,False,False,"2026-08-06 HELLDIVERS 2 Is Raising the Level Cap to 300 | 2026-07-30 HELLDIVERS™ 2 x Warhammer 40,000 Legendary Warbond arrives August 12th"
+playtime,2026-08-18,0,,False,True,2026-08-18 Helldivers 2: A deep dive into the Illuminate Void | 2026-08-12 HELLDIVERS 2 Devoid of Liberty Update Out Now
+playtime,2026-09-01,0,,False,True,2026-09-03 Behind the scenes: The Hive Lord
+playtime,2026-09-08,1,anti_cheat,False,False,2026-09-03 Behind the scenes: The Hive Lord
+playtime,2026-09-15,4,monetisation;mods;balance;dev_trust,False,False,2026-09-15 Let shockwaves of Freedom roll across the battlefield with Ironclad Democracy!
+playtime,2026-09-29,2,anti_cheat;mods,False,True,2026-10-05 Galactic Network Maintenance | 2026-09-25 Launching Devoid of Liberty: A Look Back
+playtime,2026-10-06,0,,False,False,2026-10-05 Galactic Network Maintenance
+playtime,2026-10-13,3,cheaters;monetisation;mods,False,False,2026-10-13 Line Up the Perfect Shot with the Scope of Authority Premium Warbond!
+playtime,2026-11-03,0,,False,True,"2026-11-03 Helldivers 2: new poisonous Terminid types, bug caves spawn across the galaxy"
+votes,2026-07-21,0,,False,False,2026-07-23 The Supply FRV comes home for good in October
+votes,2026-07-28,0,,False,False,"2026-07-30 HELLDIVERS™ 2 x Warhammer 40,000 Legendary Warbond arrives August 12th | 2026-07-23 The Supply FRV comes home for good in October"
+votes,2026-08-04,0,,False,False,"2026-08-06 HELLDIVERS 2 Is Raising the Level Cap to 300 | 2026-07-30 HELLDIVERS™ 2 x Warhammer 40,000 Legendary Warbond arrives August 12th"
+votes,2026-08-18,0,,False,True,2026-08-18 Helldivers 2: A deep dive into the Illuminate Void | 2026-08-12 HELLDIVERS 2 Devoid of Liberty Update Out Now
+votes,2026-09-01,0,,False,True,2026-09-03 Behind the scenes: The Hive Lord
+votes,2026-09-08,0,,False,False,2026-09-03 Behind the scenes: The Hive Lord
+votes,2026-09-15,5,mods;monetisation;dev_trust;balance;bugs,False,False,2026-09-15 Let shockwaves of Freedom roll across the battlefield with Ironclad Democracy!
+votes,2026-09-29,2,anti_cheat;mods,False,True,2026-10-05 Galactic Network Maintenance | 2026-09-25 Launching Devoid of Liberty: A Look Back
+votes,2026-10-06,0,,False,False,2026-10-05 Galactic Network Maintenance
+votes,2026-10-13,4,cheaters;mods;monetisation;anti_cheat,False,False,2026-10-13 Line Up the Perfect Shot with the Scope of Authority Premium Warbond!
+votes,2026-11-03,0,,False,True,"2026-11-03 Helldivers 2: new poisonous Terminid types, bug caves spawn across the galaxy"
