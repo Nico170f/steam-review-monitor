@@ -1,0 +1,1477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Steam Review Monitor — Community Manager Dashboard</title>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #101318;
+  --surface: #161a22;
+  --card: #1c212b;
+  --card-hover: #232936;
+  --ink: #e8ecf3;
+  --ink2: #9ca5b5;
+  --muted: #768091;
+  --line: #2a313e;
+  --red: #f05a55;
+  --red-soft: rgba(240, 90, 85, 0.16);
+  --green: #34c77b;
+  --green-soft: rgba(52, 199, 123, 0.16);
+  --blue: #58a6ff;
+  --blue-soft: rgba(88, 166, 255, 0.16);
+  --amber: #e5a53c;
+  --amber-soft: rgba(229, 165, 60, 0.16);
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --radius: 10px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Header */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.head-top {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 24px 10px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.brand { display: flex; flex-direction: column; margin-right: auto; }
+.brand h1 { margin: 0; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
+.brand small { color: var(--ink2); font-size: 12px; }
+
+.seg {
+  display: inline-flex;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 2px;
+  gap: 2px;
+}
+.seg button {
+  border: 0;
+  background: transparent;
+  color: var(--ink2);
+  padding: 5px 11px;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.seg button.on {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+  font-weight: 600;
+}
+
+select, input[type="search"] {
+  font: inherit;
+  font-size: 13px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+}
+button.btn {
+  font: inherit;
+  font-size: 12.5px;
+  padding: 5px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+  font-weight: 500;
+}
+button.btn:hover { background: var(--bg); }
+
+.head-sub {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tabs button {
+  border: 0;
+  background: transparent;
+  color: var(--ink2);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.tabs button:hover { background: var(--bg); color: var(--ink); }
+.tabs button.on { background: var(--green-soft); color: var(--green); }
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+}
+.filters label { display: inline-flex; align-items: center; gap: 5px; color: var(--ink2); cursor: pointer; }
+
+.active-chips { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  padding: 2px 9px;
+  border-radius: 99px;
+  background: var(--red-soft);
+  color: var(--red);
+  border: 0;
+  font-weight: 600;
+}
+.chip button { border: 0; background: transparent; color: inherit; cursor: pointer; padding: 0; font-size: 13px; line-height: 1; }
+
+/* Layout */
+main { max-width: 1280px; margin: 0 auto; padding: 20px 24px 44px; }
+.view { display: none; }
+.view.on { display: block; }
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.grid-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.grid-even {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+@media (max-width: 1000px) {
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-main, .grid-even { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .kpi-grid { grid-template-columns: 1fr; }
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+}
+.card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.card h2 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
+.sub { color: var(--ink2); font-size: 12.5px; margin-top: 2px; }
+
+/* KPI Cards */
+.kpi.clickable { cursor: pointer; transition: background 0.12s; }
+.kpi.clickable:hover { background: var(--card-hover); }
+.kpi .label {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink2);
+  font-weight: 600;
+}
+.kpi .val {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 5px 0 5px;
+  line-height: 1.18;
+}
+.kpi .foot { font-size: 12px; color: var(--ink2); display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+
+/* Spotlight Topic List */
+.topic-list { display: flex; flex-direction: column; gap: 10px; }
+.topic-row {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 11px 13px;
+  background: var(--surface);
+  cursor: pointer;
+  transition: background 0.12s;
+}
+.topic-row:hover { background: var(--card-hover); }
+.topic-row-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+.topic-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.topic-rank {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--muted);
+  min-width: 20px;
+}
+.topic-row.top3 .topic-rank { color: var(--red); }
+.topic-name { font-weight: 700; font-size: 14px; color: var(--ink); }
+.topic-metrics { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.topic-share { font-weight: 700; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.topic-bar-bg {
+  height: 8px;
+  background: var(--line);
+  border-radius: 99px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+.topic-bar-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: var(--green);
+}
+.topic-row.rising .topic-bar-fill { background: var(--red); }
+.topic-sub {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--ink2);
+  flex-wrap: wrap;
+}
+
+/* Pills */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  padding: 2px 7px;
+  border-radius: 99px;
+  font-weight: 600;
+  background: var(--bg);
+  color: var(--ink2);
+  border: 1px solid var(--line);
+}
+.pill.neg { background: var(--red-soft); color: var(--red); border-color: transparent; }
+.pill.pos { background: var(--green-soft); color: var(--green); border-color: transparent; }
+.pill.ok { background: var(--green-soft); color: var(--green); border-color: transparent; }
+.pill.warn { background: var(--amber-soft); color: var(--amber); border-color: transparent; }
+.pill.team { background: var(--blue-soft); color: var(--blue); border-color: transparent; }
+.pill.clickable { cursor: pointer; }
+.pill.clickable:hover { filter: brightness(1.12); }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th {
+  text-align: left;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  font-weight: 600;
+  padding: 7px 8px;
+  border-bottom: 1px solid var(--line);
+}
+td { padding: 8px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+tbody tr.hoverable { cursor: pointer; }
+tbody tr.hoverable:hover { background: var(--bg); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.bar-wrap {
+  width: 68px;
+  height: 7px;
+  background: var(--line);
+  border-radius: 99px;
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: middle;
+}
+.bar-fill { height: 100%; background: var(--red); border-radius: 99px; }
+.bar-fill.green { background: var(--green); }
+
+/* SVG Charts */
+.chart-box { position: relative; width: 100%; overflow: hidden; }
+.chart-box svg { display: block; width: 100%; height: auto; }
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  pointer-events: none;
+  background: rgba(11, 14, 20, 0.96);
+  color: #e8ecf3;
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.4;
+  max-width: 280px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+  display: none;
+}
+
+.legend-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; font-size: 12px; color: var(--ink2); }
+.legend-item { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+.swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+/* Review Cards */
+.review-toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+.review-list { display: flex; flex-direction: column; gap: 10px; }
+.rev-card {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 13px 15px;
+  background: var(--surface);
+}
+.rev-meta { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+.rev-text {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 13.5px;
+  line-height: 1.52;
+  color: var(--ink);
+  max-height: 180px;
+  overflow-y: auto;
+}
+.rev-foot { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-top: 9px; }
+
+/* News */
+.news-list { max-height: 320px; overflow-y: auto; }
+.news-item { padding: 8px 0; border-bottom: 1px solid var(--line); display: flex; gap: 10px; align-items: baseline; }
+.news-item:last-child { border-bottom: 0; }
+.news-date { font-variant-numeric: tabular-nums; font-size: 12px; color: var(--muted); flex: none; width: 84px; }
+
+.empty { padding: 28px; text-align: center; color: var(--muted); }
+.source-note { margin-top: 14px; font-size: 11.5px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="head-top">
+    <div class="brand">
+      <h1>Steam Review Monitor</h1>
+      <small id="gameSubtitle">Loading dataset...</small>
+    </div>
+    <div class="seg" id="gameSwitch" aria-label="Select game">
+      <button data-game="nms" class="on">No Man's Sky</button>
+      <button data-game="hd2">Helldivers 2</button>
+    </div>
+    <select id="windowSelect" aria-label="Select update window"></select>
+  </div>
+  <div class="head-sub">
+    <nav class="tabs" id="navTabs">
+      <button data-tab="triage" class="on">1. Priority Topics &amp; Routing</button>
+      <button data-tab="weekly">2. Weekly Pulse &amp; Updates</button>
+      <button data-tab="reviews">3. Review Explorer</button>
+      <button data-tab="validation">4. Validation &amp; Quality</button>
+    </nav>
+    <div class="filters" id="globalFilters">
+      <div class="seg" id="periodSeg" title="Period relative to update release">
+        <button data-v="all" class="on">All</button>
+        <button data-v="before">Before</button>
+        <button data-v="after">After</button>
+      </div>
+      <div class="seg" id="verdictSeg" title="Steam thumbs up / down">
+        <button data-v="all" class="on">All</button>
+        <button data-v="negative">Negative</button>
+        <button data-v="positive">Positive</button>
+      </div>
+      <select id="langSelect" title="Language scope">
+        <option value="labelled">Labelled (EN + ZH)</option>
+        <option value="english">English only</option>
+        <option value="schinese">Simplified Chinese</option>
+        <option value="all">All languages (volume)</option>
+      </select>
+      <label><input type="checkbox" id="updateOnly"> Mentions update</label>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div id="activeChips" class="active-chips" style="margin-bottom: 12px;"></div>
+
+  <!-- VIEW 1: PRIORITY TOPICS & TEAM ROUTING -->
+  <section id="view-triage" class="view on">
+    <div class="kpi-grid" id="kpiGrid"></div>
+
+    <div class="grid-main">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Most Important Complaint Topics</h2>
+            <div class="sub">Ranked by frequency in selection · Red = rose after update · Click any topic to read reviews</div>
+          </div>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <div class="seg" id="topicSortSeg">
+              <button data-sort="count" class="on">Top Volume</button>
+              <button data-sort="delta">Biggest Surge</button>
+              <button data-sort="helpful">Most Helpful</button>
+            </div>
+            <button class="btn" id="toggleAllTopics">Show all 14</button>
+          </div>
+        </div>
+        <div class="topic-list" id="topicSpotlight"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Developer Team Routing</h2>
+            <div class="sub">Deduplicated reviews per team · Priority combines volume, helpful votes &amp; surge</div>
+          </div>
+        </div>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Team</th>
+                <th class="num">Priority</th>
+                <th class="num">Reviews</th>
+                <th class="num">Share</th>
+                <th class="num">Shift</th>
+              </tr>
+            </thead>
+            <tbody id="teamTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-even">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Before vs After Update Shift</h2>
+            <div class="sub">Top active topics · Hollow dot = Before update, solid dot = After update</div>
+          </div>
+        </div>
+        <div class="chart-box" id="dumbbellChart"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Language Breakdown</h2>
+            <div class="sub">Volume in current selection alongside true window negative rate</div>
+          </div>
+        </div>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Language</th>
+                <th class="num">Reviews</th>
+                <th class="num">Share</th>
+                <th class="num">Window Neg %</th>
+                <th>Codebook</th>
+              </tr>
+            </thead>
+            <tbody id="langTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: WEEKLY PULSE -->
+  <section id="view-weekly" class="view">
+    <div class="card" style="margin-bottom: 16px;">
+      <div class="card-head">
+        <div>
+          <h2>Weekly Review Volume &amp; Update Timeline</h2>
+          <div class="sub" id="weeklyVolSub">Stacked weekly counts (Positive green, Negative red) with Steam update markers</div>
+        </div>
+        <div class="seg" id="weeklyScopeSeg">
+          <button data-scope="window" class="on">Selected Window</button>
+          <button data-scope="history">Full Steam History</button>
+        </div>
+      </div>
+      <div class="chart-box" id="weeklyVolumeChart"></div>
+      <div class="source-note">Hover weeks for exact counts &amp; negative share. In Selected Window mode, click any bar to inspect reviews from that week.</div>
+    </div>
+
+    <div class="grid-even" style="margin-bottom: 16px;">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Weekly Complaint Topic Trends</h2>
+            <div class="sub">Share of labelled reviews per week (dashed line = key update)</div>
+          </div>
+        </div>
+        <div class="legend-row" id="topicTrendLegend" style="margin-bottom: 10px;"></div>
+        <div class="chart-box" id="weeklyTopicChart"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2 id="newsTitle">Steam Announcements &amp; Updates</h2>
+            <div class="sub" id="newsSub">Official Steam community announcements around the active window</div>
+          </div>
+        </div>
+        <div class="news-list" id="newsList"></div>
+      </div>
+    </div>
+
+    <div class="card" id="updateContextCard"></div>
+  </section>
+
+  <!-- VIEW 3: REVIEW EXPLORER -->
+  <section id="view-reviews" class="view">
+    <div class="card">
+      <div class="review-toolbar">
+        <input type="search" id="searchInput" placeholder="Search review text..." style="flex:1; min-width: 200px;">
+        <select id="teamFilter"><option value="">All teams</option></select>
+        <select id="topicFilter"><option value="">All topics</option></select>
+        <select id="sortSelect">
+          <option value="helpful">Sort: Most helpful</option>
+          <option value="newest">Sort: Newest first</option>
+          <option value="oldest">Sort: Oldest first</option>
+          <option value="topics">Sort: Most topics</option>
+          <option value="playtime">Sort: Highest playtime</option>
+        </select>
+        <button class="btn" id="clearDrillBtn">Reset drill-down</button>
+      </div>
+      <div id="reviewStatsLine" class="sub" style="margin-bottom: 12px;"></div>
+      <div class="review-list" id="reviewList"></div>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
+        <button class="btn" id="prevPage">&larr; Previous</button>
+        <span id="pageInfo" class="sub"></span>
+        <button class="btn" id="nextPage">Next &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: VALIDATION & QUALITY -->
+  <section id="view-validation" class="view">
+    <div class="kpi-grid" id="evalKpiGrid"></div>
+
+    <div class="grid-even">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Per-Topic Keyword Validation (200 Hand-Labeled Reviews)</h2>
+            <div class="sub">Precision, Recall, and F1 against adjudicated ground truth</div>
+          </div>
+        </div>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Topic</th>
+                <th class="num">Hand</th>
+                <th class="num">Keyword</th>
+                <th class="num">Precision</th>
+                <th class="num">Recall</th>
+                <th class="num">F1</th>
+                <th class="num">Weighted P / R</th>
+              </tr>
+            </thead>
+            <tbody id="evalTopicTable"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Language Validation &amp; Inter-Rater Agreement</h2>
+            <div class="sub">Stratified sample benchmark &amp; double-labeled Cohen's &kappa; before adjudication</div>
+          </div>
+        </div>
+        <div id="evalLangAndAgreement"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>Dataset Profile &amp; Measurement Caveats</h2>
+          <div class="sub">Survivorship &amp; edit bias, helpful-vote skew, and collection metadata</div>
+        </div>
+      </div>
+      <div id="profileSection" style="overflow-x:auto;"></div>
+    </div>
+  </section>
+
+  <div class="source-note">
+    Source: Public Steam <code>IUserReviewsService/GetAppReviews</code> and <code>ISteamNews/GetNewsForApp</code> APIs (Valve / Steam). Not endorsed by Valve. Reviewer Steam IDs dropped at collection time.
+  </div>
+</main>
+
+<div class="tooltip" id="tooltip"></div>
+
+<script>
+const PALETTE = ["#f05a55", "#34c77b", "#58a6ff", "#e5a53c", "#2ec4b6", "#c084fc", "#f97316", "#8b949e"];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pct = (v, d = 1) => v == null ? "—" : (v * 100).toFixed(d) + "%";
+const fmt = n => n == null ? "—" : Number(n).toLocaleString("en-US");
+
+const state = {
+  meta: null,
+  game: "nms",
+  window: "NEXT",
+  tab: "triage",
+  period: "all",
+  verdict: "all",
+  lang: "labelled",
+  updateOnly: false,
+  team: "",
+  topic: "",
+  week: "",
+  q: "",
+  sort: "helpful",
+  offset: 0,
+  limit: 20,
+  topicSort: "count",
+  showAllTopics: false,
+  weeklyScope: "window",
+  selectedTrendTopics: null,
+  summary: null,
+};
+
+function showTip(html, ev) {
+  const tip = $("tooltip");
+  tip.innerHTML = html;
+  tip.style.display = "block";
+  const x = Math.min(window.innerWidth - 295, ev.clientX + 14);
+  const y = Math.min(window.innerHeight - 130, ev.clientY + 14);
+  tip.style.left = Math.max(8, x) + "px";
+  tip.style.top = Math.max(8, y) + "px";
+}
+function hideTip() { $("tooltip").style.display = "none"; }
+
+function queryParams(extra = {}) {
+  return new URLSearchParams({
+    game: state.game,
+    window: state.window,
+    period: state.period,
+    verdict: state.verdict,
+    lang: state.lang,
+    update_only: state.updateOnly ? "1" : "0",
+    ...extra,
+  }).toString();
+}
+
+async function init() {
+  state.meta = await (await fetch("/api/meta")).json();
+  applyGameDefaults("nms");
+  bindControls();
+  await refreshAll();
+}
+
+function applyGameDefaults(gameKey) {
+  state.game = gameKey;
+  const g = state.meta[gameKey];
+  state.window = g.default_window;
+  state.team = "";
+  state.topic = "";
+  state.week = "";
+  state.offset = 0;
+  state.selectedTrendTopics = null;
+
+  $("gameSubtitle").textContent = `${g.name} (AppID ${g.appid}) · ${g.subtitle}`;
+  $("windowSelect").innerHTML = g.windows.map(w =>
+    `<option value="${esc(w.id)}" ${w.id === state.window ? "selected" : ""}>${esc(w.label)}</option>`
+  ).join("");
+  $("teamFilter").innerHTML = `<option value="">All teams</option>` +
+    g.teams.map(t => `<option value="${esc(t)}">${esc(t)}</option>`).join("");
+  $("topicFilter").innerHTML = `<option value="">All topics</option>` +
+    g.topics.map(t => `<option value="${esc(t.name)}">${esc(t.name)} — ${esc(t.label)}</option>`).join("");
+}
+
+function bindControls() {
+  document.querySelectorAll("#gameSwitch button").forEach(b => {
+    b.onclick = async () => {
+      if (b.dataset.game === state.game) return;
+      document.querySelectorAll("#gameSwitch button").forEach(x => x.classList.toggle("on", x === b));
+      applyGameDefaults(b.dataset.game);
+      await refreshAll();
+    };
+  });
+
+  $("windowSelect").onchange = async e => {
+    state.window = e.target.value;
+    state.week = "";
+    state.offset = 0;
+    state.selectedTrendTopics = null;
+    await refreshAll();
+  };
+
+  document.querySelectorAll("#navTabs button").forEach(b => {
+    b.onclick = () => switchTab(b.dataset.tab);
+  });
+
+  document.querySelectorAll("#periodSeg button").forEach(b => {
+    b.onclick = async () => {
+      state.period = b.dataset.v;
+      state.offset = 0;
+      document.querySelectorAll("#periodSeg button").forEach(x => x.classList.toggle("on", x === b));
+      await refreshSummaryAndReviews();
+    };
+  });
+
+  document.querySelectorAll("#verdictSeg button").forEach(b => {
+    b.onclick = async () => {
+      state.verdict = b.dataset.v;
+      state.offset = 0;
+      document.querySelectorAll("#verdictSeg button").forEach(x => x.classList.toggle("on", x === b));
+      await refreshSummaryAndReviews();
+    };
+  });
+
+  $("langSelect").onchange = async e => {
+    state.lang = e.target.value;
+    state.offset = 0;
+    await refreshSummaryAndReviews();
+  };
+
+  $("updateOnly").onchange = async e => {
+    state.updateOnly = e.target.checked;
+    state.offset = 0;
+    await refreshSummaryAndReviews();
+  };
+
+  document.querySelectorAll("#topicSortSeg button").forEach(b => {
+    b.onclick = () => {
+      state.topicSort = b.dataset.sort;
+      document.querySelectorAll("#topicSortSeg button").forEach(x => x.classList.toggle("on", x === b));
+      if (state.summary) renderTopicViews(state.summary);
+    };
+  });
+
+  $("toggleAllTopics").onclick = () => {
+    state.showAllTopics = !state.showAllTopics;
+    $("toggleAllTopics").textContent = state.showAllTopics ? "Show top 6" : "Show all 14";
+    if (state.summary) renderTopicViews(state.summary);
+  };
+
+  document.querySelectorAll("#weeklyScopeSeg button").forEach(b => {
+    b.onclick = () => {
+      state.weeklyScope = b.dataset.scope;
+      document.querySelectorAll("#weeklyScopeSeg button").forEach(x => x.classList.toggle("on", x === b));
+      if (state.summary) renderWeeklyVolumeChart(state.summary);
+    };
+  });
+
+  $("teamFilter").onchange = async e => {
+    state.team = e.target.value;
+    if (state.team) state.topic = "";
+    $("topicFilter").value = state.topic;
+    state.offset = 0;
+    renderChips();
+    await loadReviews();
+  };
+
+  $("topicFilter").onchange = async e => {
+    state.topic = e.target.value;
+    if (state.topic) state.team = "";
+    $("teamFilter").value = state.team;
+    state.offset = 0;
+    renderChips();
+    await loadReviews();
+  };
+
+  $("sortSelect").onchange = async e => {
+    state.sort = e.target.value;
+    state.offset = 0;
+    await loadReviews();
+  };
+
+  let searchTimer = null;
+  $("searchInput").oninput = e => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(async () => {
+      state.q = e.target.value;
+      state.offset = 0;
+      await loadReviews();
+    }, 260);
+  };
+
+  $("clearDrillBtn").onclick = async () => {
+    state.team = "";
+    state.topic = "";
+    state.week = "";
+    state.q = "";
+    state.offset = 0;
+    $("teamFilter").value = "";
+    $("topicFilter").value = "";
+    $("searchInput").value = "";
+    renderChips();
+    await loadReviews();
+  };
+
+  $("prevPage").onclick = async () => {
+    if (state.offset >= state.limit) { state.offset -= state.limit; await loadReviews(); }
+  };
+  $("nextPage").onclick = async () => {
+    state.offset += state.limit;
+    await loadReviews();
+  };
+}
+
+function switchTab(tab) {
+  state.tab = tab;
+  document.querySelectorAll("#navTabs button").forEach(x => x.classList.toggle("on", x.dataset.tab === tab));
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("on"));
+  $("view-" + tab).classList.add("on");
+  $("globalFilters").style.display = tab === "validation" ? "none" : "flex";
+  if (tab === "reviews") loadReviews();
+}
+
+function drillDown({ team = "", topic = "", week = "" }) {
+  state.team = team;
+  state.topic = topic;
+  state.week = week;
+  state.offset = 0;
+  $("teamFilter").value = team;
+  $("topicFilter").value = topic;
+  renderChips();
+  switchTab("reviews");
+}
+
+function renderChips() {
+  const chips = [];
+  if (state.team) chips.push({ key: "team", label: `Team: ${state.team}` });
+  if (state.topic) chips.push({ key: "topic", label: `Topic: ${state.topic}` });
+  if (state.week) chips.push({ key: "week", label: `Week of ${state.week}` });
+  $("activeChips").innerHTML = chips.map(c =>
+    `<span class="chip">${esc(c.label)} <button data-k="${c.key}" title="Clear">&times;</button></span>`
+  ).join("");
+  document.querySelectorAll("#activeChips button").forEach(b => {
+    b.onclick = async () => {
+      state[b.dataset.k] = "";
+      if (b.dataset.k === "team") $("teamFilter").value = "";
+      if (b.dataset.k === "topic") $("topicFilter").value = "";
+      state.offset = 0;
+      renderChips();
+      if (state.tab === "reviews") await loadReviews();
+    };
+  });
+}
+
+async function refreshAll() {
+  renderValidation();
+  await refreshSummaryAndReviews();
+}
+
+async function refreshSummaryAndReviews() {
+  const res = await fetch(`/api/summary?${queryParams()}`);
+  state.summary = await res.json();
+  renderTriage(state.summary);
+  renderWeekly(state.summary);
+  renderChips();
+  if (state.tab === "reviews") await loadReviews();
+}
+
+function sortedTopics(s) {
+  const items = [...s.topics];
+  if (state.topicSort === "delta") {
+    items.sort((a, b) => (b.delta_pp - a.delta_pp) || (b.count - a.count));
+  } else if (state.topicSort === "helpful") {
+    items.sort((a, b) => (b.helpful_votes - a.helpful_votes) || (b.count - a.count));
+  } else {
+    items.sort((a, b) => (b.count - a.count) || (b.delta_pp - a.delta_pp));
+  }
+  return items;
+}
+
+function renderTriage(s) {
+  const c = s.counts;
+  const topTeam = s.teams[0];
+  const topTopic = [...s.topics].sort((a, b) => b.count - a.count)[0];
+
+  const negDelta = (c.after_neg_share != null && c.before_neg_share != null)
+    ? (c.after_neg_share - c.before_neg_share) * 100 : null;
+  const negDeltaStr = negDelta == null ? "" : (negDelta >= 0 ? `+${negDelta.toFixed(1)} pp` : `${negDelta.toFixed(1)} pp`);
+  const verdictLabel = c.verdict_filter === "negative"
+    ? `<span class="pill neg">Showing Negative only</span>`
+    : (c.verdict_filter === "positive" ? `<span class="pill pos">Showing Positive only</span>` : "");
+
+  $("kpiGrid").innerHTML = `
+    <div class="card kpi">
+      <div class="label">Reviews in Selection</div>
+      <div class="val">${fmt(c.filtered_rows)}</div>
+      <div class="foot">
+        <span>${fmt(c.any_topic_count)} with &ge;1 topic (${pct(c.any_topic_share)})</span>
+        ${c.positive_with_topic ? `<span class="pill ok">${fmt(c.positive_with_topic)} in positive</span>` : ""}
+      </div>
+    </div>
+    <div class="card kpi">
+      <div class="label">Window Negative Rate</div>
+      <div class="val" style="color: var(--red)">${pct(c.negative_share_all)}</div>
+      <div class="foot">
+        <span>Before ${pct(c.before_neg_share)} &rarr; After ${pct(c.after_neg_share)}</span>
+        ${negDeltaStr ? `<span class="pill ${negDelta > 0 ? "neg" : "pos"}">${negDeltaStr}</span>` : ""}
+        ${verdictLabel}
+      </div>
+    </div>
+    <div class="card kpi ${topTopic && topTopic.count ? "clickable" : ""}" id="kpiTopTopic">
+      <div class="label">#1 Complaint Topic</div>
+      <div class="val" style="font-size:19px">${topTopic && topTopic.count ? esc(topTopic.label) : "—"}</div>
+      <div class="foot">
+        ${topTopic && topTopic.count
+          ? `<span class="pill team">${esc(topTopic.team)}</span>
+             <span><b>${pct(topTopic.share)}</b> (${fmt(topTopic.count)})</span>
+             <span class="pill ${topTopic.delta_pp > 0 ? "neg" : "pos"}">${topTopic.delta_pp >= 0 ? "+" : ""}${topTopic.delta_pp.toFixed(1)} pp</span>`
+          : `<span>No matching topics</span>`}
+      </div>
+    </div>
+    <div class="card kpi ${topTeam && topTeam.count ? "clickable" : ""}" id="kpiTopTeam">
+      <div class="label">#1 Priority Team</div>
+      <div class="val">${topTeam && topTeam.count ? esc(topTeam.team) : "—"}</div>
+      <div class="foot">
+        ${topTeam && topTeam.count
+          ? `<span><b>${pct(topTeam.share)}</b> of reviews · ${fmt(topTeam.helpful_votes)} helpful</span>
+             <span class="pill ${topTeam.delta_pp > 0 ? "neg" : "pos"}">${topTeam.delta_pp >= 0 ? "+" : ""}${topTeam.delta_pp.toFixed(1)} pp</span>`
+          : `<span>No matching complaints</span>`}
+      </div>
+    </div>
+  `;
+
+  if (topTopic && topTopic.count) $("kpiTopTopic").onclick = () => drillDown({ topic: topTopic.name });
+  if (topTeam && topTeam.count) $("kpiTopTeam").onclick = () => drillDown({ team: topTeam.team });
+
+  renderTopicViews(s);
+
+  $("teamTable").innerHTML = s.teams.map(t => {
+    const dSign = t.delta_pp >= 0 ? "+" : "";
+    const dCls = t.delta_pp > 1 ? "neg" : (t.delta_pp < -1 ? "pos" : "");
+    return `<tr class="hoverable" data-team="${esc(t.team)}">
+      <td>
+        <b>${esc(t.team)}</b>
+        <div class="sub">${t.topics.slice(0, 3).map(x => esc(x)).join(", ")}${t.topics.length > 3 ? ` +${t.topics.length - 3}` : ""}</div>
+      </td>
+      <td class="num">
+        <div class="bar-wrap"><div class="bar-fill" style="width:${t.priority_score}%"></div></div>
+        <span style="margin-left:5px;font-weight:600">${t.priority_score.toFixed(0)}</span>
+      </td>
+      <td class="num">${fmt(t.count)}</td>
+      <td class="num">${pct(t.share)}</td>
+      <td class="num"><span class="pill ${dCls}">${dSign}${t.delta_pp.toFixed(1)} pp</span></td>
+    </tr>`;
+  }).join("");
+
+  document.querySelectorAll("#teamTable tr").forEach(tr => {
+    tr.onclick = () => drillDown({ team: tr.dataset.team });
+  });
+
+  $("langTable").innerHTML = s.languages.map(l => `
+    <tr>
+      <td><b>${esc(l.language)}</b></td>
+      <td class="num">${fmt(l.reviews)}</td>
+      <td class="num">${pct(l.selection_share)}</td>
+      <td class="num">${pct(l.negative_share)}</td>
+      <td>${l.labelled ? `<span class="pill ok">EN/ZH</span>` : `<span class="pill">Unlabelled</span>`}</td>
+    </tr>
+  `).join("");
+}
+
+function renderTopicViews(s) {
+  const ordered = sortedTopics(s);
+  const visible = state.showAllTopics ? ordered : ordered.slice(0, 6);
+  const maxShare = Math.max(0.05, ...ordered.map(t => t.share));
+
+  $("topicSpotlight").innerHTML = visible.length ? visible.map((t, idx) => {
+    const rising = t.delta_pp > 1;
+    const dSign = t.delta_pp >= 0 ? "+" : "";
+    const dCls = rising ? "neg" : (t.delta_pp < -1 ? "pos" : "");
+    const barW = Math.min(100, (t.share / maxShare) * 100);
+    return `<div class="topic-row ${idx < 3 ? "top3" : ""} ${rising ? "rising" : ""}" data-topic="${esc(t.name)}">
+      <div class="topic-row-head">
+        <div class="topic-title">
+          <span class="topic-rank">#${idx + 1}</span>
+          <span class="topic-name">${esc(t.label)}</span>
+          <span class="pill team">${esc(t.team)}</span>
+        </div>
+        <div class="topic-metrics">
+          <span class="pill ${dCls}">${dSign}${t.delta_pp.toFixed(1)} pp</span>
+          <span class="topic-share">${pct(t.share)}</span>
+        </div>
+      </div>
+      <div class="topic-bar-bg"><div class="topic-bar-fill" style="width:${barW}%"></div></div>
+      <div class="topic-sub">
+        <span><b>${fmt(t.count)}</b> reviews · Before ${pct(t.before_share)} &rarr; After ${pct(t.after_share)}</span>
+        <span>${fmt(t.helpful_votes)} helpful votes${t.f1 != null ? ` · Hand F1 ${t.f1.toFixed(2)}` : ""}</span>
+      </div>
+    </div>`;
+  }).join("") : `<div class="empty">No matching topics.</div>`;
+
+  document.querySelectorAll(".topic-row").forEach(el => {
+    el.onclick = () => drillDown({ topic: el.dataset.topic });
+  });
+
+  renderDumbbellChart(ordered.slice(0, state.showAllTopics ? 14 : 8));
+}
+
+function renderDumbbellChart(items) {
+  const W = 560, rowH = 30, padL = 172, padR = 54, padT = 12, padB = 26;
+  const H = padT + items.length * rowH + padB;
+  const maxVal = Math.max(0.08, ...items.map(t => Math.max(t.before_share, t.after_share))) * 1.12;
+  const x = v => padL + (v / maxVal) * (W - padL - padR);
+
+  let gridSvg = "";
+  for (let i = 0; i <= 4; i++) {
+    const val = (maxVal * i) / 4;
+    const tx = x(val);
+    gridSvg += `<line x1="${tx}" y1="${padT}" x2="${tx}" y2="${H - padB}" stroke="#2a313e" stroke-width="1"/>`;
+    gridSvg += `<text x="${tx}" y="${H - 8}" text-anchor="middle" font-size="11" fill="#768091">${(val * 100).toFixed(0)}%</text>`;
+  }
+
+  const rowsSvg = items.map((t, idx) => {
+    const y = padT + idx * rowH + rowH / 2;
+    const x1 = x(t.before_share), x2 = x(t.after_share);
+    const rose = t.after_share >= t.before_share;
+    const col = rose ? "#f05a55" : "#34c77b";
+    const dStr = `${t.delta_pp >= 0 ? "+" : ""}${t.delta_pp.toFixed(1)} pp`;
+    return `<g class="db-row" data-topic="${esc(t.name)}" style="cursor:pointer">
+      <rect x="0" y="${y - rowH / 2}" width="${W}" height="${rowH}" fill="transparent"/>
+      <text x="${padL - 10}" y="${y + 4}" text-anchor="end" font-size="12" fill="#e8ecf3" font-weight="500">${esc(t.label)}</text>
+      <line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" stroke="${col}" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="${x1}" cy="${y}" r="4.5" fill="#1c212b" stroke="#8b949e" stroke-width="2"/>
+      <circle cx="${x2}" cy="${y}" r="5" fill="${col}"/>
+      <text x="${W - 4}" y="${y + 4}" text-anchor="end" font-size="11" font-weight="600" fill="${col}">${dStr}</text>
+    </g>`;
+  }).join("");
+
+  $("dumbbellChart").innerHTML = `<svg viewBox="0 0 ${W} ${H}">${gridSvg}${rowsSvg}</svg>`;
+  document.querySelectorAll(".db-row").forEach(el => {
+    const t = items.find(x => x.name === el.dataset.topic);
+    el.onmousemove = ev => showTip(
+      `<b>${esc(t.label)}</b> (${esc(t.team)})<br>Before: ${pct(t.before_share)} &rarr; After: ${pct(t.after_share)} (${t.delta_pp >= 0 ? "+" : ""}${t.delta_pp.toFixed(1)} pp)<br>Count: ${fmt(t.count)} · Helpful votes: ${fmt(t.helpful_votes)}`,
+      ev
+    );
+    el.onmouseleave = hideTip;
+    el.onclick = () => { hideTip(); drillDown({ topic: t.name }); };
+  });
+}
+
+function renderWeekly(s) {
+  renderWeeklyVolumeChart(s);
+  renderWeeklyTopicChart(s);
+  renderNewsFeed(s);
+  renderUpdateContextCard();
+}
+
+function renderWeeklyVolumeChart(s) {
+  const g = state.meta[state.game];
+  const useWindow = state.weeklyScope === "window";
+  const rows = useWindow ? s.weekly : g.weekly_all;
+  if (!rows.length) {
+    $("weeklyVolumeChart").innerHTML = `<div class="empty">No weekly data available.</div>`;
+    return;
+  }
+
+  $("weeklyVolSub").textContent = useWindow
+    ? `Active window (${s.window.window_start} to ${s.window.window_end}) · Click any week bar to inspect reviews`
+    : `Full collected Steam history (${rows.length} weeks)`;
+
+  const W = 1120, H = 285, padL = 58, padR = 20, padT = 32, padB = 38;
+  const plotW = W - padL - padR, plotH = H - padT - padB;
+  const maxRev = Math.max(10, ...rows.map(r => Number(r.reviews) || 0)) * 1.1;
+  const barW = plotW / rows.length;
+  const y = v => padT + plotH - (v / maxRev) * plotH;
+
+  let grid = "";
+  for (let i = 0; i <= 4; i++) {
+    const val = (maxRev * i) / 4;
+    const py = y(val);
+    grid += `<line x1="${padL}" y1="${py}" x2="${W - padR}" y2="${py}" stroke="#2a313e" stroke-width="1"/>`;
+    grid += `<text x="${padL - 8}" y="${py + 4}" text-anchor="end" font-size="11" fill="#768091">${fmt(Math.round(val))}</text>`;
+  }
+
+  const bars = rows.map((r, i) => {
+    const rev = Number(r.reviews) || 0;
+    const neg = Number(r.negative) || 0;
+    const pos = Math.max(0, rev - neg);
+    const x0 = padL + i * barW;
+    const wBar = Math.max(1.2, barW * 0.78);
+    const hNeg = (neg / maxRev) * plotH;
+    const hPos = (pos / maxRev) * plotH;
+    const yNeg = padT + plotH - hNeg;
+    const yPos = yNeg - hPos;
+    return `<g class="wk-bar" data-idx="${i}" style="cursor:${useWindow ? "pointer" : "default"}">
+      <rect x="${x0}" y="${yPos}" width="${wBar}" height="${hPos}" fill="#34c77b"/>
+      <rect x="${x0}" y="${yNeg}" width="${wBar}" height="${hNeg}" fill="#f05a55"/>
+      <rect x="${x0}" y="${padT}" width="${barW}" height="${plotH}" fill="transparent"/>
+    </g>`;
+  }).join("");
+
+  const events = state.game === "nms"
+    ? g.windows.map(w => ({ date: w.date, label: w.id }))
+    : g.versions.filter(v => v.kind === "major").map(v => ({ date: v.date, label: v.version === "7.2.0" ? "7.2.0 + EAC" : v.version }));
+
+  let markers = "";
+  events.forEach(ev => {
+    const idx = rows.findIndex((r, i) => {
+      const next = rows[i + 1];
+      return r.week_start <= ev.date && (!next || next.week_start > ev.date);
+    });
+    if (idx >= 0) {
+      const mx = padL + idx * barW;
+      markers += `<line x1="${mx}" y1="${padT - 8}" x2="${mx}" y2="${padT + plotH}" stroke="#e8ecf3" stroke-width="1.2" stroke-dasharray="4,3"/>`;
+      markers += `<text x="${mx + 4}" y="${padT - 12}" font-size="11" font-weight="600" fill="#e8ecf3">${esc(ev.label)}</text>`;
+    }
+  });
+
+  const step = Math.max(1, Math.ceil(rows.length / 10));
+  let xTicks = "";
+  for (let i = 0; i < rows.length; i += step) {
+    const tx = padL + i * barW + barW / 2;
+    xTicks += `<text x="${tx}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#768091">${esc(rows[i].week_start)}</text>`;
+  }
+
+  $("weeklyVolumeChart").innerHTML = `<svg viewBox="0 0 ${W} ${H}">${grid}${bars}${markers}${xTicks}</svg>`;
+  document.querySelectorAll(".wk-bar").forEach(el => {
+    const r = rows[+el.dataset.idx];
+    el.onmousemove = ev => showTip(
+      `<b>Week of ${esc(r.week_start)}</b><br>Total: ${fmt(r.reviews)} · Negative: ${fmt(r.negative)} (${pct(r.negative_share)})${useWindow ? "<br><i>Click to explore reviews from this week</i>" : ""}`,
+      ev
+    );
+    el.onmouseleave = hideTip;
+    if (useWindow) el.onclick = () => { hideTip(); drillDown({ week: r.week_start }); };
+  });
+}
+
+function renderWeeklyTopicChart(s) {
+  const rows = s.weekly;
+  if (!rows.length) {
+    $("weeklyTopicChart").innerHTML = `<div class="empty">No weekly topic rows.</div>`;
+    return;
+  }
+  const ranked = [...s.topics].sort((a, b) => b.count - a.count);
+  if (!state.selectedTrendTopics) state.selectedTrendTopics = new Set(ranked.slice(0, 5).map(t => t.name));
+
+  const colorFor = {};
+  ranked.forEach((t, i) => { colorFor[t.name] = PALETTE[i % PALETTE.length]; });
+
+  $("topicTrendLegend").innerHTML = ranked.slice(0, 8).map(t => {
+    const on = state.selectedTrendTopics.has(t.name);
+    return `<span class="legend-item" data-t="${esc(t.name)}" style="opacity:${on ? 1 : 0.4}">
+      <span class="swatch" style="background:${colorFor[t.name]}"></span> ${esc(t.label)}
+    </span>`;
+  }).join("");
+
+  document.querySelectorAll("#topicTrendLegend .legend-item").forEach(el => {
+    el.onclick = () => {
+      const t = el.dataset.t;
+      if (state.selectedTrendTopics.has(t)) {
+        if (state.selectedTrendTopics.size > 1) state.selectedTrendTopics.delete(t);
+      } else state.selectedTrendTopics.add(t);
+      renderWeeklyTopicChart(s);
+    };
+  });
+
+  const active = [...state.selectedTrendTopics];
+  const W = 580, H = 265, padL = 46, padR = 16, padT = 20, padB = 34;
+  const plotW = W - padL - padR, plotH = H - padT - padB;
+  let maxShare = 0.05;
+  rows.forEach(r => active.forEach(t => { if (r.topics[t] != null) maxShare = Math.max(maxShare, r.topics[t]); }));
+  maxShare *= 1.15;
+
+  const x = i => padL + (rows.length === 1 ? plotW / 2 : (i / (rows.length - 1)) * plotW);
+  const y = v => padT + plotH - (v / maxShare) * plotH;
+
+  let grid = "";
+  for (let i = 0; i <= 4; i++) {
+    const val = (maxShare * i) / 4;
+    const py = y(val);
+    grid += `<line x1="${padL}" y1="${py}" x2="${W - padR}" y2="${py}" stroke="#2a313e" stroke-width="1"/>`;
+    grid += `<text x="${padL - 6}" y="${py + 4}" text-anchor="end" font-size="11" fill="#768091">${(val * 100).toFixed(0)}%</text>`;
+  }
+
+  let lines = "";
+  active.forEach(t => {
+    const pts = rows.map((r, i) => r.topics[t] != null ? `${x(i)},${y(r.topics[t])}` : null).filter(Boolean);
+    if (pts.length > 1) lines += `<polyline fill="none" stroke="${colorFor[t]}" stroke-width="2.2" points="${pts.join(" ")}"/>`;
+    rows.forEach((r, i) => {
+      if (r.topics[t] != null) lines += `<circle cx="${x(i)}" cy="${y(r.topics[t])}" r="3.2" fill="${colorFor[t]}" class="wt-pt" data-t="${esc(t)}" data-i="${i}"/>`;
+    });
+  });
+
+  const updDate = s.window.date;
+  const uIdx = rows.findIndex((r, i) => {
+    const next = rows[i + 1];
+    return r.week_start <= updDate && (!next || next.week_start > updDate);
+  });
+  let marker = "";
+  if (uIdx >= 0) {
+    const ux = x(uIdx);
+    marker = `<line x1="${ux}" y1="${padT}" x2="${ux}" y2="${padT + plotH}" stroke="#e8ecf3" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <text x="${ux + 4}" y="${padT + 11}" font-size="10.5" font-weight="600" fill="#e8ecf3">${esc(updDate)}</text>`;
+  }
+
+  const step = Math.max(1, Math.ceil(rows.length / 6));
+  let xTicks = "";
+  for (let i = 0; i < rows.length; i += step) {
+    xTicks += `<text x="${x(i)}" y="${H - 10}" text-anchor="middle" font-size="10.5" fill="#768091">${esc(rows[i].week_start.slice(5))}</text>`;
+  }
+
+  $("weeklyTopicChart").innerHTML = `<svg viewBox="0 0 ${W} ${H}">${grid}${marker}${lines}${xTicks}</svg>`;
+  document.querySelectorAll(".wt-pt").forEach(el => {
+    const r = rows[+el.dataset.i];
+    const tName = el.dataset.t;
+    const tInfo = state.meta[state.game].topics.find(x => x.name === tName);
+    el.onmousemove = ev => showTip(
+      `<b>${esc(tInfo ? tInfo.label : tName)}</b><br>Week of ${esc(r.week_start)}: ${pct(r.topics[tName])} (${fmt(r.counts[tName])} / ${fmt(r.labelled)} labelled)`,
+      ev
+    );
+    el.onmouseleave = hideTip;
+  });
+}
+
+function renderNewsFeed(s) {
+  const g = state.meta[state.game];
+  const start = s.window.window_start, end = s.window.window_end;
+  const inWin = g.news.filter(n => n.date >= start && n.date <= end);
+  const items = inWin.length ? inWin : g.news.slice(0, 20);
+  $("newsSub").textContent = inWin.length
+    ? `${inWin.length} Steam announcements inside ${start} to ${end}`
+    : `No launch posts inside ${start}–${end}; showing latest announcements`;
+  $("newsList").innerHTML = items.length ? items.map(n => `
+    <div class="news-item">
+      <span class="news-date">${esc(n.date)}</span>
+      <div>
+        <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>
+        ${n.is_patchnotes === "True" ? ` <span class="pill ok">Patch notes</span>` : ""}
+      </div>
+    </div>
+  `).join("") : `<div class="empty">No announcements found.</div>`;
+}
+
+function renderUpdateContextCard() {
+  const g = state.meta[state.game];
+  if (state.game === "nms" && g.profile.length) {
+    $("updateContextCard").innerHTML = `
+      <div class="card-head"><div><h2>All 5 No Man's Sky Update Windows</h2><div class="sub">Click any update row to switch the active dashboard window</div></div></div>
+      <table><thead><tr><th>Update</th><th>Release Date</th><th class="num">Reviews</th><th class="num">Before Neg</th><th class="num">After Neg</th><th class="num">Edited Later</th></tr></thead>
+      <tbody>${g.profile.map(p => `
+        <tr class="hoverable" data-win="${esc(p.update)}">
+          <td><b>${esc(p.update)}</b></td>
+          <td>${esc(p.date)}</td>
+          <td class="num">${fmt(p.reviews)}</td>
+          <td class="num">${pct(p.negative_share_before)}</td>
+          <td class="num">${pct(p.negative_share_after)}</td>
+          <td class="num">${pct(p.share_edited_later)}</td>
+        </tr>`).join("")}</tbody></table>`;
+    document.querySelectorAll("#updateContextCard tr[data-win]").forEach(tr => {
+      tr.onclick = async () => {
+        state.window = tr.dataset.win;
+        $("windowSelect").value = state.window;
+        await refreshAll();
+      };
+    });
+  } else if (state.game === "hd2" && g.versions.length) {
+    $("updateContextCard").innerHTML = `
+      <div class="card-head"><div><h2>Helldivers 2 Versions in Window (Backtest)</h2><div class="sub">Major updates vs patches across 7.0.0 – 7.2.3</div></div></div>
+      <table><thead><tr><th>Version</th><th>Date</th><th>Kind</th><th>Title</th></tr></thead>
+      <tbody>${g.versions.map(v => `
+        <tr>
+          <td><b>${esc(v.version)}</b></td>
+          <td>${esc(v.date)}</td>
+          <td><span class="pill ${v.kind === "major" ? "neg" : ""}">${esc(v.kind)}</span></td>
+          <td><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></td>
+        </tr>`).join("")}</tbody></table>`;
+  } else {
+    $("updateContextCard").innerHTML = "";
+  }
+}
+
+async function loadReviews() {
+  $("reviewList").innerHTML = `<div class="empty">Loading reviews...</div>`;
+  const qs = queryParams({
+    team: state.team,
+    topic: state.topic,
+    week: state.week,
+    q: state.q,
+    sort: state.sort,
+    limit: state.limit,
+    offset: state.offset,
+  });
+  const data = await (await fetch(`/api/reviews?${qs}`)).json();
+  const from = data.total ? data.offset + 1 : 0;
+  const to = Math.min(data.total, data.offset + data.items.length);
+  $("reviewStatsLine").textContent = `Showing ${fmt(from)}–${fmt(to)} of ${fmt(data.total)} matching reviews`;
+  $("pageInfo").textContent = `Page ${Math.floor(data.offset / data.limit) + 1} of ${Math.max(1, Math.ceil(data.total / data.limit))}`;
+  $("prevPage").disabled = data.offset <= 0;
+  $("nextPage").disabled = data.offset + data.limit >= data.total;
+
+  if (!data.items.length) {
+    $("reviewList").innerHTML = `<div class="empty">No reviews match the current filters.</div>`;
+    return;
+  }
+
+  $("reviewList").innerHTML = data.items.map(r => {
+    const tQuery = encodeURIComponent((r.review || "").slice(0, 2000));
+    return `<div class="rev-card">
+      <div class="rev-meta">
+        <span class="pill ${r.voted_up ? "pos" : "neg"}">${r.voted_up ? "Recommended" : "Not Recommended"}</span>
+        <span class="pill">${esc(r.created)}</span>
+        <span class="pill">${r.is_after ? "After update" : "Before update"}</span>
+        <span class="pill">${esc(r.language)}</span>
+        <span class="pill">${r.playtime_h} h played</span>
+        <span class="pill">${fmt(r.votes_up)} helpful</span>
+        ${r.update_mention ? `<span class="pill warn">Mentions update</span>` : ""}
+        ${r.edited_after_window ? `<span class="pill warn">Edited after window</span>` : (r.edited ? `<span class="pill">Edited</span>` : "")}
+        ${r.refunded ? `<span class="pill neg">Refunded</span>` : ""}
+        ${r.steam_deck ? `<span class="pill">Steam Deck</span>` : ""}
+      </div>
+      <div class="rev-text">${esc(r.review)}</div>
+      <div class="rev-foot">
+        ${r.teams.map(tm => `<span class="pill team clickable" data-drill-team="${esc(tm)}">${esc(tm)}</span>`).join("")}
+        ${r.topics.map(tp => `<span class="pill clickable" data-drill-topic="${esc(tp)}">${esc(tp)}</span>`).join("")}
+        ${!r.topics.length ? `<span class="sub">No keyword topic matched</span>` : ""}
+        ${r.language !== "english" ? `<a style="margin-left:auto;font-size:12px" href="https://translate.google.com/?sl=auto&tl=en&text=${tQuery}&op=translate" target="_blank" rel="noopener">Translate &rarr;</a>` : ""}
+      </div>
+    </div>`;
+  }).join("");
+
+  document.querySelectorAll("[data-drill-team]").forEach(el => { el.onclick = () => drillDown({ team: el.dataset.drillTeam }); });
+  document.querySelectorAll("[data-drill-topic]").forEach(el => { el.onclick = () => drillDown({ topic: el.dataset.drillTopic }); });
+}
+
+function renderValidation() {
+  const g = state.meta[state.game];
+  const ev = g.eval_summary || {};
+  const kw = ev.topics_keyword_languages || {};
+  const comp = ev.complaint_detection || {};
+  const agr = ev.agreement_before_adjudication || {};
+  const base = comp.negative_review_baseline || {};
+  const anyT = comp.any_keyword_topic || {};
+
+  $("evalKpiGrid").innerHTML = `
+    <div class="card kpi">
+      <div class="label">Hand-Labeled Sample</div>
+      <div class="val">${fmt(ev.labeled_rows)} / ${fmt(ev.of)}</div>
+      <div class="foot"><span>12 strata (EN/ZH/Other &times; Before/After &times; +/-)</span></div>
+    </div>
+    <div class="card kpi">
+      <div class="label">Keyword Topic F1 (EN + ZH)</div>
+      <div class="val" style="color:var(--green)">${kw.f1 != null ? kw.f1.toFixed(3) : "—"}</div>
+      <div class="foot"><span>Precision ${kw.precision ?? "—"} · Recall ${kw.recall ?? "—"}</span></div>
+    </div>
+    <div class="card kpi">
+      <div class="label">Complaint vs Negative Baseline</div>
+      <div class="val" style="color:var(--green)">P ${anyT.precision ?? "—"} <span style="font-size:15px;color:var(--ink2)">vs ${base.precision ?? "—"}</span></div>
+      <div class="foot"><span>${fmt(comp.complaints_in_positive_reviews)} complaints caught in positive reviews</span></div>
+    </div>
+    <div class="card kpi">
+      <div class="label">Inter-Rater Agreement</div>
+      <div class="val">&kappa; = ${agr.complaint_kappa ?? "—"}</div>
+      <div class="foot"><span>${fmt(agr.reviews)} double-labeled · Exact match ${pct(agr.exact_topic_match, 0)}</span></div>
+    </div>
+  `;
+
+  $("evalTopicTable").innerHTML = g.eval_topics.map(r => {
+    const f1 = r.f1 ? Number(r.f1) : null;
+    const p = r.precision ? Number(r.precision) : null;
+    const rec = r.recall ? Number(r.recall) : null;
+    return `<tr>
+      <td><code>${esc(r.topic)}</code></td>
+      <td class="num">${esc(r.hand)}</td>
+      <td class="num">${esc(r.keyword)}</td>
+      <td class="num">${p != null ? p.toFixed(2) : "—"}</td>
+      <td class="num">${rec != null ? rec.toFixed(2) : "—"}</td>
+      <td class="num">${f1 != null ? `<div class="bar-wrap" style="width:46px"><div class="bar-fill green" style="width:${f1 * 100}%"></div></div> <b>${f1.toFixed(2)}</b>` : "—"}</td>
+      <td class="num">${r.precision_weighted ? Number(r.precision_weighted).toFixed(2) : "—"} / ${r.recall_weighted ? Number(r.recall_weighted).toFixed(2) : "—"}</td>
+    </tr>`;
+  }).join("");
+
+  const byLang = ev.topics_by_language || {};
+  const tk = agr.topic_kappa || {};
+  $("evalLangAndAgreement").innerHTML = `
+    <table>
+      <thead><tr><th>Language Group</th><th class="num">Reviews</th><th class="num">Hand Pairs</th><th class="num">KW Pairs</th><th class="num">Precision</th><th class="num">Recall</th><th class="num">F1</th></tr></thead>
+      <tbody>${Object.entries(byLang).map(([k, v]) => `
+        <tr>
+          <td><b>${esc(k)}</b></td>
+          <td class="num">${fmt(v.reviews)}</td>
+          <td class="num">${fmt(v.hand_topic_pairs)}</td>
+          <td class="num">${fmt(v.keyword_topic_pairs)}</td>
+          <td class="num">${v.precision != null ? v.precision.toFixed(3) : "—"}</td>
+          <td class="num">${v.recall != null ? v.recall.toFixed(3) : "—"}</td>
+          <td class="num">${v.f1 != null ? v.f1.toFixed(3) : "—"}</td>
+        </tr>`).join("")}
+      </tbody>
+    </table>
+    <h3 style="margin:16px 0 8px;font-size:12px;text-transform:uppercase;color:var(--muted)">Per-Topic Cohen's &kappa; (Before Adjudication)</h3>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;">
+      ${Object.entries(tk).map(([t, k]) => `<span class="pill ${k >= 0.7 ? "ok" : (k >= 0.5 ? "warn" : "neg")}"><code>${esc(t)}</code>: ${Number(k).toFixed(2)}</span>`).join("")}
+    </div>
+    <p class="sub" style="margin-top:12px;">Adjudication file: <code>${esc((ev.adjudication || {}).file || "none")}</code> (${fmt((ev.adjudication || {}).rows || 0)} rows settled).</p>
+  `;
+
+  if (state.game === "nms" && g.profile.length) {
+    $("profileSection").innerHTML = `
+      <table>
+        <thead><tr><th>Update</th><th class="num">Reviews</th><th class="num">Languages</th><th class="num">Median Chars</th><th class="num">Median Playtime</th><th class="num">Helpful Share</th><th class="num">Top 1% Vote Share</th><th class="num">Edited Later</th><th class="num">Unedited Neg (Before / After)</th></tr></thead>
+        <tbody>${g.profile.map(p => `
+          <tr>
+            <td><b>${esc(p.update)}</b></td>
+            <td class="num">${fmt(p.reviews)}</td>
+            <td class="num">${fmt(p.languages)}</td>
+            <td class="num">${fmt(p.median_chars)}</td>
+            <td class="num">${p.median_playtime_at_review_h} h</td>
+            <td class="num">${pct(p.share_with_helpful_vote)}</td>
+            <td class="num">${pct(p.top1pct_reviews_share_of_helpful_votes)}</td>
+            <td class="num">${pct(p.share_edited_later)}</td>
+            <td class="num">${pct(p.negative_share_unedited_before)} / ${pct(p.negative_share_unedited_after)}</td>
+          </tr>`).join("")}
+        </tbody>
+      </table>`;
+  } else if (g.profile.length) {
+    const p = g.profile[0];
+    $("profileSection").innerHTML = `
+      <table>
+        <thead><tr><th>Metric</th><th class="num">Value</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Window Reviews</td><td class="num">${fmt(p.reviews)}</td><td>${esc(p.first_review_utc)} to ${esc(p.last_review_utc)}</td></tr>
+          <tr><td>Languages</td><td class="num">${fmt(p.languages)}</td><td>EN + ZH cover ~75% of reviews</td></tr>
+          <tr><td>Negative Share (Before / After 20 Oct)</td><td class="num">${pct(p.negative_share_before_event)} / ${pct(p.negative_share_after_event)}</td><td>Major sentiment reversal at EAC + 7.2.0</td></tr>
+          <tr><td>Median Length / Playtime</td><td class="num">${fmt(p.median_chars)} chars / ${p.median_playtime_at_review_h} h</td><td>${pct(p.share_under_20_chars)} under 20 chars</td></tr>
+          <tr><td>Top 1% Helpful-Vote Concentration</td><td class="num">${pct(p.top1pct_reviews_share_of_helpful_votes)}</td><td>${pct(p.share_with_helpful_vote)} of reviews have &ge;1 helpful vote</td></tr>
+        </tbody>
+      </table>`;
+  }
+}
+
+init();
+</script>
+</body>
+</html>
