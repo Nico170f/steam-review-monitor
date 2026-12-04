@@ -8,7 +8,12 @@ Reads  No Man's Sky: data/nms_updates.csv, data/raw/nms_reviews_<update>.jsonl.g
 Writes outputs/<game>_topic_labels.csv.gz   one row per review: id, window, date, language, verdict,
                                             helpful votes, playtime, then one True/False column per topic
        outputs/<game>_topic_counts.csv      per window: labelled reviews and the share flagged with each
-                                            topic, in negative and in positive reviews
+                                            topic, in negative and in positive reviews, counting each
+                                            review once (weighting = reviews) and by vote weight (votes)
+
+Vote weight: 1 + log(1 + helpful votes). A review nobody marked helpful counts 1, one with 10
+helpful votes about 3.4, one with 1,000 about 7.9. Reviews other players found helpful count more,
+but one viral review cannot swamp a week.
 
 For No Man's Sky the window is the update window the review was pulled for. Helldivers 2 has one
 window, so there it is the latest major update out when the review was written ("before 7.0.0",
@@ -20,6 +25,7 @@ reviews are labelled (labelled = True); other languages get False in every topic
 import argparse
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 import topics
@@ -49,6 +55,11 @@ def load_hd2():
     return d, [f"before {majors['version'].iloc[0]}", *majors["version"]]
 
 
+def vote_weight(votes_up):
+    """1 + log(1 + helpful votes), so 0 votes -> 1, 10 -> 3.4, 1,000 -> 7.9."""
+    return 1 + np.log1p(pd.Series(votes_up).fillna(0).clip(lower=0))
+
+
 GAMES = {"nms": (load_nms, topics), "hd2": (load_hd2, topics_hd2)}
 
 
@@ -64,7 +75,8 @@ def main():
     df = codebook.label(df)
     df["created"] = pd.to_datetime(df["timestamp_created"], unit="s", utc=True).dt.strftime("%Y-%m-%d")
     df["playtime_h"] = (df["author"].map(lambda a: (a or {}).get("playtime_at_review") or 0) / 60).round(1)
-    cols = ["recommendationid", "window", "created", "language", "voted_up", "votes_up",
+    df["vote_weight"] = vote_weight(df["votes_up"]).round(3)
+    cols = ["recommendationid", "window", "created", "language", "voted_up", "votes_up", "vote_weight",
             "weighted_vote_score", "playtime_h", "labelled", *topic_cols, "update_mention", "n_topics"]
     OUT.mkdir(exist_ok=True)
     df[cols].to_csv(OUT / f"{key}_topic_labels.csv.gz", index=False)
@@ -72,12 +84,14 @@ def main():
     lab = df[df["labelled"]]
     rows = []
     for (window, voted_up), g in lab.groupby(["window", "voted_up"], sort=False):
-        row = {"window": window, "verdict": "positive" if voted_up else "negative", "reviews": len(g),
-               "any_topic": round(g["n_topics"].gt(0).mean(), 4)}
-        row.update({n: round(g[f"topic_{n}"].mean(), 4) for n in codebook.NAMES})
-        rows.append(row)
+        for weighting, w in [("reviews", pd.Series(1.0, index=g.index)), ("votes", g["vote_weight"])]:
+            row = {"window": window, "verdict": "positive" if voted_up else "negative", "weighting": weighting,
+                   "reviews": len(g), "any_topic": round((w * g["n_topics"].gt(0)).sum() / w.sum(), 4)}
+            row.update({n: round((w * g[f"topic_{n}"]).sum() / w.sum(), 4) for n in codebook.NAMES})
+            rows.append(row)
     order = {w: i for i, w in enumerate(windows)}
-    counts = pd.DataFrame(rows).sort_values(["window", "verdict"], key=lambda s: s.map(order) if s.name == "window" else s)
+    counts = pd.DataFrame(rows).sort_values(["window", "verdict", "weighting"],
+                                            key=lambda s: s.map(order) if s.name == "window" else s)
     counts.to_csv(OUT / f"{key}_topic_counts.csv", index=False)
     print(f"{len(df)} reviews, {len(lab)} labelled, {lab['n_topics'].gt(0).sum()} with at least one topic")
 
