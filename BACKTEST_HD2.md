@@ -8,7 +8,7 @@ Numbers come from `backtest.py` and `error_analysis.py`. Outputs are in `outputs
 ## Set-up
 
 - Nine versions between 12 Aug and 11 Nov 2026: three major updates (7.0.0, 7.1.0, 7.2.0) and six patches.
-- Ground truth: for each version, the topics its patch notes changed, coded from the full text before any alert was computed (`data/helldivers2_patch_topics.csv`). A "headline" topic is in the post's intro or highlights, or in the same-day anti-cheat announcement. A "listed" topic appears only in the body.
+- Ground truth: for each version, the topics its patch notes changed, coded from the full text before any alert was computed (`data/helldivers2_patch_topics.csv`). A "headline" topic is in the post's intro or highlights, or in the same-day anti-cheat announcement. A "listed" topic appears only in the body. Checked by Casper on 4 Dec, after the results were seen: all 33 quotes were found in the notes or the anti-cheat post, no missing changes, and the six judgement calls (7.1.0 headline topics; 7.2.0 mods, cheaters and monetisation as headline; 7.0.0 performance, 7.1.0 connection and content as listed) were kept. No row changed. Viktor checks it independently.
 - Weekly topic shares are taken over English and Simplified Chinese reviews (Monday to Sunday, 20 Jul to 15 Nov, 17 weeks).
 - Stand-in rule: a topic alerts when its share is at least 1.5 times its average over the previous four weeks, with z ≥ 3 and at least 10 reviews. Alerts are ranked by that ratio (lift).
 - Baseline: the same rule on the weekly share of negative reviews.
@@ -134,7 +134,7 @@ Suggestion for the team series: date reviews by last edit (`timestamp_updated`),
 ## Limits to state in the report
 
 - Nine cases, three of them major. These are cases, not a statistical test.
-- The ground truth was coded by one person (draft to be checked by a second, after the alert rule is final).
+- The ground truth was drafted from the notes before any alert was computed, then checked by Casper (no changes). Viktor's independent check comes after his alert rule was final; agreement between the two checks goes here.
 - Topic shares rest on keywords with precision 0.68 and recall 0.77 (English and Chinese). Those numbers come after Viktor tuned the keywords on the same 200 hand labels, so they are optimistic. Before tuning: 0.645 and 0.697.
 - Other languages (about 25% of reviews) have no topics.
 - 7.0.0 has three weeks of history before it in the window.
