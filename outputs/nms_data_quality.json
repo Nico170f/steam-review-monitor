@@ -1,0 +1,65 @@
+{
+ "game": "nms",
+ "reviews": 45773,
+ "windows": {
+  "Foundation": 7091,
+  "Atlas Rises": 5207,
+  "NEXT": 18316,
+  "Beyond": 7758,
+  "Expeditions": 7401
+ },
+ "problems": {
+  "duplicate_id": {
+   "reviews": 0,
+   "share": 0.0,
+   "share_of_negative": 0.0
+  },
+  "empty": {
+   "reviews": 54,
+   "share": 0.0012,
+   "share_of_negative": 0.0002
+  },
+  "short": {
+   "reviews": 8287,
+   "share": 0.181,
+   "share_of_negative": 0.1545
+  },
+  "has_markup": {
+   "reviews": 671,
+   "share": 0.0147,
+   "share_of_negative": 0.0142
+  },
+  "edited_later": {
+   "reviews": 10243,
+   "share": 0.2238,
+   "share_of_negative": 0.1318
+  },
+  "no_playtime": {
+   "reviews": 79,
+   "share": 0.0017,
+   "share_of_negative": 0.0028
+  },
+  "free_copy": {
+   "reviews": 529,
+   "share": 0.0116,
+   "share_of_negative": 0.0114
+  },
+  "refunded": {
+   "reviews": 480,
+   "share": 0.0105,
+   "share_of_negative": 0.0385
+  },
+  "outside_keyword_languages": {
+   "reviews": 10787,
+   "share": 0.2357,
+   "share_of_negative": 0.2485
+  }
+ },
+ "short_threshold_chars": 20,
+ "keyword_labels_if_text_cleaned_first": {
+  "reviews_with_a_different_topic_set": 123,
+  "topic_flags_lost": 0,
+  "topic_flags_gained": 126
+ },
+ "median_chars_after_cleaning": 110
+}

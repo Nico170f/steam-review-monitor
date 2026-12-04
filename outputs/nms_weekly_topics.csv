@@ -1,0 +1,3025 @@
+window,week,week_start,topic,weighting,negative_with_topic,complaint_share,share_of_negative
+Foundation,-4,2016-10-30,performance,none,5,0.0121,0.0236
+Foundation,-4,2016-10-30,performance,votes,5,0.0152,0.0233
+Foundation,-4,2016-10-30,performance,playtime,5,0.0091,0.0197
+Foundation,-4,2016-10-30,crashes,none,6,0.0145,0.0283
+Foundation,-4,2016-10-30,crashes,votes,6,0.0164,0.0251
+Foundation,-4,2016-10-30,crashes,playtime,6,0.0115,0.025
+Foundation,-4,2016-10-30,save_progress,none,0,0.0,0.0
+Foundation,-4,2016-10-30,save_progress,votes,0,0.0,0.0
+Foundation,-4,2016-10-30,save_progress,playtime,0,0.0,0.0
+Foundation,-4,2016-10-30,bugs,none,10,0.0242,0.0472
+Foundation,-4,2016-10-30,bugs,votes,10,0.0276,0.0423
+Foundation,-4,2016-10-30,bugs,playtime,10,0.0241,0.0524
+Foundation,-4,2016-10-30,multiplayer,none,3,0.0073,0.0142
+Foundation,-4,2016-10-30,multiplayer,votes,3,0.0097,0.0149
+Foundation,-4,2016-10-30,multiplayer,playtime,3,0.0068,0.0148
+Foundation,-4,2016-10-30,controls_ui,none,6,0.0145,0.0283
+Foundation,-4,2016-10-30,controls_ui,votes,6,0.0185,0.0285
+Foundation,-4,2016-10-30,controls_ui,playtime,6,0.0148,0.0322
+Foundation,-4,2016-10-30,vr,none,0,0.0,0.0
+Foundation,-4,2016-10-30,vr,votes,0,0.0,0.0
+Foundation,-4,2016-10-30,vr,playtime,0,0.0,0.0
+Foundation,-4,2016-10-30,grind,none,10,0.0242,0.0472
+Foundation,-4,2016-10-30,grind,votes,10,0.0313,0.048
+Foundation,-4,2016-10-30,grind,playtime,10,0.0229,0.0499
+Foundation,-4,2016-10-30,content_depth,none,36,0.0872,0.1698
+Foundation,-4,2016-10-30,content_depth,votes,36,0.1116,0.1712
+Foundation,-4,2016-10-30,content_depth,playtime,36,0.0838,0.1824
+Foundation,-4,2016-10-30,combat,none,3,0.0073,0.0142
+Foundation,-4,2016-10-30,combat,votes,3,0.0093,0.0143
+Foundation,-4,2016-10-30,combat,playtime,3,0.0075,0.0164
+Foundation,-4,2016-10-30,survival_onboarding,none,0,0.0,0.0
+Foundation,-4,2016-10-30,survival_onboarding,votes,0,0.0,0.0
+Foundation,-4,2016-10-30,survival_onboarding,playtime,0,0.0,0.0
+Foundation,-4,2016-10-30,localisation,none,0,0.0,0.0
+Foundation,-4,2016-10-30,localisation,votes,0,0.0,0.0
+Foundation,-4,2016-10-30,localisation,playtime,0,0.0,0.0
+Foundation,-4,2016-10-30,price_value,none,43,0.1041,0.2028
+Foundation,-4,2016-10-30,price_value,votes,43,0.1367,0.2098
+Foundation,-4,2016-10-30,price_value,playtime,43,0.0958,0.2085
+Foundation,-4,2016-10-30,trust_hype,none,48,0.1162,0.2264
+Foundation,-4,2016-10-30,trust_hype,votes,48,0.1495,0.2293
+Foundation,-4,2016-10-30,trust_hype,playtime,48,0.1092,0.2377
+Foundation,-3,2016-11-06,performance,none,2,0.007,0.0138
+Foundation,-3,2016-11-06,performance,votes,2,0.0095,0.0145
+Foundation,-3,2016-11-06,performance,playtime,2,0.0071,0.0152
+Foundation,-3,2016-11-06,crashes,none,3,0.0105,0.0207
+Foundation,-3,2016-11-06,crashes,votes,3,0.0158,0.024
+Foundation,-3,2016-11-06,crashes,playtime,3,0.0086,0.0185
+Foundation,-3,2016-11-06,save_progress,none,0,0.0,0.0
+Foundation,-3,2016-11-06,save_progress,votes,0,0.0,0.0
+Foundation,-3,2016-11-06,save_progress,playtime,0,0.0,0.0
+Foundation,-3,2016-11-06,bugs,none,8,0.0281,0.0552
+Foundation,-3,2016-11-06,bugs,votes,8,0.0379,0.0577
+Foundation,-3,2016-11-06,bugs,playtime,8,0.029,0.0621
+Foundation,-3,2016-11-06,multiplayer,none,1,0.0035,0.0069
+Foundation,-3,2016-11-06,multiplayer,votes,1,0.0049,0.0075
+Foundation,-3,2016-11-06,multiplayer,playtime,1,0.0037,0.0078
+Foundation,-3,2016-11-06,controls_ui,none,1,0.0035,0.0069
+Foundation,-3,2016-11-06,controls_ui,votes,1,0.0047,0.0071
+Foundation,-3,2016-11-06,controls_ui,playtime,1,0.0035,0.0075
+Foundation,-3,2016-11-06,vr,none,0,0.0,0.0
+Foundation,-3,2016-11-06,vr,votes,0,0.0,0.0
+Foundation,-3,2016-11-06,vr,playtime,0,0.0,0.0
+Foundation,-3,2016-11-06,grind,none,7,0.0246,0.0483
+Foundation,-3,2016-11-06,grind,votes,7,0.0323,0.0492
+Foundation,-3,2016-11-06,grind,playtime,7,0.027,0.0577
+Foundation,-3,2016-11-06,content_depth,none,30,0.1053,0.2069
+Foundation,-3,2016-11-06,content_depth,votes,30,0.1377,0.2093
+Foundation,-3,2016-11-06,content_depth,playtime,30,0.1027,0.2199
+Foundation,-3,2016-11-06,combat,none,0,0.0,0.0
+Foundation,-3,2016-11-06,combat,votes,0,0.0,0.0
+Foundation,-3,2016-11-06,combat,playtime,0,0.0,0.0
+Foundation,-3,2016-11-06,survival_onboarding,none,3,0.0105,0.0207
+Foundation,-3,2016-11-06,survival_onboarding,votes,3,0.0142,0.0216
+Foundation,-3,2016-11-06,survival_onboarding,playtime,3,0.0109,0.0233
+Foundation,-3,2016-11-06,localisation,none,0,0.0,0.0
+Foundation,-3,2016-11-06,localisation,votes,0,0.0,0.0
+Foundation,-3,2016-11-06,localisation,playtime,0,0.0,0.0
+Foundation,-3,2016-11-06,price_value,none,32,0.1123,0.2207
+Foundation,-3,2016-11-06,price_value,votes,32,0.15,0.2279
+Foundation,-3,2016-11-06,price_value,playtime,32,0.1084,0.2321
+Foundation,-3,2016-11-06,trust_hype,none,34,0.1193,0.2345
+Foundation,-3,2016-11-06,trust_hype,votes,34,0.1686,0.2563
+Foundation,-3,2016-11-06,trust_hype,playtime,34,0.1223,0.2618
+Foundation,-2,2016-11-13,performance,none,2,0.0082,0.015
+Foundation,-2,2016-11-13,performance,votes,2,0.0114,0.017
+Foundation,-2,2016-11-13,performance,playtime,2,0.0067,0.0137
+Foundation,-2,2016-11-13,crashes,none,0,0.0,0.0
+Foundation,-2,2016-11-13,crashes,votes,0,0.0,0.0
+Foundation,-2,2016-11-13,crashes,playtime,0,0.0,0.0
+Foundation,-2,2016-11-13,save_progress,none,0,0.0,0.0
+Foundation,-2,2016-11-13,save_progress,votes,0,0.0,0.0
+Foundation,-2,2016-11-13,save_progress,playtime,0,0.0,0.0
+Foundation,-2,2016-11-13,bugs,none,4,0.0165,0.0301
+Foundation,-2,2016-11-13,bugs,votes,4,0.0242,0.036
+Foundation,-2,2016-11-13,bugs,playtime,4,0.0121,0.0249
+Foundation,-2,2016-11-13,multiplayer,none,1,0.0041,0.0075
+Foundation,-2,2016-11-13,multiplayer,votes,1,0.0058,0.0087
+Foundation,-2,2016-11-13,multiplayer,playtime,1,0.0045,0.0092
+Foundation,-2,2016-11-13,controls_ui,none,5,0.0206,0.0376
+Foundation,-2,2016-11-13,controls_ui,votes,5,0.0269,0.04
+Foundation,-2,2016-11-13,controls_ui,playtime,5,0.0227,0.0466
+Foundation,-2,2016-11-13,vr,none,0,0.0,0.0
+Foundation,-2,2016-11-13,vr,votes,0,0.0,0.0
+Foundation,-2,2016-11-13,vr,playtime,0,0.0,0.0
+Foundation,-2,2016-11-13,grind,none,12,0.0494,0.0902
+Foundation,-2,2016-11-13,grind,votes,12,0.0668,0.0991
+Foundation,-2,2016-11-13,grind,playtime,12,0.0543,0.1113
+Foundation,-2,2016-11-13,content_depth,none,32,0.1317,0.2406
+Foundation,-2,2016-11-13,content_depth,votes,32,0.1679,0.2494
+Foundation,-2,2016-11-13,content_depth,playtime,32,0.1282,0.2626
+Foundation,-2,2016-11-13,combat,none,2,0.0082,0.015
+Foundation,-2,2016-11-13,combat,votes,2,0.0121,0.018
+Foundation,-2,2016-11-13,combat,playtime,2,0.0086,0.0177
+Foundation,-2,2016-11-13,survival_onboarding,none,1,0.0041,0.0075
+Foundation,-2,2016-11-13,survival_onboarding,votes,1,0.0053,0.0079
+Foundation,-2,2016-11-13,survival_onboarding,playtime,1,0.0031,0.0063
+Foundation,-2,2016-11-13,localisation,none,0,0.0,0.0
+Foundation,-2,2016-11-13,localisation,votes,0,0.0,0.0
+Foundation,-2,2016-11-13,localisation,playtime,0,0.0,0.0
+Foundation,-2,2016-11-13,price_value,none,27,0.1111,0.203
+Foundation,-2,2016-11-13,price_value,votes,27,0.1601,0.2378
+Foundation,-2,2016-11-13,price_value,playtime,27,0.1046,0.2143
+Foundation,-2,2016-11-13,trust_hype,none,31,0.1276,0.2331
+Foundation,-2,2016-11-13,trust_hype,votes,31,0.1678,0.2492
+Foundation,-2,2016-11-13,trust_hype,playtime,31,0.1197,0.2453
+Foundation,-1,2016-11-20,performance,none,12,0.0081,0.0167
+Foundation,-1,2016-11-20,performance,votes,12,0.0096,0.0171
+Foundation,-1,2016-11-20,performance,playtime,12,0.0071,0.0164
+Foundation,-1,2016-11-20,crashes,none,10,0.0067,0.0139
+Foundation,-1,2016-11-20,crashes,votes,10,0.0076,0.0136
+Foundation,-1,2016-11-20,crashes,playtime,10,0.0061,0.014
+Foundation,-1,2016-11-20,save_progress,none,0,0.0,0.0
+Foundation,-1,2016-11-20,save_progress,votes,0,0.0,0.0
+Foundation,-1,2016-11-20,save_progress,playtime,0,0.0,0.0
+Foundation,-1,2016-11-20,bugs,none,16,0.0108,0.0223
+Foundation,-1,2016-11-20,bugs,votes,16,0.0133,0.0237
+Foundation,-1,2016-11-20,bugs,playtime,16,0.01,0.023
+Foundation,-1,2016-11-20,multiplayer,none,5,0.0034,0.007
+Foundation,-1,2016-11-20,multiplayer,votes,5,0.0038,0.0068
+Foundation,-1,2016-11-20,multiplayer,playtime,5,0.0032,0.0074
+Foundation,-1,2016-11-20,controls_ui,none,3,0.002,0.0042
+Foundation,-1,2016-11-20,controls_ui,votes,3,0.0026,0.0047
+Foundation,-1,2016-11-20,controls_ui,playtime,3,0.0022,0.005
+Foundation,-1,2016-11-20,vr,none,1,0.0007,0.0014
+Foundation,-1,2016-11-20,vr,votes,1,0.0012,0.0021
+Foundation,-1,2016-11-20,vr,playtime,1,0.0008,0.0019
+Foundation,-1,2016-11-20,grind,none,23,0.0155,0.032
+Foundation,-1,2016-11-20,grind,votes,23,0.0224,0.04
+Foundation,-1,2016-11-20,grind,playtime,23,0.0165,0.0378
+Foundation,-1,2016-11-20,content_depth,none,109,0.0733,0.1518
+Foundation,-1,2016-11-20,content_depth,votes,109,0.0866,0.1545
+Foundation,-1,2016-11-20,content_depth,playtime,109,0.0686,0.1576
+Foundation,-1,2016-11-20,combat,none,3,0.002,0.0042
+Foundation,-1,2016-11-20,combat,votes,3,0.0024,0.0043
+Foundation,-1,2016-11-20,combat,playtime,3,0.0015,0.0034
+Foundation,-1,2016-11-20,survival_onboarding,none,1,0.0007,0.0014
+Foundation,-1,2016-11-20,survival_onboarding,votes,1,0.0004,0.0007
+Foundation,-1,2016-11-20,survival_onboarding,playtime,1,0.0005,0.0012
+Foundation,-1,2016-11-20,localisation,none,0,0.0,0.0
+Foundation,-1,2016-11-20,localisation,votes,0,0.0,0.0
+Foundation,-1,2016-11-20,localisation,playtime,0,0.0,0.0
+Foundation,-1,2016-11-20,price_value,none,73,0.0491,0.1017
+Foundation,-1,2016-11-20,price_value,votes,73,0.0551,0.0983
+Foundation,-1,2016-11-20,price_value,playtime,73,0.0442,0.1015
+Foundation,-1,2016-11-20,trust_hype,none,147,0.0988,0.2047
+Foundation,-1,2016-11-20,trust_hype,votes,147,0.1225,0.2186
+Foundation,-1,2016-11-20,trust_hype,playtime,147,0.0938,0.2153
+Foundation,0,2016-11-27,performance,none,18,0.0102,0.0377
+Foundation,0,2016-11-27,performance,votes,18,0.01,0.0368
+Foundation,0,2016-11-27,performance,playtime,18,0.0093,0.0413
+Foundation,0,2016-11-27,crashes,none,15,0.0085,0.0314
+Foundation,0,2016-11-27,crashes,votes,15,0.0101,0.0372
+Foundation,0,2016-11-27,crashes,playtime,15,0.0077,0.0343
+Foundation,0,2016-11-27,save_progress,none,2,0.0011,0.0042
+Foundation,0,2016-11-27,save_progress,votes,2,0.0007,0.0027
+Foundation,0,2016-11-27,save_progress,playtime,2,0.0017,0.0077
+Foundation,0,2016-11-27,bugs,none,21,0.012,0.0439
+Foundation,0,2016-11-27,bugs,votes,21,0.0108,0.04
+Foundation,0,2016-11-27,bugs,playtime,21,0.013,0.0577
+Foundation,0,2016-11-27,multiplayer,none,11,0.0063,0.023
+Foundation,0,2016-11-27,multiplayer,votes,11,0.0065,0.0241
+Foundation,0,2016-11-27,multiplayer,playtime,11,0.0054,0.0238
+Foundation,0,2016-11-27,controls_ui,none,12,0.0068,0.0251
+Foundation,0,2016-11-27,controls_ui,votes,12,0.007,0.0259
+Foundation,0,2016-11-27,controls_ui,playtime,12,0.0072,0.0321
+Foundation,0,2016-11-27,vr,none,1,0.0006,0.0021
+Foundation,0,2016-11-27,vr,votes,1,0.0002,0.0008
+Foundation,0,2016-11-27,vr,playtime,1,0.0007,0.003
+Foundation,0,2016-11-27,grind,none,25,0.0142,0.0523
+Foundation,0,2016-11-27,grind,votes,25,0.0139,0.0512
+Foundation,0,2016-11-27,grind,playtime,25,0.0163,0.0722
+Foundation,0,2016-11-27,content_depth,none,76,0.0433,0.159
+Foundation,0,2016-11-27,content_depth,votes,76,0.0464,0.1714
+Foundation,0,2016-11-27,content_depth,playtime,76,0.0409,0.1814
+Foundation,0,2016-11-27,combat,none,7,0.004,0.0146
+Foundation,0,2016-11-27,combat,votes,7,0.0034,0.0124
+Foundation,0,2016-11-27,combat,playtime,7,0.0037,0.0166
+Foundation,0,2016-11-27,survival_onboarding,none,5,0.0028,0.0105
+Foundation,0,2016-11-27,survival_onboarding,votes,5,0.0029,0.0105
+Foundation,0,2016-11-27,survival_onboarding,playtime,5,0.003,0.0135
+Foundation,0,2016-11-27,localisation,none,0,0.0,0.0
+Foundation,0,2016-11-27,localisation,votes,0,0.0,0.0
+Foundation,0,2016-11-27,localisation,playtime,0,0.0,0.0
+Foundation,0,2016-11-27,price_value,none,53,0.0302,0.1109
+Foundation,0,2016-11-27,price_value,votes,53,0.0303,0.1119
+Foundation,0,2016-11-27,price_value,playtime,53,0.0258,0.1147
+Foundation,0,2016-11-27,trust_hype,none,83,0.0472,0.1736
+Foundation,0,2016-11-27,trust_hype,votes,83,0.0508,0.1875
+Foundation,0,2016-11-27,trust_hype,playtime,83,0.0401,0.178
+Foundation,1,2016-12-04,performance,none,5,0.0192,0.0758
+Foundation,1,2016-12-04,performance,votes,5,0.0211,0.0814
+Foundation,1,2016-12-04,performance,playtime,5,0.0181,0.0856
+Foundation,1,2016-12-04,crashes,none,3,0.0115,0.0455
+Foundation,1,2016-12-04,crashes,votes,3,0.0136,0.0527
+Foundation,1,2016-12-04,crashes,playtime,3,0.0109,0.0516
+Foundation,1,2016-12-04,save_progress,none,0,0.0,0.0
+Foundation,1,2016-12-04,save_progress,votes,0,0.0,0.0
+Foundation,1,2016-12-04,save_progress,playtime,0,0.0,0.0
+Foundation,1,2016-12-04,bugs,none,5,0.0192,0.0758
+Foundation,1,2016-12-04,bugs,votes,5,0.0212,0.082
+Foundation,1,2016-12-04,bugs,playtime,5,0.0175,0.0824
+Foundation,1,2016-12-04,multiplayer,none,1,0.0038,0.0152
+Foundation,1,2016-12-04,multiplayer,votes,1,0.0035,0.0136
+Foundation,1,2016-12-04,multiplayer,playtime,1,0.0024,0.0113
+Foundation,1,2016-12-04,controls_ui,none,2,0.0077,0.0303
+Foundation,1,2016-12-04,controls_ui,votes,2,0.0094,0.0364
+Foundation,1,2016-12-04,controls_ui,playtime,2,0.008,0.0377
+Foundation,1,2016-12-04,vr,none,0,0.0,0.0
+Foundation,1,2016-12-04,vr,votes,0,0.0,0.0
+Foundation,1,2016-12-04,vr,playtime,0,0.0,0.0
+Foundation,1,2016-12-04,grind,none,2,0.0077,0.0303
+Foundation,1,2016-12-04,grind,votes,2,0.009,0.0349
+Foundation,1,2016-12-04,grind,playtime,2,0.0072,0.0339
+Foundation,1,2016-12-04,content_depth,none,15,0.0575,0.2273
+Foundation,1,2016-12-04,content_depth,votes,15,0.0608,0.2347
+Foundation,1,2016-12-04,content_depth,playtime,15,0.0509,0.2403
+Foundation,1,2016-12-04,combat,none,1,0.0038,0.0152
+Foundation,1,2016-12-04,combat,votes,1,0.0043,0.0167
+Foundation,1,2016-12-04,combat,playtime,1,0.0037,0.0177
+Foundation,1,2016-12-04,survival_onboarding,none,1,0.0038,0.0152
+Foundation,1,2016-12-04,survival_onboarding,votes,1,0.0046,0.0178
+Foundation,1,2016-12-04,survival_onboarding,playtime,1,0.0024,0.0115
+Foundation,1,2016-12-04,localisation,none,0,0.0,0.0
+Foundation,1,2016-12-04,localisation,votes,0,0.0,0.0
+Foundation,1,2016-12-04,localisation,playtime,0,0.0,0.0
+Foundation,1,2016-12-04,price_value,none,13,0.0498,0.197
+Foundation,1,2016-12-04,price_value,votes,13,0.055,0.2125
+Foundation,1,2016-12-04,price_value,playtime,13,0.0399,0.1886
+Foundation,1,2016-12-04,trust_hype,none,10,0.0383,0.1515
+Foundation,1,2016-12-04,trust_hype,votes,10,0.0413,0.1596
+Foundation,1,2016-12-04,trust_hype,playtime,10,0.0313,0.1477
+Foundation,2,2016-12-11,performance,none,1,0.0072,0.0278
+Foundation,2,2016-12-11,performance,votes,1,0.0082,0.029
+Foundation,2,2016-12-11,performance,playtime,1,0.0076,0.0331
+Foundation,2,2016-12-11,crashes,none,2,0.0144,0.0556
+Foundation,2,2016-12-11,crashes,votes,2,0.0131,0.0464
+Foundation,2,2016-12-11,crashes,playtime,2,0.01,0.0439
+Foundation,2,2016-12-11,save_progress,none,1,0.0072,0.0278
+Foundation,2,2016-12-11,save_progress,votes,1,0.0077,0.0275
+Foundation,2,2016-12-11,save_progress,playtime,1,0.0088,0.0387
+Foundation,2,2016-12-11,bugs,none,2,0.0144,0.0556
+Foundation,2,2016-12-11,bugs,votes,2,0.01,0.0356
+Foundation,2,2016-12-11,bugs,playtime,2,0.0166,0.0726
+Foundation,2,2016-12-11,multiplayer,none,1,0.0072,0.0278
+Foundation,2,2016-12-11,multiplayer,votes,1,0.0099,0.0351
+Foundation,2,2016-12-11,multiplayer,playtime,1,0.0059,0.0259
+Foundation,2,2016-12-11,controls_ui,none,0,0.0,0.0
+Foundation,2,2016-12-11,controls_ui,votes,0,0.0,0.0
+Foundation,2,2016-12-11,controls_ui,playtime,0,0.0,0.0
+Foundation,2,2016-12-11,vr,none,0,0.0,0.0
+Foundation,2,2016-12-11,vr,votes,0,0.0,0.0
+Foundation,2,2016-12-11,vr,playtime,0,0.0,0.0
+Foundation,2,2016-12-11,grind,none,2,0.0144,0.0556
+Foundation,2,2016-12-11,grind,votes,2,0.0163,0.058
+Foundation,2,2016-12-11,grind,playtime,2,0.0113,0.0497
+Foundation,2,2016-12-11,content_depth,none,8,0.0576,0.2222
+Foundation,2,2016-12-11,content_depth,votes,8,0.0664,0.2357
+Foundation,2,2016-12-11,content_depth,playtime,8,0.0565,0.2477
+Foundation,2,2016-12-11,combat,none,0,0.0,0.0
+Foundation,2,2016-12-11,combat,votes,0,0.0,0.0
+Foundation,2,2016-12-11,combat,playtime,0,0.0,0.0
+Foundation,2,2016-12-11,survival_onboarding,none,0,0.0,0.0
+Foundation,2,2016-12-11,survival_onboarding,votes,0,0.0,0.0
+Foundation,2,2016-12-11,survival_onboarding,playtime,0,0.0,0.0
+Foundation,2,2016-12-11,localisation,none,0,0.0,0.0
+Foundation,2,2016-12-11,localisation,votes,0,0.0,0.0
+Foundation,2,2016-12-11,localisation,playtime,0,0.0,0.0
+Foundation,2,2016-12-11,price_value,none,8,0.0576,0.2222
+Foundation,2,2016-12-11,price_value,votes,8,0.0717,0.2547
+Foundation,2,2016-12-11,price_value,playtime,8,0.0467,0.2047
+Foundation,2,2016-12-11,trust_hype,none,2,0.0144,0.0556
+Foundation,2,2016-12-11,trust_hype,votes,2,0.0188,0.0666
+Foundation,2,2016-12-11,trust_hype,playtime,2,0.01,0.0439
+Foundation,3,2016-12-18,performance,none,1,0.0059,0.0213
+Foundation,3,2016-12-18,performance,votes,1,0.0041,0.0111
+Foundation,3,2016-12-18,performance,playtime,1,0.005,0.0211
+Foundation,3,2016-12-18,crashes,none,2,0.0118,0.0426
+Foundation,3,2016-12-18,crashes,votes,2,0.0134,0.0365
+Foundation,3,2016-12-18,crashes,playtime,2,0.0113,0.048
+Foundation,3,2016-12-18,save_progress,none,0,0.0,0.0
+Foundation,3,2016-12-18,save_progress,votes,0,0.0,0.0
+Foundation,3,2016-12-18,save_progress,playtime,0,0.0,0.0
+Foundation,3,2016-12-18,bugs,none,4,0.0237,0.0851
+Foundation,3,2016-12-18,bugs,votes,4,0.0265,0.0723
+Foundation,3,2016-12-18,bugs,playtime,4,0.0212,0.0901
+Foundation,3,2016-12-18,multiplayer,none,1,0.0059,0.0213
+Foundation,3,2016-12-18,multiplayer,votes,1,0.0071,0.0194
+Foundation,3,2016-12-18,multiplayer,playtime,1,0.005,0.0213
+Foundation,3,2016-12-18,controls_ui,none,2,0.0118,0.0426
+Foundation,3,2016-12-18,controls_ui,votes,2,0.0254,0.0693
+Foundation,3,2016-12-18,controls_ui,playtime,2,0.0098,0.0415
+Foundation,3,2016-12-18,vr,none,0,0.0,0.0
+Foundation,3,2016-12-18,vr,votes,0,0.0,0.0
+Foundation,3,2016-12-18,vr,playtime,0,0.0,0.0
+Foundation,3,2016-12-18,grind,none,3,0.0178,0.0638
+Foundation,3,2016-12-18,grind,votes,3,0.0214,0.0584
+Foundation,3,2016-12-18,grind,playtime,3,0.0211,0.0894
+Foundation,3,2016-12-18,content_depth,none,8,0.0473,0.1702
+Foundation,3,2016-12-18,content_depth,votes,8,0.0544,0.1485
+Foundation,3,2016-12-18,content_depth,playtime,8,0.0488,0.207
+Foundation,3,2016-12-18,combat,none,1,0.0059,0.0213
+Foundation,3,2016-12-18,combat,votes,1,0.0041,0.0111
+Foundation,3,2016-12-18,combat,playtime,1,0.005,0.0211
+Foundation,3,2016-12-18,survival_onboarding,none,0,0.0,0.0
+Foundation,3,2016-12-18,survival_onboarding,votes,0,0.0,0.0
+Foundation,3,2016-12-18,survival_onboarding,playtime,0,0.0,0.0
+Foundation,3,2016-12-18,localisation,none,0,0.0,0.0
+Foundation,3,2016-12-18,localisation,votes,0,0.0,0.0
+Foundation,3,2016-12-18,localisation,playtime,0,0.0,0.0
+Foundation,3,2016-12-18,price_value,none,5,0.0296,0.1064
+Foundation,3,2016-12-18,price_value,votes,5,0.0325,0.0887
+Foundation,3,2016-12-18,price_value,playtime,5,0.0229,0.0972
+Foundation,3,2016-12-18,trust_hype,none,9,0.0533,0.1915
+Foundation,3,2016-12-18,trust_hype,votes,9,0.0627,0.171
+Foundation,3,2016-12-18,trust_hype,playtime,9,0.0423,0.1794
+Foundation,4,2016-12-25,performance,none,4,0.0159,0.0506
+Foundation,4,2016-12-25,performance,votes,4,0.0134,0.0395
+Foundation,4,2016-12-25,performance,playtime,4,0.0148,0.052
+Foundation,4,2016-12-25,crashes,none,6,0.0239,0.0759
+Foundation,4,2016-12-25,crashes,votes,6,0.0201,0.0589
+Foundation,4,2016-12-25,crashes,playtime,6,0.0148,0.052
+Foundation,4,2016-12-25,save_progress,none,0,0.0,0.0
+Foundation,4,2016-12-25,save_progress,votes,0,0.0,0.0
+Foundation,4,2016-12-25,save_progress,playtime,0,0.0,0.0
+Foundation,4,2016-12-25,bugs,none,6,0.0239,0.0759
+Foundation,4,2016-12-25,bugs,votes,6,0.0203,0.0595
+Foundation,4,2016-12-25,bugs,playtime,6,0.0218,0.0769
+Foundation,4,2016-12-25,multiplayer,none,1,0.004,0.0127
+Foundation,4,2016-12-25,multiplayer,votes,1,0.0039,0.0114
+Foundation,4,2016-12-25,multiplayer,playtime,1,0.0061,0.0213
+Foundation,4,2016-12-25,controls_ui,none,3,0.012,0.038
+Foundation,4,2016-12-25,controls_ui,votes,3,0.0067,0.0195
+Foundation,4,2016-12-25,controls_ui,playtime,3,0.0204,0.0718
+Foundation,4,2016-12-25,vr,none,0,0.0,0.0
+Foundation,4,2016-12-25,vr,votes,0,0.0,0.0
+Foundation,4,2016-12-25,vr,playtime,0,0.0,0.0
+Foundation,4,2016-12-25,grind,none,6,0.0239,0.0759
+Foundation,4,2016-12-25,grind,votes,6,0.0207,0.0607
+Foundation,4,2016-12-25,grind,playtime,6,0.0256,0.0902
+Foundation,4,2016-12-25,content_depth,none,13,0.0518,0.1646
+Foundation,4,2016-12-25,content_depth,votes,13,0.0492,0.1444
+Foundation,4,2016-12-25,content_depth,playtime,13,0.0595,0.2094
+Foundation,4,2016-12-25,combat,none,1,0.004,0.0127
+Foundation,4,2016-12-25,combat,votes,1,0.0039,0.0114
+Foundation,4,2016-12-25,combat,playtime,1,0.0061,0.0213
+Foundation,4,2016-12-25,survival_onboarding,none,2,0.008,0.0253
+Foundation,4,2016-12-25,survival_onboarding,votes,2,0.005,0.0148
+Foundation,4,2016-12-25,survival_onboarding,playtime,2,0.0141,0.0496
+Foundation,4,2016-12-25,localisation,none,0,0.0,0.0
+Foundation,4,2016-12-25,localisation,votes,0,0.0,0.0
+Foundation,4,2016-12-25,localisation,playtime,0,0.0,0.0
+Foundation,4,2016-12-25,price_value,none,8,0.0319,0.1013
+Foundation,4,2016-12-25,price_value,votes,8,0.0389,0.1141
+Foundation,4,2016-12-25,price_value,playtime,8,0.0366,0.1288
+Foundation,4,2016-12-25,trust_hype,none,13,0.0518,0.1646
+Foundation,4,2016-12-25,trust_hype,votes,13,0.0622,0.1827
+Foundation,4,2016-12-25,trust_hype,playtime,13,0.0559,0.1967
+Foundation,5,2017-01-01,performance,none,2,0.0097,0.029
+Foundation,5,2017-01-01,performance,votes,2,0.0117,0.0297
+Foundation,5,2017-01-01,performance,playtime,2,0.0083,0.0297
+Foundation,5,2017-01-01,crashes,none,5,0.0243,0.0725
+Foundation,5,2017-01-01,crashes,votes,5,0.0264,0.0667
+Foundation,5,2017-01-01,crashes,playtime,5,0.0205,0.0734
+Foundation,5,2017-01-01,save_progress,none,0,0.0,0.0
+Foundation,5,2017-01-01,save_progress,votes,0,0.0,0.0
+Foundation,5,2017-01-01,save_progress,playtime,0,0.0,0.0
+Foundation,5,2017-01-01,bugs,none,3,0.0146,0.0435
+Foundation,5,2017-01-01,bugs,votes,3,0.0182,0.0462
+Foundation,5,2017-01-01,bugs,playtime,3,0.0135,0.0483
+Foundation,5,2017-01-01,multiplayer,none,0,0.0,0.0
+Foundation,5,2017-01-01,multiplayer,votes,0,0.0,0.0
+Foundation,5,2017-01-01,multiplayer,playtime,0,0.0,0.0
+Foundation,5,2017-01-01,controls_ui,none,0,0.0,0.0
+Foundation,5,2017-01-01,controls_ui,votes,0,0.0,0.0
+Foundation,5,2017-01-01,controls_ui,playtime,0,0.0,0.0
+Foundation,5,2017-01-01,vr,none,0,0.0,0.0
+Foundation,5,2017-01-01,vr,votes,0,0.0,0.0
+Foundation,5,2017-01-01,vr,playtime,0,0.0,0.0
+Foundation,5,2017-01-01,grind,none,3,0.0146,0.0435
+Foundation,5,2017-01-01,grind,votes,3,0.0158,0.0401
+Foundation,5,2017-01-01,grind,playtime,3,0.0148,0.0531
+Foundation,5,2017-01-01,content_depth,none,12,0.0583,0.1739
+Foundation,5,2017-01-01,content_depth,votes,12,0.0693,0.1755
+Foundation,5,2017-01-01,content_depth,playtime,12,0.0561,0.2012
+Foundation,5,2017-01-01,combat,none,1,0.0049,0.0145
+Foundation,5,2017-01-01,combat,votes,1,0.0057,0.0145
+Foundation,5,2017-01-01,combat,playtime,1,0.0059,0.0212
+Foundation,5,2017-01-01,survival_onboarding,none,2,0.0097,0.029
+Foundation,5,2017-01-01,survival_onboarding,votes,2,0.0112,0.0283
+Foundation,5,2017-01-01,survival_onboarding,playtime,2,0.0071,0.0255
+Foundation,5,2017-01-01,localisation,none,0,0.0,0.0
+Foundation,5,2017-01-01,localisation,votes,0,0.0,0.0
+Foundation,5,2017-01-01,localisation,playtime,0,0.0,0.0
+Foundation,5,2017-01-01,price_value,none,9,0.0437,0.1304
+Foundation,5,2017-01-01,price_value,votes,9,0.0523,0.1324
+Foundation,5,2017-01-01,price_value,playtime,9,0.043,0.1541
+Foundation,5,2017-01-01,trust_hype,none,7,0.034,0.1014
+Foundation,5,2017-01-01,trust_hype,votes,7,0.0423,0.1072
+Foundation,5,2017-01-01,trust_hype,playtime,7,0.0334,0.1197
+Foundation,6,2017-01-08,performance,none,1,0.0086,0.0294
+Foundation,6,2017-01-08,performance,votes,1,0.0135,0.0371
+Foundation,6,2017-01-08,performance,playtime,1,0.012,0.0506
+Foundation,6,2017-01-08,crashes,none,1,0.0086,0.0294
+Foundation,6,2017-01-08,crashes,votes,1,0.0117,0.032
+Foundation,6,2017-01-08,crashes,playtime,1,0.0101,0.0428
+Foundation,6,2017-01-08,save_progress,none,0,0.0,0.0
+Foundation,6,2017-01-08,save_progress,votes,0,0.0,0.0
+Foundation,6,2017-01-08,save_progress,playtime,0,0.0,0.0
+Foundation,6,2017-01-08,bugs,none,0,0.0,0.0
+Foundation,6,2017-01-08,bugs,votes,0,0.0,0.0
+Foundation,6,2017-01-08,bugs,playtime,0,0.0,0.0
+Foundation,6,2017-01-08,multiplayer,none,0,0.0,0.0
+Foundation,6,2017-01-08,multiplayer,votes,0,0.0,0.0
+Foundation,6,2017-01-08,multiplayer,playtime,0,0.0,0.0
+Foundation,6,2017-01-08,controls_ui,none,0,0.0,0.0
+Foundation,6,2017-01-08,controls_ui,votes,0,0.0,0.0
+Foundation,6,2017-01-08,controls_ui,playtime,0,0.0,0.0
+Foundation,6,2017-01-08,vr,none,0,0.0,0.0
+Foundation,6,2017-01-08,vr,votes,0,0.0,0.0
+Foundation,6,2017-01-08,vr,playtime,0,0.0,0.0
+Foundation,6,2017-01-08,grind,none,0,0.0,0.0
+Foundation,6,2017-01-08,grind,votes,0,0.0,0.0
+Foundation,6,2017-01-08,grind,playtime,0,0.0,0.0
+Foundation,6,2017-01-08,content_depth,none,1,0.0086,0.0294
+Foundation,6,2017-01-08,content_depth,votes,1,0.0099,0.0272
+Foundation,6,2017-01-08,content_depth,playtime,1,0.0053,0.0225
+Foundation,6,2017-01-08,combat,none,0,0.0,0.0
+Foundation,6,2017-01-08,combat,votes,0,0.0,0.0
+Foundation,6,2017-01-08,combat,playtime,0,0.0,0.0
+Foundation,6,2017-01-08,survival_onboarding,none,0,0.0,0.0
+Foundation,6,2017-01-08,survival_onboarding,votes,0,0.0,0.0
+Foundation,6,2017-01-08,survival_onboarding,playtime,0,0.0,0.0
+Foundation,6,2017-01-08,localisation,none,0,0.0,0.0
+Foundation,6,2017-01-08,localisation,votes,0,0.0,0.0
+Foundation,6,2017-01-08,localisation,playtime,0,0.0,0.0
+Foundation,6,2017-01-08,price_value,none,4,0.0345,0.1176
+Foundation,6,2017-01-08,price_value,votes,4,0.0481,0.1323
+Foundation,6,2017-01-08,price_value,playtime,4,0.0196,0.0829
+Foundation,6,2017-01-08,trust_hype,none,7,0.0603,0.2059
+Foundation,6,2017-01-08,trust_hype,votes,7,0.0762,0.2096
+Foundation,6,2017-01-08,trust_hype,playtime,7,0.059,0.2491
+Foundation,7,2017-01-15,performance,none,2,0.0198,0.069
+Foundation,7,2017-01-15,performance,votes,2,0.0262,0.0796
+Foundation,7,2017-01-15,performance,playtime,2,0.0123,0.0486
+Foundation,7,2017-01-15,crashes,none,1,0.0099,0.0345
+Foundation,7,2017-01-15,crashes,votes,1,0.0129,0.0391
+Foundation,7,2017-01-15,crashes,playtime,1,0.0097,0.0382
+Foundation,7,2017-01-15,save_progress,none,0,0.0,0.0
+Foundation,7,2017-01-15,save_progress,votes,0,0.0,0.0
+Foundation,7,2017-01-15,save_progress,playtime,0,0.0,0.0
+Foundation,7,2017-01-15,bugs,none,1,0.0099,0.0345
+Foundation,7,2017-01-15,bugs,votes,1,0.0042,0.0127
+Foundation,7,2017-01-15,bugs,playtime,1,0.0173,0.0681
+Foundation,7,2017-01-15,multiplayer,none,0,0.0,0.0
+Foundation,7,2017-01-15,multiplayer,votes,0,0.0,0.0
+Foundation,7,2017-01-15,multiplayer,playtime,0,0.0,0.0
+Foundation,7,2017-01-15,controls_ui,none,0,0.0,0.0
+Foundation,7,2017-01-15,controls_ui,votes,0,0.0,0.0
+Foundation,7,2017-01-15,controls_ui,playtime,0,0.0,0.0
+Foundation,7,2017-01-15,vr,none,0,0.0,0.0
+Foundation,7,2017-01-15,vr,votes,0,0.0,0.0
+Foundation,7,2017-01-15,vr,playtime,0,0.0,0.0
+Foundation,7,2017-01-15,grind,none,0,0.0,0.0
+Foundation,7,2017-01-15,grind,votes,0,0.0,0.0
+Foundation,7,2017-01-15,grind,playtime,0,0.0,0.0
+Foundation,7,2017-01-15,content_depth,none,6,0.0594,0.2069
+Foundation,7,2017-01-15,content_depth,votes,6,0.0722,0.2192
+Foundation,7,2017-01-15,content_depth,playtime,6,0.0591,0.2328
+Foundation,7,2017-01-15,combat,none,0,0.0,0.0
+Foundation,7,2017-01-15,combat,votes,0,0.0,0.0
+Foundation,7,2017-01-15,combat,playtime,0,0.0,0.0
+Foundation,7,2017-01-15,survival_onboarding,none,1,0.0099,0.0345
+Foundation,7,2017-01-15,survival_onboarding,votes,1,0.0129,0.0391
+Foundation,7,2017-01-15,survival_onboarding,playtime,1,0.0097,0.0382
+Foundation,7,2017-01-15,localisation,none,0,0.0,0.0
+Foundation,7,2017-01-15,localisation,votes,0,0.0,0.0
+Foundation,7,2017-01-15,localisation,playtime,0,0.0,0.0
+Foundation,7,2017-01-15,price_value,none,5,0.0495,0.1724
+Foundation,7,2017-01-15,price_value,votes,5,0.0613,0.1859
+Foundation,7,2017-01-15,price_value,playtime,5,0.0472,0.1859
+Foundation,7,2017-01-15,trust_hype,none,6,0.0594,0.2069
+Foundation,7,2017-01-15,trust_hype,votes,6,0.0613,0.1859
+Foundation,7,2017-01-15,trust_hype,playtime,6,0.0539,0.2123
+Atlas Rises,-4,2017-07-14,performance,none,1,0.0112,0.027
+Atlas Rises,-4,2017-07-14,performance,votes,1,0.0045,0.0101
+Atlas Rises,-4,2017-07-14,performance,playtime,1,0.0076,0.0215
+Atlas Rises,-4,2017-07-14,crashes,none,1,0.0112,0.027
+Atlas Rises,-4,2017-07-14,crashes,votes,1,0.0075,0.0171
+Atlas Rises,-4,2017-07-14,crashes,playtime,1,0.0032,0.009
+Atlas Rises,-4,2017-07-14,save_progress,none,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,save_progress,votes,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,save_progress,playtime,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,bugs,none,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,bugs,votes,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,bugs,playtime,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,multiplayer,none,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,multiplayer,votes,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,multiplayer,playtime,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,controls_ui,none,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,controls_ui,votes,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,controls_ui,playtime,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,vr,none,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,vr,votes,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,vr,playtime,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,grind,none,1,0.0112,0.027
+Atlas Rises,-4,2017-07-14,grind,votes,1,0.0045,0.0101
+Atlas Rises,-4,2017-07-14,grind,playtime,1,0.0141,0.04
+Atlas Rises,-4,2017-07-14,content_depth,none,4,0.0449,0.1081
+Atlas Rises,-4,2017-07-14,content_depth,votes,4,0.0525,0.1187
+Atlas Rises,-4,2017-07-14,content_depth,playtime,4,0.0432,0.1223
+Atlas Rises,-4,2017-07-14,combat,none,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,combat,votes,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,combat,playtime,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,survival_onboarding,none,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,survival_onboarding,votes,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,survival_onboarding,playtime,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,localisation,none,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,localisation,votes,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,localisation,playtime,0,0.0,0.0
+Atlas Rises,-4,2017-07-14,price_value,none,7,0.0787,0.1892
+Atlas Rises,-4,2017-07-14,price_value,votes,7,0.1318,0.2982
+Atlas Rises,-4,2017-07-14,price_value,playtime,7,0.0765,0.2163
+Atlas Rises,-4,2017-07-14,trust_hype,none,3,0.0337,0.0811
+Atlas Rises,-4,2017-07-14,trust_hype,votes,3,0.0213,0.0483
+Atlas Rises,-4,2017-07-14,trust_hype,playtime,3,0.0256,0.0726
+Atlas Rises,-3,2017-07-21,performance,none,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,performance,votes,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,performance,playtime,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,crashes,none,2,0.0278,0.0833
+Atlas Rises,-3,2017-07-21,crashes,votes,2,0.0387,0.103
+Atlas Rises,-3,2017-07-21,crashes,playtime,2,0.0284,0.1037
+Atlas Rises,-3,2017-07-21,save_progress,none,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,save_progress,votes,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,save_progress,playtime,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,bugs,none,1,0.0139,0.0417
+Atlas Rises,-3,2017-07-21,bugs,votes,1,0.01,0.0267
+Atlas Rises,-3,2017-07-21,bugs,playtime,1,0.0118,0.0429
+Atlas Rises,-3,2017-07-21,multiplayer,none,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,multiplayer,votes,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,multiplayer,playtime,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,controls_ui,none,1,0.0139,0.0417
+Atlas Rises,-3,2017-07-21,controls_ui,votes,1,0.0318,0.0846
+Atlas Rises,-3,2017-07-21,controls_ui,playtime,1,0.0116,0.0425
+Atlas Rises,-3,2017-07-21,vr,none,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,vr,votes,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,vr,playtime,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,grind,none,2,0.0278,0.0833
+Atlas Rises,-3,2017-07-21,grind,votes,2,0.0472,0.1259
+Atlas Rises,-3,2017-07-21,grind,playtime,2,0.0198,0.0722
+Atlas Rises,-3,2017-07-21,content_depth,none,8,0.1111,0.3333
+Atlas Rises,-3,2017-07-21,content_depth,votes,8,0.1341,0.3574
+Atlas Rises,-3,2017-07-21,content_depth,playtime,8,0.0999,0.3647
+Atlas Rises,-3,2017-07-21,combat,none,1,0.0139,0.0417
+Atlas Rises,-3,2017-07-21,combat,votes,1,0.0059,0.0158
+Atlas Rises,-3,2017-07-21,combat,playtime,1,0.0184,0.0671
+Atlas Rises,-3,2017-07-21,survival_onboarding,none,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,survival_onboarding,votes,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,survival_onboarding,playtime,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,localisation,none,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,localisation,votes,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,localisation,playtime,0,0.0,0.0
+Atlas Rises,-3,2017-07-21,price_value,none,4,0.0556,0.1667
+Atlas Rises,-3,2017-07-21,price_value,votes,4,0.0809,0.2157
+Atlas Rises,-3,2017-07-21,price_value,playtime,4,0.0399,0.1455
+Atlas Rises,-3,2017-07-21,trust_hype,none,2,0.0278,0.0833
+Atlas Rises,-3,2017-07-21,trust_hype,votes,2,0.0201,0.0535
+Atlas Rises,-3,2017-07-21,trust_hype,playtime,2,0.0264,0.0963
+Atlas Rises,-2,2017-07-28,performance,none,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,performance,votes,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,performance,playtime,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,crashes,none,1,0.0119,0.0345
+Atlas Rises,-2,2017-07-28,crashes,votes,1,0.0131,0.0369
+Atlas Rises,-2,2017-07-28,crashes,playtime,1,0.0041,0.0137
+Atlas Rises,-2,2017-07-28,save_progress,none,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,save_progress,votes,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,save_progress,playtime,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,bugs,none,2,0.0238,0.069
+Atlas Rises,-2,2017-07-28,bugs,votes,2,0.017,0.0478
+Atlas Rises,-2,2017-07-28,bugs,playtime,2,0.0186,0.0621
+Atlas Rises,-2,2017-07-28,multiplayer,none,1,0.0119,0.0345
+Atlas Rises,-2,2017-07-28,multiplayer,votes,1,0.0106,0.0296
+Atlas Rises,-2,2017-07-28,multiplayer,playtime,1,0.0217,0.0724
+Atlas Rises,-2,2017-07-28,controls_ui,none,1,0.0119,0.0345
+Atlas Rises,-2,2017-07-28,controls_ui,votes,1,0.0085,0.0239
+Atlas Rises,-2,2017-07-28,controls_ui,playtime,1,0.0125,0.0417
+Atlas Rises,-2,2017-07-28,vr,none,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,vr,votes,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,vr,playtime,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,grind,none,1,0.0119,0.0345
+Atlas Rises,-2,2017-07-28,grind,votes,1,0.0106,0.0296
+Atlas Rises,-2,2017-07-28,grind,playtime,1,0.0217,0.0724
+Atlas Rises,-2,2017-07-28,content_depth,none,4,0.0476,0.1379
+Atlas Rises,-2,2017-07-28,content_depth,votes,4,0.0463,0.1298
+Atlas Rises,-2,2017-07-28,content_depth,playtime,4,0.055,0.1835
+Atlas Rises,-2,2017-07-28,combat,none,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,combat,votes,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,combat,playtime,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,survival_onboarding,none,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,survival_onboarding,votes,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,survival_onboarding,playtime,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,localisation,none,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,localisation,votes,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,localisation,playtime,0,0.0,0.0
+Atlas Rises,-2,2017-07-28,price_value,none,2,0.0238,0.069
+Atlas Rises,-2,2017-07-28,price_value,votes,2,0.0275,0.0772
+Atlas Rises,-2,2017-07-28,price_value,playtime,2,0.023,0.0766
+Atlas Rises,-2,2017-07-28,trust_hype,none,5,0.0595,0.1724
+Atlas Rises,-2,2017-07-28,trust_hype,votes,5,0.0753,0.2113
+Atlas Rises,-2,2017-07-28,trust_hype,playtime,5,0.0599,0.2
+Atlas Rises,-1,2017-08-04,performance,none,2,0.025,0.1053
+Atlas Rises,-1,2017-08-04,performance,votes,2,0.0272,0.1214
+Atlas Rises,-1,2017-08-04,performance,playtime,2,0.0249,0.1142
+Atlas Rises,-1,2017-08-04,crashes,none,2,0.025,0.1053
+Atlas Rises,-1,2017-08-04,crashes,votes,2,0.0105,0.0469
+Atlas Rises,-1,2017-08-04,crashes,playtime,2,0.0271,0.1243
+Atlas Rises,-1,2017-08-04,save_progress,none,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,save_progress,votes,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,save_progress,playtime,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,bugs,none,3,0.0375,0.1579
+Atlas Rises,-1,2017-08-04,bugs,votes,3,0.0158,0.0703
+Atlas Rises,-1,2017-08-04,bugs,playtime,3,0.0455,0.2088
+Atlas Rises,-1,2017-08-04,multiplayer,none,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,multiplayer,votes,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,multiplayer,playtime,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,controls_ui,none,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,controls_ui,votes,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,controls_ui,playtime,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,vr,none,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,vr,votes,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,vr,playtime,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,grind,none,1,0.0125,0.0526
+Atlas Rises,-1,2017-08-04,grind,votes,1,0.0053,0.0234
+Atlas Rises,-1,2017-08-04,grind,playtime,1,0.0158,0.0723
+Atlas Rises,-1,2017-08-04,content_depth,none,4,0.05,0.2105
+Atlas Rises,-1,2017-08-04,content_depth,votes,4,0.0604,0.2694
+Atlas Rises,-1,2017-08-04,content_depth,playtime,4,0.0464,0.2126
+Atlas Rises,-1,2017-08-04,combat,none,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,combat,votes,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,combat,playtime,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,survival_onboarding,none,1,0.0125,0.0526
+Atlas Rises,-1,2017-08-04,survival_onboarding,votes,1,0.0053,0.0234
+Atlas Rises,-1,2017-08-04,survival_onboarding,playtime,1,0.0127,0.0581
+Atlas Rises,-1,2017-08-04,localisation,none,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,localisation,votes,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,localisation,playtime,0,0.0,0.0
+Atlas Rises,-1,2017-08-04,price_value,none,3,0.0375,0.1579
+Atlas Rises,-1,2017-08-04,price_value,votes,3,0.0346,0.1543
+Atlas Rises,-1,2017-08-04,price_value,playtime,3,0.0326,0.1496
+Atlas Rises,-1,2017-08-04,trust_hype,none,2,0.025,0.1053
+Atlas Rises,-1,2017-08-04,trust_hype,votes,2,0.0317,0.1413
+Atlas Rises,-1,2017-08-04,trust_hype,playtime,2,0.0208,0.0952
+Atlas Rises,0,2017-08-11,performance,none,52,0.0217,0.2063
+Atlas Rises,0,2017-08-11,performance,votes,52,0.024,0.22
+Atlas Rises,0,2017-08-11,performance,playtime,52,0.0139,0.1892
+Atlas Rises,0,2017-08-11,crashes,none,24,0.01,0.0952
+Atlas Rises,0,2017-08-11,crashes,votes,24,0.0102,0.0932
+Atlas Rises,0,2017-08-11,crashes,playtime,24,0.0071,0.0964
+Atlas Rises,0,2017-08-11,save_progress,none,3,0.0013,0.0119
+Atlas Rises,0,2017-08-11,save_progress,votes,3,0.0015,0.0135
+Atlas Rises,0,2017-08-11,save_progress,playtime,3,0.0016,0.0223
+Atlas Rises,0,2017-08-11,bugs,none,36,0.015,0.1429
+Atlas Rises,0,2017-08-11,bugs,votes,36,0.0139,0.1276
+Atlas Rises,0,2017-08-11,bugs,playtime,36,0.0135,0.183
+Atlas Rises,0,2017-08-11,multiplayer,none,4,0.0017,0.0159
+Atlas Rises,0,2017-08-11,multiplayer,votes,4,0.0019,0.017
+Atlas Rises,0,2017-08-11,multiplayer,playtime,4,0.0009,0.0129
+Atlas Rises,0,2017-08-11,controls_ui,none,31,0.0129,0.123
+Atlas Rises,0,2017-08-11,controls_ui,votes,31,0.0149,0.1364
+Atlas Rises,0,2017-08-11,controls_ui,playtime,31,0.0096,0.131
+Atlas Rises,0,2017-08-11,vr,none,4,0.0017,0.0159
+Atlas Rises,0,2017-08-11,vr,votes,4,0.0021,0.0191
+Atlas Rises,0,2017-08-11,vr,playtime,4,0.0011,0.0145
+Atlas Rises,0,2017-08-11,grind,none,31,0.0129,0.123
+Atlas Rises,0,2017-08-11,grind,votes,31,0.0138,0.126
+Atlas Rises,0,2017-08-11,grind,playtime,31,0.0111,0.1504
+Atlas Rises,0,2017-08-11,content_depth,none,55,0.023,0.2183
+Atlas Rises,0,2017-08-11,content_depth,votes,55,0.0265,0.2429
+Atlas Rises,0,2017-08-11,content_depth,playtime,55,0.0194,0.2639
+Atlas Rises,0,2017-08-11,combat,none,9,0.0038,0.0357
+Atlas Rises,0,2017-08-11,combat,votes,9,0.0044,0.0401
+Atlas Rises,0,2017-08-11,combat,playtime,9,0.0033,0.0455
+Atlas Rises,0,2017-08-11,survival_onboarding,none,10,0.0042,0.0397
+Atlas Rises,0,2017-08-11,survival_onboarding,votes,10,0.0047,0.0432
+Atlas Rises,0,2017-08-11,survival_onboarding,playtime,10,0.0018,0.0246
+Atlas Rises,0,2017-08-11,localisation,none,0,0.0,0.0
+Atlas Rises,0,2017-08-11,localisation,votes,0,0.0,0.0
+Atlas Rises,0,2017-08-11,localisation,playtime,0,0.0,0.0
+Atlas Rises,0,2017-08-11,price_value,none,25,0.0104,0.0992
+Atlas Rises,0,2017-08-11,price_value,votes,25,0.0132,0.1207
+Atlas Rises,0,2017-08-11,price_value,playtime,25,0.0071,0.0962
+Atlas Rises,0,2017-08-11,trust_hype,none,27,0.0113,0.1071
+Atlas Rises,0,2017-08-11,trust_hype,votes,27,0.0122,0.1115
+Atlas Rises,0,2017-08-11,trust_hype,playtime,27,0.0095,0.129
+Atlas Rises,1,2017-08-18,performance,none,7,0.0118,0.1045
+Atlas Rises,1,2017-08-18,performance,votes,7,0.0114,0.1018
+Atlas Rises,1,2017-08-18,performance,playtime,7,0.0091,0.0996
+Atlas Rises,1,2017-08-18,crashes,none,12,0.0202,0.1791
+Atlas Rises,1,2017-08-18,crashes,votes,12,0.0189,0.1693
+Atlas Rises,1,2017-08-18,crashes,playtime,12,0.0163,0.1792
+Atlas Rises,1,2017-08-18,save_progress,none,4,0.0067,0.0597
+Atlas Rises,1,2017-08-18,save_progress,votes,4,0.0074,0.0664
+Atlas Rises,1,2017-08-18,save_progress,playtime,4,0.0081,0.0894
+Atlas Rises,1,2017-08-18,bugs,none,14,0.0236,0.209
+Atlas Rises,1,2017-08-18,bugs,votes,14,0.0212,0.1897
+Atlas Rises,1,2017-08-18,bugs,playtime,14,0.0219,0.2414
+Atlas Rises,1,2017-08-18,multiplayer,none,2,0.0034,0.0299
+Atlas Rises,1,2017-08-18,multiplayer,votes,2,0.0044,0.0392
+Atlas Rises,1,2017-08-18,multiplayer,playtime,2,0.0033,0.0358
+Atlas Rises,1,2017-08-18,controls_ui,none,5,0.0084,0.0746
+Atlas Rises,1,2017-08-18,controls_ui,votes,5,0.0092,0.0822
+Atlas Rises,1,2017-08-18,controls_ui,playtime,5,0.0069,0.0754
+Atlas Rises,1,2017-08-18,vr,none,0,0.0,0.0
+Atlas Rises,1,2017-08-18,vr,votes,0,0.0,0.0
+Atlas Rises,1,2017-08-18,vr,playtime,0,0.0,0.0
+Atlas Rises,1,2017-08-18,grind,none,13,0.0219,0.194
+Atlas Rises,1,2017-08-18,grind,votes,13,0.0229,0.2049
+Atlas Rises,1,2017-08-18,grind,playtime,13,0.0232,0.255
+Atlas Rises,1,2017-08-18,content_depth,none,22,0.0371,0.3284
+Atlas Rises,1,2017-08-18,content_depth,votes,22,0.0379,0.3394
+Atlas Rises,1,2017-08-18,content_depth,playtime,22,0.0333,0.3663
+Atlas Rises,1,2017-08-18,combat,none,3,0.0051,0.0448
+Atlas Rises,1,2017-08-18,combat,votes,3,0.0046,0.0409
+Atlas Rises,1,2017-08-18,combat,playtime,3,0.0044,0.0488
+Atlas Rises,1,2017-08-18,survival_onboarding,none,3,0.0051,0.0448
+Atlas Rises,1,2017-08-18,survival_onboarding,votes,3,0.0041,0.0364
+Atlas Rises,1,2017-08-18,survival_onboarding,playtime,3,0.0048,0.0524
+Atlas Rises,1,2017-08-18,localisation,none,1,0.0017,0.0149
+Atlas Rises,1,2017-08-18,localisation,votes,1,0.0014,0.0121
+Atlas Rises,1,2017-08-18,localisation,playtime,1,0.0006,0.0068
+Atlas Rises,1,2017-08-18,price_value,none,8,0.0135,0.1194
+Atlas Rises,1,2017-08-18,price_value,votes,8,0.0118,0.1058
+Atlas Rises,1,2017-08-18,price_value,playtime,8,0.0122,0.1339
+Atlas Rises,1,2017-08-18,trust_hype,none,6,0.0101,0.0896
+Atlas Rises,1,2017-08-18,trust_hype,votes,6,0.011,0.0989
+Atlas Rises,1,2017-08-18,trust_hype,playtime,6,0.0078,0.0859
+Atlas Rises,2,2017-08-25,performance,none,3,0.0101,0.0882
+Atlas Rises,2,2017-08-25,performance,votes,3,0.0106,0.0956
+Atlas Rises,2,2017-08-25,performance,playtime,3,0.0071,0.0765
+Atlas Rises,2,2017-08-25,crashes,none,4,0.0135,0.1176
+Atlas Rises,2,2017-08-25,crashes,votes,4,0.0088,0.0792
+Atlas Rises,2,2017-08-25,crashes,playtime,4,0.0137,0.1476
+Atlas Rises,2,2017-08-25,save_progress,none,0,0.0,0.0
+Atlas Rises,2,2017-08-25,save_progress,votes,0,0.0,0.0
+Atlas Rises,2,2017-08-25,save_progress,playtime,0,0.0,0.0
+Atlas Rises,2,2017-08-25,bugs,none,2,0.0068,0.0588
+Atlas Rises,2,2017-08-25,bugs,votes,2,0.0082,0.0739
+Atlas Rises,2,2017-08-25,bugs,playtime,2,0.0065,0.0698
+Atlas Rises,2,2017-08-25,multiplayer,none,2,0.0068,0.0588
+Atlas Rises,2,2017-08-25,multiplayer,votes,2,0.0055,0.0494
+Atlas Rises,2,2017-08-25,multiplayer,playtime,2,0.0086,0.0927
+Atlas Rises,2,2017-08-25,controls_ui,none,0,0.0,0.0
+Atlas Rises,2,2017-08-25,controls_ui,votes,0,0.0,0.0
+Atlas Rises,2,2017-08-25,controls_ui,playtime,0,0.0,0.0
+Atlas Rises,2,2017-08-25,vr,none,0,0.0,0.0
+Atlas Rises,2,2017-08-25,vr,votes,0,0.0,0.0
+Atlas Rises,2,2017-08-25,vr,playtime,0,0.0,0.0
+Atlas Rises,2,2017-08-25,grind,none,4,0.0135,0.1176
+Atlas Rises,2,2017-08-25,grind,votes,4,0.0162,0.1463
+Atlas Rises,2,2017-08-25,grind,playtime,4,0.0133,0.1435
+Atlas Rises,2,2017-08-25,content_depth,none,8,0.027,0.2353
+Atlas Rises,2,2017-08-25,content_depth,votes,8,0.0269,0.243
+Atlas Rises,2,2017-08-25,content_depth,playtime,8,0.0244,0.2619
+Atlas Rises,2,2017-08-25,combat,none,0,0.0,0.0
+Atlas Rises,2,2017-08-25,combat,votes,0,0.0,0.0
+Atlas Rises,2,2017-08-25,combat,playtime,0,0.0,0.0
+Atlas Rises,2,2017-08-25,survival_onboarding,none,0,0.0,0.0
+Atlas Rises,2,2017-08-25,survival_onboarding,votes,0,0.0,0.0
+Atlas Rises,2,2017-08-25,survival_onboarding,playtime,0,0.0,0.0
+Atlas Rises,2,2017-08-25,localisation,none,0,0.0,0.0
+Atlas Rises,2,2017-08-25,localisation,votes,0,0.0,0.0
+Atlas Rises,2,2017-08-25,localisation,playtime,0,0.0,0.0
+Atlas Rises,2,2017-08-25,price_value,none,5,0.0169,0.1471
+Atlas Rises,2,2017-08-25,price_value,votes,5,0.0206,0.1859
+Atlas Rises,2,2017-08-25,price_value,playtime,5,0.0177,0.1898
+Atlas Rises,2,2017-08-25,trust_hype,none,3,0.0101,0.0882
+Atlas Rises,2,2017-08-25,trust_hype,votes,3,0.0091,0.082
+Atlas Rises,2,2017-08-25,trust_hype,playtime,3,0.0098,0.1058
+Atlas Rises,3,2017-09-01,performance,none,2,0.0117,0.0952
+Atlas Rises,3,2017-09-01,performance,votes,2,0.0104,0.0899
+Atlas Rises,3,2017-09-01,performance,playtime,2,0.0065,0.0663
+Atlas Rises,3,2017-09-01,crashes,none,3,0.0175,0.1429
+Atlas Rises,3,2017-09-01,crashes,votes,3,0.0112,0.0966
+Atlas Rises,3,2017-09-01,crashes,playtime,3,0.0054,0.055
+Atlas Rises,3,2017-09-01,save_progress,none,0,0.0,0.0
+Atlas Rises,3,2017-09-01,save_progress,votes,0,0.0,0.0
+Atlas Rises,3,2017-09-01,save_progress,playtime,0,0.0,0.0
+Atlas Rises,3,2017-09-01,bugs,none,3,0.0175,0.1429
+Atlas Rises,3,2017-09-01,bugs,votes,3,0.0162,0.1395
+Atlas Rises,3,2017-09-01,bugs,playtime,3,0.0142,0.1447
+Atlas Rises,3,2017-09-01,multiplayer,none,1,0.0058,0.0476
+Atlas Rises,3,2017-09-01,multiplayer,votes,1,0.0067,0.0575
+Atlas Rises,3,2017-09-01,multiplayer,playtime,1,0.0067,0.0682
+Atlas Rises,3,2017-09-01,controls_ui,none,1,0.0058,0.0476
+Atlas Rises,3,2017-09-01,controls_ui,votes,1,0.0075,0.0649
+Atlas Rises,3,2017-09-01,controls_ui,playtime,1,0.0074,0.0756
+Atlas Rises,3,2017-09-01,vr,none,0,0.0,0.0
+Atlas Rises,3,2017-09-01,vr,votes,0,0.0,0.0
+Atlas Rises,3,2017-09-01,vr,playtime,0,0.0,0.0
+Atlas Rises,3,2017-09-01,grind,none,3,0.0175,0.1429
+Atlas Rises,3,2017-09-01,grind,votes,3,0.0182,0.1563
+Atlas Rises,3,2017-09-01,grind,playtime,3,0.0158,0.1613
+Atlas Rises,3,2017-09-01,content_depth,none,5,0.0292,0.2381
+Atlas Rises,3,2017-09-01,content_depth,votes,5,0.0314,0.2704
+Atlas Rises,3,2017-09-01,content_depth,playtime,5,0.0291,0.2975
+Atlas Rises,3,2017-09-01,combat,none,0,0.0,0.0
+Atlas Rises,3,2017-09-01,combat,votes,0,0.0,0.0
+Atlas Rises,3,2017-09-01,combat,playtime,0,0.0,0.0
+Atlas Rises,3,2017-09-01,survival_onboarding,none,0,0.0,0.0
+Atlas Rises,3,2017-09-01,survival_onboarding,votes,0,0.0,0.0
+Atlas Rises,3,2017-09-01,survival_onboarding,playtime,0,0.0,0.0
+Atlas Rises,3,2017-09-01,localisation,none,0,0.0,0.0
+Atlas Rises,3,2017-09-01,localisation,votes,0,0.0,0.0
+Atlas Rises,3,2017-09-01,localisation,playtime,0,0.0,0.0
+Atlas Rises,3,2017-09-01,price_value,none,0,0.0,0.0
+Atlas Rises,3,2017-09-01,price_value,votes,0,0.0,0.0
+Atlas Rises,3,2017-09-01,price_value,playtime,0,0.0,0.0
+Atlas Rises,3,2017-09-01,trust_hype,none,1,0.0058,0.0476
+Atlas Rises,3,2017-09-01,trust_hype,votes,1,0.0026,0.022
+Atlas Rises,3,2017-09-01,trust_hype,playtime,1,0.0017,0.0175
+Atlas Rises,4,2017-09-08,performance,none,2,0.0182,0.1111
+Atlas Rises,4,2017-09-08,performance,votes,2,0.0114,0.0634
+Atlas Rises,4,2017-09-08,performance,playtime,2,0.0155,0.1069
+Atlas Rises,4,2017-09-08,crashes,none,2,0.0182,0.1111
+Atlas Rises,4,2017-09-08,crashes,votes,2,0.0197,0.1092
+Atlas Rises,4,2017-09-08,crashes,playtime,2,0.021,0.1445
+Atlas Rises,4,2017-09-08,save_progress,none,0,0.0,0.0
+Atlas Rises,4,2017-09-08,save_progress,votes,0,0.0,0.0
+Atlas Rises,4,2017-09-08,save_progress,playtime,0,0.0,0.0
+Atlas Rises,4,2017-09-08,bugs,none,3,0.0273,0.1667
+Atlas Rises,4,2017-09-08,bugs,votes,3,0.0298,0.1653
+Atlas Rises,4,2017-09-08,bugs,playtime,3,0.0286,0.1967
+Atlas Rises,4,2017-09-08,multiplayer,none,0,0.0,0.0
+Atlas Rises,4,2017-09-08,multiplayer,votes,0,0.0,0.0
+Atlas Rises,4,2017-09-08,multiplayer,playtime,0,0.0,0.0
+Atlas Rises,4,2017-09-08,controls_ui,none,2,0.0182,0.1111
+Atlas Rises,4,2017-09-08,controls_ui,votes,2,0.0273,0.1513
+Atlas Rises,4,2017-09-08,controls_ui,playtime,2,0.0198,0.1361
+Atlas Rises,4,2017-09-08,vr,none,0,0.0,0.0
+Atlas Rises,4,2017-09-08,vr,votes,0,0.0,0.0
+Atlas Rises,4,2017-09-08,vr,playtime,0,0.0,0.0
+Atlas Rises,4,2017-09-08,grind,none,2,0.0182,0.1111
+Atlas Rises,4,2017-09-08,grind,votes,2,0.0273,0.1513
+Atlas Rises,4,2017-09-08,grind,playtime,2,0.0198,0.1361
+Atlas Rises,4,2017-09-08,content_depth,none,4,0.0364,0.2222
+Atlas Rises,4,2017-09-08,content_depth,votes,4,0.0387,0.2147
+Atlas Rises,4,2017-09-08,content_depth,playtime,4,0.0302,0.2078
+Atlas Rises,4,2017-09-08,combat,none,1,0.0091,0.0556
+Atlas Rises,4,2017-09-08,combat,votes,1,0.0172,0.0952
+Atlas Rises,4,2017-09-08,combat,playtime,1,0.0122,0.0839
+Atlas Rises,4,2017-09-08,survival_onboarding,none,0,0.0,0.0
+Atlas Rises,4,2017-09-08,survival_onboarding,votes,0,0.0,0.0
+Atlas Rises,4,2017-09-08,survival_onboarding,playtime,0,0.0,0.0
+Atlas Rises,4,2017-09-08,localisation,none,0,0.0,0.0
+Atlas Rises,4,2017-09-08,localisation,votes,0,0.0,0.0
+Atlas Rises,4,2017-09-08,localisation,playtime,0,0.0,0.0
+Atlas Rises,4,2017-09-08,price_value,none,1,0.0091,0.0556
+Atlas Rises,4,2017-09-08,price_value,votes,1,0.0111,0.0614
+Atlas Rises,4,2017-09-08,price_value,playtime,1,0.0089,0.0616
+Atlas Rises,4,2017-09-08,trust_hype,none,2,0.0182,0.1111
+Atlas Rises,4,2017-09-08,trust_hype,votes,2,0.0212,0.1176
+Atlas Rises,4,2017-09-08,trust_hype,playtime,2,0.0178,0.1227
+Atlas Rises,5,2017-09-15,performance,none,1,0.0089,0.0588
+Atlas Rises,5,2017-09-15,performance,votes,1,0.0039,0.0264
+Atlas Rises,5,2017-09-15,performance,playtime,1,0.011,0.0828
+Atlas Rises,5,2017-09-15,crashes,none,0,0.0,0.0
+Atlas Rises,5,2017-09-15,crashes,votes,0,0.0,0.0
+Atlas Rises,5,2017-09-15,crashes,playtime,0,0.0,0.0
+Atlas Rises,5,2017-09-15,save_progress,none,2,0.0179,0.1176
+Atlas Rises,5,2017-09-15,save_progress,votes,2,0.0121,0.0817
+Atlas Rises,5,2017-09-15,save_progress,playtime,2,0.0209,0.1574
+Atlas Rises,5,2017-09-15,bugs,none,3,0.0268,0.1765
+Atlas Rises,5,2017-09-15,bugs,votes,3,0.029,0.196
+Atlas Rises,5,2017-09-15,bugs,playtime,3,0.0283,0.2129
+Atlas Rises,5,2017-09-15,multiplayer,none,0,0.0,0.0
+Atlas Rises,5,2017-09-15,multiplayer,votes,0,0.0,0.0
+Atlas Rises,5,2017-09-15,multiplayer,playtime,0,0.0,0.0
+Atlas Rises,5,2017-09-15,controls_ui,none,1,0.0089,0.0588
+Atlas Rises,5,2017-09-15,controls_ui,votes,1,0.0093,0.0629
+Atlas Rises,5,2017-09-15,controls_ui,playtime,1,0.0085,0.0638
+Atlas Rises,5,2017-09-15,vr,none,0,0.0,0.0
+Atlas Rises,5,2017-09-15,vr,votes,0,0.0,0.0
+Atlas Rises,5,2017-09-15,vr,playtime,0,0.0,0.0
+Atlas Rises,5,2017-09-15,grind,none,3,0.0268,0.1765
+Atlas Rises,5,2017-09-15,grind,votes,3,0.0214,0.1446
+Atlas Rises,5,2017-09-15,grind,playtime,3,0.0287,0.2164
+Atlas Rises,5,2017-09-15,content_depth,none,6,0.0536,0.3529
+Atlas Rises,5,2017-09-15,content_depth,votes,6,0.0531,0.3589
+Atlas Rises,5,2017-09-15,content_depth,playtime,6,0.0539,0.4056
+Atlas Rises,5,2017-09-15,combat,none,1,0.0089,0.0588
+Atlas Rises,5,2017-09-15,combat,votes,1,0.0115,0.0777
+Atlas Rises,5,2017-09-15,combat,playtime,1,0.0126,0.095
+Atlas Rises,5,2017-09-15,survival_onboarding,none,0,0.0,0.0
+Atlas Rises,5,2017-09-15,survival_onboarding,votes,0,0.0,0.0
+Atlas Rises,5,2017-09-15,survival_onboarding,playtime,0,0.0,0.0
+Atlas Rises,5,2017-09-15,localisation,none,0,0.0,0.0
+Atlas Rises,5,2017-09-15,localisation,votes,0,0.0,0.0
+Atlas Rises,5,2017-09-15,localisation,playtime,0,0.0,0.0
+Atlas Rises,5,2017-09-15,price_value,none,4,0.0357,0.2353
+Atlas Rises,5,2017-09-15,price_value,votes,4,0.0372,0.2513
+Atlas Rises,5,2017-09-15,price_value,playtime,4,0.0367,0.2763
+Atlas Rises,5,2017-09-15,trust_hype,none,3,0.0268,0.1765
+Atlas Rises,5,2017-09-15,trust_hype,votes,3,0.0257,0.1736
+Atlas Rises,5,2017-09-15,trust_hype,playtime,3,0.029,0.2181
+Atlas Rises,6,2017-09-22,performance,none,1,0.0116,0.125
+Atlas Rises,6,2017-09-22,performance,votes,1,0.0047,0.0542
+Atlas Rises,6,2017-09-22,performance,playtime,1,0.01,0.1463
+Atlas Rises,6,2017-09-22,crashes,none,0,0.0,0.0
+Atlas Rises,6,2017-09-22,crashes,votes,0,0.0,0.0
+Atlas Rises,6,2017-09-22,crashes,playtime,0,0.0,0.0
+Atlas Rises,6,2017-09-22,save_progress,none,0,0.0,0.0
+Atlas Rises,6,2017-09-22,save_progress,votes,0,0.0,0.0
+Atlas Rises,6,2017-09-22,save_progress,playtime,0,0.0,0.0
+Atlas Rises,6,2017-09-22,bugs,none,1,0.0116,0.125
+Atlas Rises,6,2017-09-22,bugs,votes,1,0.0047,0.0542
+Atlas Rises,6,2017-09-22,bugs,playtime,1,0.01,0.1463
+Atlas Rises,6,2017-09-22,multiplayer,none,0,0.0,0.0
+Atlas Rises,6,2017-09-22,multiplayer,votes,0,0.0,0.0
+Atlas Rises,6,2017-09-22,multiplayer,playtime,0,0.0,0.0
+Atlas Rises,6,2017-09-22,controls_ui,none,0,0.0,0.0
+Atlas Rises,6,2017-09-22,controls_ui,votes,0,0.0,0.0
+Atlas Rises,6,2017-09-22,controls_ui,playtime,0,0.0,0.0
+Atlas Rises,6,2017-09-22,vr,none,0,0.0,0.0
+Atlas Rises,6,2017-09-22,vr,votes,0,0.0,0.0
+Atlas Rises,6,2017-09-22,vr,playtime,0,0.0,0.0
+Atlas Rises,6,2017-09-22,grind,none,1,0.0116,0.125
+Atlas Rises,6,2017-09-22,grind,votes,1,0.0151,0.1734
+Atlas Rises,6,2017-09-22,grind,playtime,1,0.0063,0.092
+Atlas Rises,6,2017-09-22,content_depth,none,2,0.0233,0.25
+Atlas Rises,6,2017-09-22,content_depth,votes,2,0.023,0.2653
+Atlas Rises,6,2017-09-22,content_depth,playtime,2,0.0115,0.1673
+Atlas Rises,6,2017-09-22,combat,none,0,0.0,0.0
+Atlas Rises,6,2017-09-22,combat,votes,0,0.0,0.0
+Atlas Rises,6,2017-09-22,combat,playtime,0,0.0,0.0
+Atlas Rises,6,2017-09-22,survival_onboarding,none,0,0.0,0.0
+Atlas Rises,6,2017-09-22,survival_onboarding,votes,0,0.0,0.0
+Atlas Rises,6,2017-09-22,survival_onboarding,playtime,0,0.0,0.0
+Atlas Rises,6,2017-09-22,localisation,none,0,0.0,0.0
+Atlas Rises,6,2017-09-22,localisation,votes,0,0.0,0.0
+Atlas Rises,6,2017-09-22,localisation,playtime,0,0.0,0.0
+Atlas Rises,6,2017-09-22,price_value,none,1,0.0116,0.125
+Atlas Rises,6,2017-09-22,price_value,votes,1,0.0151,0.1734
+Atlas Rises,6,2017-09-22,price_value,playtime,1,0.0063,0.092
+Atlas Rises,6,2017-09-22,trust_hype,none,0,0.0,0.0
+Atlas Rises,6,2017-09-22,trust_hype,votes,0,0.0,0.0
+Atlas Rises,6,2017-09-22,trust_hype,playtime,0,0.0,0.0
+Atlas Rises,7,2017-09-29,performance,none,1,0.0101,0.0455
+Atlas Rises,7,2017-09-29,performance,votes,1,0.0043,0.0189
+Atlas Rises,7,2017-09-29,performance,playtime,1,0.0109,0.0577
+Atlas Rises,7,2017-09-29,crashes,none,2,0.0202,0.0909
+Atlas Rises,7,2017-09-29,crashes,votes,2,0.0115,0.0508
+Atlas Rises,7,2017-09-29,crashes,playtime,2,0.0197,0.1042
+Atlas Rises,7,2017-09-29,save_progress,none,0,0.0,0.0
+Atlas Rises,7,2017-09-29,save_progress,votes,0,0.0,0.0
+Atlas Rises,7,2017-09-29,save_progress,playtime,0,0.0,0.0
+Atlas Rises,7,2017-09-29,bugs,none,4,0.0404,0.1818
+Atlas Rises,7,2017-09-29,bugs,votes,4,0.0253,0.1121
+Atlas Rises,7,2017-09-29,bugs,playtime,4,0.0438,0.2315
+Atlas Rises,7,2017-09-29,multiplayer,none,0,0.0,0.0
+Atlas Rises,7,2017-09-29,multiplayer,votes,0,0.0,0.0
+Atlas Rises,7,2017-09-29,multiplayer,playtime,0,0.0,0.0
+Atlas Rises,7,2017-09-29,controls_ui,none,4,0.0404,0.1818
+Atlas Rises,7,2017-09-29,controls_ui,votes,4,0.0598,0.2649
+Atlas Rises,7,2017-09-29,controls_ui,playtime,4,0.0366,0.1934
+Atlas Rises,7,2017-09-29,vr,none,0,0.0,0.0
+Atlas Rises,7,2017-09-29,vr,votes,0,0.0,0.0
+Atlas Rises,7,2017-09-29,vr,playtime,0,0.0,0.0
+Atlas Rises,7,2017-09-29,grind,none,4,0.0404,0.1818
+Atlas Rises,7,2017-09-29,grind,votes,4,0.053,0.2346
+Atlas Rises,7,2017-09-29,grind,playtime,4,0.0387,0.2044
+Atlas Rises,7,2017-09-29,content_depth,none,7,0.0707,0.3182
+Atlas Rises,7,2017-09-29,content_depth,votes,7,0.0797,0.3529
+Atlas Rises,7,2017-09-29,content_depth,playtime,7,0.0513,0.2713
+Atlas Rises,7,2017-09-29,combat,none,2,0.0202,0.0909
+Atlas Rises,7,2017-09-29,combat,votes,2,0.0347,0.1534
+Atlas Rises,7,2017-09-29,combat,playtime,2,0.0202,0.1068
+Atlas Rises,7,2017-09-29,survival_onboarding,none,0,0.0,0.0
+Atlas Rises,7,2017-09-29,survival_onboarding,votes,0,0.0,0.0
+Atlas Rises,7,2017-09-29,survival_onboarding,playtime,0,0.0,0.0
+Atlas Rises,7,2017-09-29,localisation,none,0,0.0,0.0
+Atlas Rises,7,2017-09-29,localisation,votes,0,0.0,0.0
+Atlas Rises,7,2017-09-29,localisation,playtime,0,0.0,0.0
+Atlas Rises,7,2017-09-29,price_value,none,2,0.0202,0.0909
+Atlas Rises,7,2017-09-29,price_value,votes,2,0.02,0.0888
+Atlas Rises,7,2017-09-29,price_value,playtime,2,0.0205,0.1083
+Atlas Rises,7,2017-09-29,trust_hype,none,1,0.0101,0.0455
+Atlas Rises,7,2017-09-29,trust_hype,votes,1,0.0304,0.1346
+Atlas Rises,7,2017-09-29,trust_hype,playtime,1,0.0093,0.0491
+NEXT,-12,2018-05-01,performance,none,0,0.0,0.0
+NEXT,-12,2018-05-01,performance,votes,0,0.0,0.0
+NEXT,-12,2018-05-01,performance,playtime,0,0.0,0.0
+NEXT,-12,2018-05-01,crashes,none,1,0.0333,0.1429
+NEXT,-12,2018-05-01,crashes,votes,1,0.048,0.1574
+NEXT,-12,2018-05-01,crashes,playtime,1,0.0411,0.251
+NEXT,-12,2018-05-01,save_progress,none,0,0.0,0.0
+NEXT,-12,2018-05-01,save_progress,votes,0,0.0,0.0
+NEXT,-12,2018-05-01,save_progress,playtime,0,0.0,0.0
+NEXT,-12,2018-05-01,bugs,none,0,0.0,0.0
+NEXT,-12,2018-05-01,bugs,votes,0,0.0,0.0
+NEXT,-12,2018-05-01,bugs,playtime,0,0.0,0.0
+NEXT,-12,2018-05-01,multiplayer,none,0,0.0,0.0
+NEXT,-12,2018-05-01,multiplayer,votes,0,0.0,0.0
+NEXT,-12,2018-05-01,multiplayer,playtime,0,0.0,0.0
+NEXT,-12,2018-05-01,controls_ui,none,0,0.0,0.0
+NEXT,-12,2018-05-01,controls_ui,votes,0,0.0,0.0
+NEXT,-12,2018-05-01,controls_ui,playtime,0,0.0,0.0
+NEXT,-12,2018-05-01,vr,none,0,0.0,0.0
+NEXT,-12,2018-05-01,vr,votes,0,0.0,0.0
+NEXT,-12,2018-05-01,vr,playtime,0,0.0,0.0
+NEXT,-12,2018-05-01,grind,none,0,0.0,0.0
+NEXT,-12,2018-05-01,grind,votes,0,0.0,0.0
+NEXT,-12,2018-05-01,grind,playtime,0,0.0,0.0
+NEXT,-12,2018-05-01,content_depth,none,1,0.0333,0.1429
+NEXT,-12,2018-05-01,content_depth,votes,1,0.0463,0.1516
+NEXT,-12,2018-05-01,content_depth,playtime,1,0.023,0.1408
+NEXT,-12,2018-05-01,combat,none,0,0.0,0.0
+NEXT,-12,2018-05-01,combat,votes,0,0.0,0.0
+NEXT,-12,2018-05-01,combat,playtime,0,0.0,0.0
+NEXT,-12,2018-05-01,survival_onboarding,none,1,0.0333,0.1429
+NEXT,-12,2018-05-01,survival_onboarding,votes,1,0.0463,0.1516
+NEXT,-12,2018-05-01,survival_onboarding,playtime,1,0.023,0.1408
+NEXT,-12,2018-05-01,localisation,none,0,0.0,0.0
+NEXT,-12,2018-05-01,localisation,votes,0,0.0,0.0
+NEXT,-12,2018-05-01,localisation,playtime,0,0.0,0.0
+NEXT,-12,2018-05-01,price_value,none,3,0.1,0.4286
+NEXT,-12,2018-05-01,price_value,votes,3,0.1314,0.4304
+NEXT,-12,2018-05-01,price_value,playtime,3,0.0616,0.3767
+NEXT,-12,2018-05-01,trust_hype,none,1,0.0333,0.1429
+NEXT,-12,2018-05-01,trust_hype,votes,1,0.0315,0.1033
+NEXT,-12,2018-05-01,trust_hype,playtime,1,0.0102,0.0622
+NEXT,-11,2018-05-08,performance,none,0,0.0,0.0
+NEXT,-11,2018-05-08,performance,votes,0,0.0,0.0
+NEXT,-11,2018-05-08,performance,playtime,0,0.0,0.0
+NEXT,-11,2018-05-08,crashes,none,0,0.0,0.0
+NEXT,-11,2018-05-08,crashes,votes,0,0.0,0.0
+NEXT,-11,2018-05-08,crashes,playtime,0,0.0,0.0
+NEXT,-11,2018-05-08,save_progress,none,0,0.0,0.0
+NEXT,-11,2018-05-08,save_progress,votes,0,0.0,0.0
+NEXT,-11,2018-05-08,save_progress,playtime,0,0.0,0.0
+NEXT,-11,2018-05-08,bugs,none,0,0.0,0.0
+NEXT,-11,2018-05-08,bugs,votes,0,0.0,0.0
+NEXT,-11,2018-05-08,bugs,playtime,0,0.0,0.0
+NEXT,-11,2018-05-08,multiplayer,none,1,0.0217,0.125
+NEXT,-11,2018-05-08,multiplayer,votes,1,0.0312,0.1506
+NEXT,-11,2018-05-08,multiplayer,playtime,1,0.017,0.1114
+NEXT,-11,2018-05-08,controls_ui,none,1,0.0217,0.125
+NEXT,-11,2018-05-08,controls_ui,votes,1,0.0325,0.1566
+NEXT,-11,2018-05-08,controls_ui,playtime,1,0.0151,0.0992
+NEXT,-11,2018-05-08,vr,none,1,0.0217,0.125
+NEXT,-11,2018-05-08,vr,votes,1,0.0325,0.1566
+NEXT,-11,2018-05-08,vr,playtime,1,0.0151,0.0992
+NEXT,-11,2018-05-08,grind,none,0,0.0,0.0
+NEXT,-11,2018-05-08,grind,votes,0,0.0,0.0
+NEXT,-11,2018-05-08,grind,playtime,0,0.0,0.0
+NEXT,-11,2018-05-08,content_depth,none,4,0.087,0.5
+NEXT,-11,2018-05-08,content_depth,votes,4,0.1199,0.5779
+NEXT,-11,2018-05-08,content_depth,playtime,4,0.0726,0.477
+NEXT,-11,2018-05-08,combat,none,0,0.0,0.0
+NEXT,-11,2018-05-08,combat,votes,0,0.0,0.0
+NEXT,-11,2018-05-08,combat,playtime,0,0.0,0.0
+NEXT,-11,2018-05-08,survival_onboarding,none,1,0.0217,0.125
+NEXT,-11,2018-05-08,survival_onboarding,votes,1,0.0312,0.1506
+NEXT,-11,2018-05-08,survival_onboarding,playtime,1,0.017,0.1114
+NEXT,-11,2018-05-08,localisation,none,0,0.0,0.0
+NEXT,-11,2018-05-08,localisation,votes,0,0.0,0.0
+NEXT,-11,2018-05-08,localisation,playtime,0,0.0,0.0
+NEXT,-11,2018-05-08,price_value,none,1,0.0217,0.125
+NEXT,-11,2018-05-08,price_value,votes,1,0.0148,0.0715
+NEXT,-11,2018-05-08,price_value,playtime,1,0.0217,0.1427
+NEXT,-11,2018-05-08,trust_hype,none,2,0.0435,0.25
+NEXT,-11,2018-05-08,trust_hype,votes,2,0.0683,0.3292
+NEXT,-11,2018-05-08,trust_hype,playtime,2,0.0446,0.2928
+NEXT,-10,2018-05-15,performance,none,0,0.0,0.0
+NEXT,-10,2018-05-15,performance,votes,0,0.0,0.0
+NEXT,-10,2018-05-15,performance,playtime,0,0.0,0.0
+NEXT,-10,2018-05-15,crashes,none,0,0.0,0.0
+NEXT,-10,2018-05-15,crashes,votes,0,0.0,0.0
+NEXT,-10,2018-05-15,crashes,playtime,0,0.0,0.0
+NEXT,-10,2018-05-15,save_progress,none,0,0.0,0.0
+NEXT,-10,2018-05-15,save_progress,votes,0,0.0,0.0
+NEXT,-10,2018-05-15,save_progress,playtime,0,0.0,0.0
+NEXT,-10,2018-05-15,bugs,none,0,0.0,0.0
+NEXT,-10,2018-05-15,bugs,votes,0,0.0,0.0
+NEXT,-10,2018-05-15,bugs,playtime,0,0.0,0.0
+NEXT,-10,2018-05-15,multiplayer,none,1,0.0132,0.1111
+NEXT,-10,2018-05-15,multiplayer,votes,1,0.0174,0.1302
+NEXT,-10,2018-05-15,multiplayer,playtime,1,0.012,0.1054
+NEXT,-10,2018-05-15,controls_ui,none,0,0.0,0.0
+NEXT,-10,2018-05-15,controls_ui,votes,0,0.0,0.0
+NEXT,-10,2018-05-15,controls_ui,playtime,0,0.0,0.0
+NEXT,-10,2018-05-15,vr,none,0,0.0,0.0
+NEXT,-10,2018-05-15,vr,votes,0,0.0,0.0
+NEXT,-10,2018-05-15,vr,playtime,0,0.0,0.0
+NEXT,-10,2018-05-15,grind,none,2,0.0263,0.2222
+NEXT,-10,2018-05-15,grind,votes,2,0.0256,0.1917
+NEXT,-10,2018-05-15,grind,playtime,2,0.0296,0.2591
+NEXT,-10,2018-05-15,content_depth,none,1,0.0132,0.1111
+NEXT,-10,2018-05-15,content_depth,votes,1,0.0174,0.1302
+NEXT,-10,2018-05-15,content_depth,playtime,1,0.012,0.1054
+NEXT,-10,2018-05-15,combat,none,0,0.0,0.0
+NEXT,-10,2018-05-15,combat,votes,0,0.0,0.0
+NEXT,-10,2018-05-15,combat,playtime,0,0.0,0.0
+NEXT,-10,2018-05-15,survival_onboarding,none,1,0.0132,0.1111
+NEXT,-10,2018-05-15,survival_onboarding,votes,1,0.0201,0.151
+NEXT,-10,2018-05-15,survival_onboarding,playtime,1,0.0159,0.1395
+NEXT,-10,2018-05-15,localisation,none,0,0.0,0.0
+NEXT,-10,2018-05-15,localisation,votes,0,0.0,0.0
+NEXT,-10,2018-05-15,localisation,playtime,0,0.0,0.0
+NEXT,-10,2018-05-15,price_value,none,1,0.0132,0.1111
+NEXT,-10,2018-05-15,price_value,votes,1,0.0054,0.0407
+NEXT,-10,2018-05-15,price_value,playtime,1,0.0136,0.1195
+NEXT,-10,2018-05-15,trust_hype,none,3,0.0395,0.3333
+NEXT,-10,2018-05-15,trust_hype,votes,3,0.031,0.2324
+NEXT,-10,2018-05-15,trust_hype,playtime,3,0.0329,0.2883
+NEXT,-9,2018-05-22,performance,none,1,0.0147,0.1
+NEXT,-9,2018-05-22,performance,votes,1,0.0062,0.0495
+NEXT,-9,2018-05-22,performance,playtime,1,0.015,0.1256
+NEXT,-9,2018-05-22,crashes,none,0,0.0,0.0
+NEXT,-9,2018-05-22,crashes,votes,0,0.0,0.0
+NEXT,-9,2018-05-22,crashes,playtime,0,0.0,0.0
+NEXT,-9,2018-05-22,save_progress,none,0,0.0,0.0
+NEXT,-9,2018-05-22,save_progress,votes,0,0.0,0.0
+NEXT,-9,2018-05-22,save_progress,playtime,0,0.0,0.0
+NEXT,-9,2018-05-22,bugs,none,1,0.0147,0.1
+NEXT,-9,2018-05-22,bugs,votes,1,0.0129,0.1039
+NEXT,-9,2018-05-22,bugs,playtime,1,0.0123,0.1027
+NEXT,-9,2018-05-22,multiplayer,none,0,0.0,0.0
+NEXT,-9,2018-05-22,multiplayer,votes,0,0.0,0.0
+NEXT,-9,2018-05-22,multiplayer,playtime,0,0.0,0.0
+NEXT,-9,2018-05-22,controls_ui,none,0,0.0,0.0
+NEXT,-9,2018-05-22,controls_ui,votes,0,0.0,0.0
+NEXT,-9,2018-05-22,controls_ui,playtime,0,0.0,0.0
+NEXT,-9,2018-05-22,vr,none,0,0.0,0.0
+NEXT,-9,2018-05-22,vr,votes,0,0.0,0.0
+NEXT,-9,2018-05-22,vr,playtime,0,0.0,0.0
+NEXT,-9,2018-05-22,grind,none,3,0.0441,0.3
+NEXT,-9,2018-05-22,grind,votes,3,0.0284,0.2281
+NEXT,-9,2018-05-22,grind,playtime,3,0.0366,0.307
+NEXT,-9,2018-05-22,content_depth,none,2,0.0294,0.2
+NEXT,-9,2018-05-22,content_depth,votes,2,0.0191,0.1534
+NEXT,-9,2018-05-22,content_depth,playtime,2,0.0257,0.2153
+NEXT,-9,2018-05-22,combat,none,0,0.0,0.0
+NEXT,-9,2018-05-22,combat,votes,0,0.0,0.0
+NEXT,-9,2018-05-22,combat,playtime,0,0.0,0.0
+NEXT,-9,2018-05-22,survival_onboarding,none,0,0.0,0.0
+NEXT,-9,2018-05-22,survival_onboarding,votes,0,0.0,0.0
+NEXT,-9,2018-05-22,survival_onboarding,playtime,0,0.0,0.0
+NEXT,-9,2018-05-22,localisation,none,0,0.0,0.0
+NEXT,-9,2018-05-22,localisation,votes,0,0.0,0.0
+NEXT,-9,2018-05-22,localisation,playtime,0,0.0,0.0
+NEXT,-9,2018-05-22,price_value,none,1,0.0147,0.1
+NEXT,-9,2018-05-22,price_value,votes,1,0.0129,0.1039
+NEXT,-9,2018-05-22,price_value,playtime,1,0.0107,0.0898
+NEXT,-9,2018-05-22,trust_hype,none,1,0.0147,0.1
+NEXT,-9,2018-05-22,trust_hype,votes,1,0.0129,0.1039
+NEXT,-9,2018-05-22,trust_hype,playtime,1,0.0123,0.1027
+NEXT,-8,2018-05-29,performance,none,1,0.0159,0.0769
+NEXT,-8,2018-05-29,performance,votes,1,0.0112,0.0512
+NEXT,-8,2018-05-29,performance,playtime,1,0.018,0.1047
+NEXT,-8,2018-05-29,crashes,none,0,0.0,0.0
+NEXT,-8,2018-05-29,crashes,votes,0,0.0,0.0
+NEXT,-8,2018-05-29,crashes,playtime,0,0.0,0.0
+NEXT,-8,2018-05-29,save_progress,none,1,0.0159,0.0769
+NEXT,-8,2018-05-29,save_progress,votes,1,0.0112,0.0512
+NEXT,-8,2018-05-29,save_progress,playtime,1,0.0208,0.1208
+NEXT,-8,2018-05-29,bugs,none,2,0.0317,0.1538
+NEXT,-8,2018-05-29,bugs,votes,2,0.0269,0.1235
+NEXT,-8,2018-05-29,bugs,playtime,2,0.0458,0.2666
+NEXT,-8,2018-05-29,multiplayer,none,0,0.0,0.0
+NEXT,-8,2018-05-29,multiplayer,votes,0,0.0,0.0
+NEXT,-8,2018-05-29,multiplayer,playtime,0,0.0,0.0
+NEXT,-8,2018-05-29,controls_ui,none,1,0.0159,0.0769
+NEXT,-8,2018-05-29,controls_ui,votes,1,0.0112,0.0512
+NEXT,-8,2018-05-29,controls_ui,playtime,1,0.0208,0.1208
+NEXT,-8,2018-05-29,vr,none,0,0.0,0.0
+NEXT,-8,2018-05-29,vr,votes,0,0.0,0.0
+NEXT,-8,2018-05-29,vr,playtime,0,0.0,0.0
+NEXT,-8,2018-05-29,grind,none,2,0.0317,0.1538
+NEXT,-8,2018-05-29,grind,votes,2,0.0223,0.1025
+NEXT,-8,2018-05-29,grind,playtime,2,0.0289,0.168
+NEXT,-8,2018-05-29,content_depth,none,3,0.0476,0.2308
+NEXT,-8,2018-05-29,content_depth,votes,3,0.0289,0.1328
+NEXT,-8,2018-05-29,content_depth,playtime,3,0.0353,0.2051
+NEXT,-8,2018-05-29,combat,none,0,0.0,0.0
+NEXT,-8,2018-05-29,combat,votes,0,0.0,0.0
+NEXT,-8,2018-05-29,combat,playtime,0,0.0,0.0
+NEXT,-8,2018-05-29,survival_onboarding,none,1,0.0159,0.0769
+NEXT,-8,2018-05-29,survival_onboarding,votes,1,0.0112,0.0512
+NEXT,-8,2018-05-29,survival_onboarding,playtime,1,0.0109,0.0633
+NEXT,-8,2018-05-29,localisation,none,0,0.0,0.0
+NEXT,-8,2018-05-29,localisation,votes,0,0.0,0.0
+NEXT,-8,2018-05-29,localisation,playtime,0,0.0,0.0
+NEXT,-8,2018-05-29,price_value,none,4,0.0635,0.3077
+NEXT,-8,2018-05-29,price_value,votes,4,0.0847,0.3883
+NEXT,-8,2018-05-29,price_value,playtime,4,0.0594,0.3457
+NEXT,-8,2018-05-29,trust_hype,none,2,0.0317,0.1538
+NEXT,-8,2018-05-29,trust_hype,votes,2,0.0306,0.1404
+NEXT,-8,2018-05-29,trust_hype,playtime,2,0.0335,0.1947
+NEXT,-7,2018-06-05,performance,none,1,0.0213,0.1429
+NEXT,-7,2018-06-05,performance,votes,1,0.0087,0.0573
+NEXT,-7,2018-06-05,performance,playtime,1,0.0173,0.1533
+NEXT,-7,2018-06-05,crashes,none,1,0.0213,0.1429
+NEXT,-7,2018-06-05,crashes,votes,1,0.0267,0.1765
+NEXT,-7,2018-06-05,crashes,playtime,1,0.0152,0.1345
+NEXT,-7,2018-06-05,save_progress,none,0,0.0,0.0
+NEXT,-7,2018-06-05,save_progress,votes,0,0.0,0.0
+NEXT,-7,2018-06-05,save_progress,playtime,0,0.0,0.0
+NEXT,-7,2018-06-05,bugs,none,0,0.0,0.0
+NEXT,-7,2018-06-05,bugs,votes,0,0.0,0.0
+NEXT,-7,2018-06-05,bugs,playtime,0,0.0,0.0
+NEXT,-7,2018-06-05,multiplayer,none,0,0.0,0.0
+NEXT,-7,2018-06-05,multiplayer,votes,0,0.0,0.0
+NEXT,-7,2018-06-05,multiplayer,playtime,0,0.0,0.0
+NEXT,-7,2018-06-05,controls_ui,none,1,0.0213,0.1429
+NEXT,-7,2018-06-05,controls_ui,votes,1,0.0087,0.0573
+NEXT,-7,2018-06-05,controls_ui,playtime,1,0.0173,0.1533
+NEXT,-7,2018-06-05,vr,none,0,0.0,0.0
+NEXT,-7,2018-06-05,vr,votes,0,0.0,0.0
+NEXT,-7,2018-06-05,vr,playtime,0,0.0,0.0
+NEXT,-7,2018-06-05,grind,none,1,0.0213,0.1429
+NEXT,-7,2018-06-05,grind,votes,1,0.0087,0.0573
+NEXT,-7,2018-06-05,grind,playtime,1,0.0173,0.1533
+NEXT,-7,2018-06-05,content_depth,none,2,0.0426,0.2857
+NEXT,-7,2018-06-05,content_depth,votes,2,0.0353,0.2338
+NEXT,-7,2018-06-05,content_depth,playtime,2,0.0325,0.2878
+NEXT,-7,2018-06-05,combat,none,1,0.0213,0.1429
+NEXT,-7,2018-06-05,combat,votes,1,0.0087,0.0573
+NEXT,-7,2018-06-05,combat,playtime,1,0.0173,0.1533
+NEXT,-7,2018-06-05,survival_onboarding,none,0,0.0,0.0
+NEXT,-7,2018-06-05,survival_onboarding,votes,0,0.0,0.0
+NEXT,-7,2018-06-05,survival_onboarding,playtime,0,0.0,0.0
+NEXT,-7,2018-06-05,localisation,none,0,0.0,0.0
+NEXT,-7,2018-06-05,localisation,votes,0,0.0,0.0
+NEXT,-7,2018-06-05,localisation,playtime,0,0.0,0.0
+NEXT,-7,2018-06-05,price_value,none,1,0.0213,0.1429
+NEXT,-7,2018-06-05,price_value,votes,1,0.0242,0.16
+NEXT,-7,2018-06-05,price_value,playtime,1,0.0182,0.1615
+NEXT,-7,2018-06-05,trust_hype,none,0,0.0,0.0
+NEXT,-7,2018-06-05,trust_hype,votes,0,0.0,0.0
+NEXT,-7,2018-06-05,trust_hype,playtime,0,0.0,0.0
+NEXT,-6,2018-06-12,performance,none,1,0.0256,0.1429
+NEXT,-6,2018-06-12,performance,votes,1,0.0385,0.1818
+NEXT,-6,2018-06-12,performance,playtime,1,0.0249,0.1706
+NEXT,-6,2018-06-12,crashes,none,2,0.0513,0.2857
+NEXT,-6,2018-06-12,crashes,votes,2,0.0552,0.2611
+NEXT,-6,2018-06-12,crashes,playtime,2,0.0452,0.3098
+NEXT,-6,2018-06-12,save_progress,none,0,0.0,0.0
+NEXT,-6,2018-06-12,save_progress,votes,0,0.0,0.0
+NEXT,-6,2018-06-12,save_progress,playtime,0,0.0,0.0
+NEXT,-6,2018-06-12,bugs,none,3,0.0769,0.4286
+NEXT,-6,2018-06-12,bugs,votes,3,0.0898,0.4245
+NEXT,-6,2018-06-12,bugs,playtime,3,0.0729,0.4999
+NEXT,-6,2018-06-12,multiplayer,none,0,0.0,0.0
+NEXT,-6,2018-06-12,multiplayer,votes,0,0.0,0.0
+NEXT,-6,2018-06-12,multiplayer,playtime,0,0.0,0.0
+NEXT,-6,2018-06-12,controls_ui,none,1,0.0256,0.1429
+NEXT,-6,2018-06-12,controls_ui,votes,1,0.0163,0.0771
+NEXT,-6,2018-06-12,controls_ui,playtime,1,0.0209,0.1437
+NEXT,-6,2018-06-12,vr,none,0,0.0,0.0
+NEXT,-6,2018-06-12,vr,votes,0,0.0,0.0
+NEXT,-6,2018-06-12,vr,playtime,0,0.0,0.0
+NEXT,-6,2018-06-12,grind,none,1,0.0256,0.1429
+NEXT,-6,2018-06-12,grind,votes,1,0.023,0.1086
+NEXT,-6,2018-06-12,grind,playtime,1,0.0261,0.1793
+NEXT,-6,2018-06-12,content_depth,none,0,0.0,0.0
+NEXT,-6,2018-06-12,content_depth,votes,0,0.0,0.0
+NEXT,-6,2018-06-12,content_depth,playtime,0,0.0,0.0
+NEXT,-6,2018-06-12,combat,none,0,0.0,0.0
+NEXT,-6,2018-06-12,combat,votes,0,0.0,0.0
+NEXT,-6,2018-06-12,combat,playtime,0,0.0,0.0
+NEXT,-6,2018-06-12,survival_onboarding,none,0,0.0,0.0
+NEXT,-6,2018-06-12,survival_onboarding,votes,0,0.0,0.0
+NEXT,-6,2018-06-12,survival_onboarding,playtime,0,0.0,0.0
+NEXT,-6,2018-06-12,localisation,none,0,0.0,0.0
+NEXT,-6,2018-06-12,localisation,votes,0,0.0,0.0
+NEXT,-6,2018-06-12,localisation,playtime,0,0.0,0.0
+NEXT,-6,2018-06-12,price_value,none,1,0.0256,0.1429
+NEXT,-6,2018-06-12,price_value,votes,1,0.0583,0.2759
+NEXT,-6,2018-06-12,price_value,playtime,1,0.0131,0.0898
+NEXT,-6,2018-06-12,trust_hype,none,2,0.0513,0.2857
+NEXT,-6,2018-06-12,trust_hype,votes,2,0.0432,0.2041
+NEXT,-6,2018-06-12,trust_hype,playtime,2,0.0443,0.3036
+NEXT,-5,2018-06-19,performance,none,2,0.0185,0.087
+NEXT,-5,2018-06-19,performance,votes,2,0.0248,0.1145
+NEXT,-5,2018-06-19,performance,playtime,2,0.0085,0.0553
+NEXT,-5,2018-06-19,crashes,none,0,0.0,0.0
+NEXT,-5,2018-06-19,crashes,votes,0,0.0,0.0
+NEXT,-5,2018-06-19,crashes,playtime,0,0.0,0.0
+NEXT,-5,2018-06-19,save_progress,none,0,0.0,0.0
+NEXT,-5,2018-06-19,save_progress,votes,0,0.0,0.0
+NEXT,-5,2018-06-19,save_progress,playtime,0,0.0,0.0
+NEXT,-5,2018-06-19,bugs,none,2,0.0185,0.087
+NEXT,-5,2018-06-19,bugs,votes,2,0.0167,0.0772
+NEXT,-5,2018-06-19,bugs,playtime,2,0.0086,0.0561
+NEXT,-5,2018-06-19,multiplayer,none,0,0.0,0.0
+NEXT,-5,2018-06-19,multiplayer,votes,0,0.0,0.0
+NEXT,-5,2018-06-19,multiplayer,playtime,0,0.0,0.0
+NEXT,-5,2018-06-19,controls_ui,none,1,0.0093,0.0435
+NEXT,-5,2018-06-19,controls_ui,votes,1,0.0093,0.0428
+NEXT,-5,2018-06-19,controls_ui,playtime,1,0.005,0.0325
+NEXT,-5,2018-06-19,vr,none,0,0.0,0.0
+NEXT,-5,2018-06-19,vr,votes,0,0.0,0.0
+NEXT,-5,2018-06-19,vr,playtime,0,0.0,0.0
+NEXT,-5,2018-06-19,grind,none,1,0.0093,0.0435
+NEXT,-5,2018-06-19,grind,votes,1,0.0081,0.0376
+NEXT,-5,2018-06-19,grind,playtime,1,0.0052,0.034
+NEXT,-5,2018-06-19,content_depth,none,7,0.0648,0.3043
+NEXT,-5,2018-06-19,content_depth,votes,7,0.077,0.3561
+NEXT,-5,2018-06-19,content_depth,playtime,7,0.0553,0.3616
+NEXT,-5,2018-06-19,combat,none,1,0.0093,0.0435
+NEXT,-5,2018-06-19,combat,votes,1,0.0135,0.0625
+NEXT,-5,2018-06-19,combat,playtime,1,0.0094,0.0613
+NEXT,-5,2018-06-19,survival_onboarding,none,0,0.0,0.0
+NEXT,-5,2018-06-19,survival_onboarding,votes,0,0.0,0.0
+NEXT,-5,2018-06-19,survival_onboarding,playtime,0,0.0,0.0
+NEXT,-5,2018-06-19,localisation,none,0,0.0,0.0
+NEXT,-5,2018-06-19,localisation,votes,0,0.0,0.0
+NEXT,-5,2018-06-19,localisation,playtime,0,0.0,0.0
+NEXT,-5,2018-06-19,price_value,none,2,0.0185,0.087
+NEXT,-5,2018-06-19,price_value,votes,2,0.0174,0.0805
+NEXT,-5,2018-06-19,price_value,playtime,2,0.0133,0.0869
+NEXT,-5,2018-06-19,trust_hype,none,2,0.0185,0.087
+NEXT,-5,2018-06-19,trust_hype,votes,2,0.0221,0.1021
+NEXT,-5,2018-06-19,trust_hype,playtime,2,0.0073,0.0474
+NEXT,-4,2018-06-26,performance,none,3,0.0226,0.125
+NEXT,-4,2018-06-26,performance,votes,3,0.0256,0.1162
+NEXT,-4,2018-06-26,performance,playtime,3,0.0268,0.1856
+NEXT,-4,2018-06-26,crashes,none,3,0.0226,0.125
+NEXT,-4,2018-06-26,crashes,votes,3,0.0225,0.1021
+NEXT,-4,2018-06-26,crashes,playtime,3,0.0213,0.1473
+NEXT,-4,2018-06-26,save_progress,none,0,0.0,0.0
+NEXT,-4,2018-06-26,save_progress,votes,0,0.0,0.0
+NEXT,-4,2018-06-26,save_progress,playtime,0,0.0,0.0
+NEXT,-4,2018-06-26,bugs,none,1,0.0075,0.0417
+NEXT,-4,2018-06-26,bugs,votes,1,0.0065,0.0293
+NEXT,-4,2018-06-26,bugs,playtime,1,0.0028,0.0194
+NEXT,-4,2018-06-26,multiplayer,none,0,0.0,0.0
+NEXT,-4,2018-06-26,multiplayer,votes,0,0.0,0.0
+NEXT,-4,2018-06-26,multiplayer,playtime,0,0.0,0.0
+NEXT,-4,2018-06-26,controls_ui,none,3,0.0226,0.125
+NEXT,-4,2018-06-26,controls_ui,votes,3,0.0309,0.1401
+NEXT,-4,2018-06-26,controls_ui,playtime,3,0.0211,0.146
+NEXT,-4,2018-06-26,vr,none,0,0.0,0.0
+NEXT,-4,2018-06-26,vr,votes,0,0.0,0.0
+NEXT,-4,2018-06-26,vr,playtime,0,0.0,0.0
+NEXT,-4,2018-06-26,grind,none,3,0.0226,0.125
+NEXT,-4,2018-06-26,grind,votes,3,0.0289,0.1311
+NEXT,-4,2018-06-26,grind,playtime,3,0.0233,0.1612
+NEXT,-4,2018-06-26,content_depth,none,5,0.0376,0.2083
+NEXT,-4,2018-06-26,content_depth,votes,5,0.0593,0.269
+NEXT,-4,2018-06-26,content_depth,playtime,5,0.0306,0.2116
+NEXT,-4,2018-06-26,combat,none,1,0.0075,0.0417
+NEXT,-4,2018-06-26,combat,votes,1,0.0102,0.0463
+NEXT,-4,2018-06-26,combat,playtime,1,0.0077,0.0531
+NEXT,-4,2018-06-26,survival_onboarding,none,0,0.0,0.0
+NEXT,-4,2018-06-26,survival_onboarding,votes,0,0.0,0.0
+NEXT,-4,2018-06-26,survival_onboarding,playtime,0,0.0,0.0
+NEXT,-4,2018-06-26,localisation,none,0,0.0,0.0
+NEXT,-4,2018-06-26,localisation,votes,0,0.0,0.0
+NEXT,-4,2018-06-26,localisation,playtime,0,0.0,0.0
+NEXT,-4,2018-06-26,price_value,none,3,0.0226,0.125
+NEXT,-4,2018-06-26,price_value,votes,3,0.0348,0.158
+NEXT,-4,2018-06-26,price_value,playtime,3,0.0104,0.0718
+NEXT,-4,2018-06-26,trust_hype,none,1,0.0075,0.0417
+NEXT,-4,2018-06-26,trust_hype,votes,1,0.0104,0.047
+NEXT,-4,2018-06-26,trust_hype,playtime,1,0.0112,0.0777
+NEXT,-3,2018-07-03,performance,none,0,0.0,0.0
+NEXT,-3,2018-07-03,performance,votes,0,0.0,0.0
+NEXT,-3,2018-07-03,performance,playtime,0,0.0,0.0
+NEXT,-3,2018-07-03,crashes,none,0,0.0,0.0
+NEXT,-3,2018-07-03,crashes,votes,0,0.0,0.0
+NEXT,-3,2018-07-03,crashes,playtime,0,0.0,0.0
+NEXT,-3,2018-07-03,save_progress,none,0,0.0,0.0
+NEXT,-3,2018-07-03,save_progress,votes,0,0.0,0.0
+NEXT,-3,2018-07-03,save_progress,playtime,0,0.0,0.0
+NEXT,-3,2018-07-03,bugs,none,2,0.022,0.2
+NEXT,-3,2018-07-03,bugs,votes,2,0.0418,0.3235
+NEXT,-3,2018-07-03,bugs,playtime,2,0.0345,0.2958
+NEXT,-3,2018-07-03,multiplayer,none,0,0.0,0.0
+NEXT,-3,2018-07-03,multiplayer,votes,0,0.0,0.0
+NEXT,-3,2018-07-03,multiplayer,playtime,0,0.0,0.0
+NEXT,-3,2018-07-03,controls_ui,none,1,0.011,0.1
+NEXT,-3,2018-07-03,controls_ui,votes,1,0.0052,0.0399
+NEXT,-3,2018-07-03,controls_ui,playtime,1,0.0147,0.1262
+NEXT,-3,2018-07-03,vr,none,0,0.0,0.0
+NEXT,-3,2018-07-03,vr,votes,0,0.0,0.0
+NEXT,-3,2018-07-03,vr,playtime,0,0.0,0.0
+NEXT,-3,2018-07-03,grind,none,1,0.011,0.1
+NEXT,-3,2018-07-03,grind,votes,1,0.0159,0.1229
+NEXT,-3,2018-07-03,grind,playtime,1,0.0086,0.0738
+NEXT,-3,2018-07-03,content_depth,none,3,0.033,0.3
+NEXT,-3,2018-07-03,content_depth,votes,3,0.0549,0.4241
+NEXT,-3,2018-07-03,content_depth,playtime,3,0.0361,0.3093
+NEXT,-3,2018-07-03,combat,none,0,0.0,0.0
+NEXT,-3,2018-07-03,combat,votes,0,0.0,0.0
+NEXT,-3,2018-07-03,combat,playtime,0,0.0,0.0
+NEXT,-3,2018-07-03,survival_onboarding,none,0,0.0,0.0
+NEXT,-3,2018-07-03,survival_onboarding,votes,0,0.0,0.0
+NEXT,-3,2018-07-03,survival_onboarding,playtime,0,0.0,0.0
+NEXT,-3,2018-07-03,localisation,none,0,0.0,0.0
+NEXT,-3,2018-07-03,localisation,votes,0,0.0,0.0
+NEXT,-3,2018-07-03,localisation,playtime,0,0.0,0.0
+NEXT,-3,2018-07-03,price_value,none,0,0.0,0.0
+NEXT,-3,2018-07-03,price_value,votes,0,0.0,0.0
+NEXT,-3,2018-07-03,price_value,playtime,0,0.0,0.0
+NEXT,-3,2018-07-03,trust_hype,none,2,0.022,0.2
+NEXT,-3,2018-07-03,trust_hype,votes,2,0.0275,0.2129
+NEXT,-3,2018-07-03,trust_hype,playtime,2,0.0264,0.2263
+NEXT,-2,2018-07-10,performance,none,2,0.0241,0.1429
+NEXT,-2,2018-07-10,performance,votes,2,0.0257,0.1562
+NEXT,-2,2018-07-10,performance,playtime,2,0.0181,0.1211
+NEXT,-2,2018-07-10,crashes,none,2,0.0241,0.1429
+NEXT,-2,2018-07-10,crashes,votes,2,0.0311,0.189
+NEXT,-2,2018-07-10,crashes,playtime,2,0.0278,0.1863
+NEXT,-2,2018-07-10,save_progress,none,1,0.012,0.0714
+NEXT,-2,2018-07-10,save_progress,votes,1,0.0045,0.0275
+NEXT,-2,2018-07-10,save_progress,playtime,1,0.0149,0.0999
+NEXT,-2,2018-07-10,bugs,none,2,0.0241,0.1429
+NEXT,-2,2018-07-10,bugs,votes,2,0.023,0.1398
+NEXT,-2,2018-07-10,bugs,playtime,2,0.0268,0.1794
+NEXT,-2,2018-07-10,multiplayer,none,0,0.0,0.0
+NEXT,-2,2018-07-10,multiplayer,votes,0,0.0,0.0
+NEXT,-2,2018-07-10,multiplayer,playtime,0,0.0,0.0
+NEXT,-2,2018-07-10,controls_ui,none,2,0.0241,0.1429
+NEXT,-2,2018-07-10,controls_ui,votes,2,0.0303,0.184
+NEXT,-2,2018-07-10,controls_ui,playtime,2,0.0302,0.202
+NEXT,-2,2018-07-10,vr,none,0,0.0,0.0
+NEXT,-2,2018-07-10,vr,votes,0,0.0,0.0
+NEXT,-2,2018-07-10,vr,playtime,0,0.0,0.0
+NEXT,-2,2018-07-10,grind,none,2,0.0241,0.1429
+NEXT,-2,2018-07-10,grind,votes,2,0.0244,0.1483
+NEXT,-2,2018-07-10,grind,playtime,2,0.0185,0.1239
+NEXT,-2,2018-07-10,content_depth,none,4,0.0482,0.2857
+NEXT,-2,2018-07-10,content_depth,votes,4,0.047,0.2854
+NEXT,-2,2018-07-10,content_depth,playtime,4,0.0329,0.2203
+NEXT,-2,2018-07-10,combat,none,0,0.0,0.0
+NEXT,-2,2018-07-10,combat,votes,0,0.0,0.0
+NEXT,-2,2018-07-10,combat,playtime,0,0.0,0.0
+NEXT,-2,2018-07-10,survival_onboarding,none,0,0.0,0.0
+NEXT,-2,2018-07-10,survival_onboarding,votes,0,0.0,0.0
+NEXT,-2,2018-07-10,survival_onboarding,playtime,0,0.0,0.0
+NEXT,-2,2018-07-10,localisation,none,0,0.0,0.0
+NEXT,-2,2018-07-10,localisation,votes,0,0.0,0.0
+NEXT,-2,2018-07-10,localisation,playtime,0,0.0,0.0
+NEXT,-2,2018-07-10,price_value,none,4,0.0482,0.2857
+NEXT,-2,2018-07-10,price_value,votes,4,0.064,0.3888
+NEXT,-2,2018-07-10,price_value,playtime,4,0.035,0.2344
+NEXT,-2,2018-07-10,trust_hype,none,1,0.012,0.0714
+NEXT,-2,2018-07-10,trust_hype,votes,1,0.0154,0.0933
+NEXT,-2,2018-07-10,trust_hype,playtime,1,0.0179,0.1197
+NEXT,-1,2018-07-17,performance,none,2,0.0043,0.0714
+NEXT,-1,2018-07-17,performance,votes,2,0.0017,0.034
+NEXT,-1,2018-07-17,performance,playtime,2,0.0053,0.1129
+NEXT,-1,2018-07-17,crashes,none,1,0.0022,0.0357
+NEXT,-1,2018-07-17,crashes,votes,1,0.0022,0.0443
+NEXT,-1,2018-07-17,crashes,playtime,1,0.0014,0.0311
+NEXT,-1,2018-07-17,save_progress,none,0,0.0,0.0
+NEXT,-1,2018-07-17,save_progress,votes,0,0.0,0.0
+NEXT,-1,2018-07-17,save_progress,playtime,0,0.0,0.0
+NEXT,-1,2018-07-17,bugs,none,1,0.0022,0.0357
+NEXT,-1,2018-07-17,bugs,votes,1,0.003,0.0592
+NEXT,-1,2018-07-17,bugs,playtime,1,0.0019,0.0417
+NEXT,-1,2018-07-17,multiplayer,none,1,0.0022,0.0357
+NEXT,-1,2018-07-17,multiplayer,votes,1,0.0029,0.0577
+NEXT,-1,2018-07-17,multiplayer,playtime,1,0.0015,0.0329
+NEXT,-1,2018-07-17,controls_ui,none,1,0.0022,0.0357
+NEXT,-1,2018-07-17,controls_ui,votes,1,0.0022,0.0443
+NEXT,-1,2018-07-17,controls_ui,playtime,1,0.0033,0.0707
+NEXT,-1,2018-07-17,vr,none,0,0.0,0.0
+NEXT,-1,2018-07-17,vr,votes,0,0.0,0.0
+NEXT,-1,2018-07-17,vr,playtime,0,0.0,0.0
+NEXT,-1,2018-07-17,grind,none,4,0.0086,0.1429
+NEXT,-1,2018-07-17,grind,votes,4,0.0061,0.1205
+NEXT,-1,2018-07-17,grind,playtime,4,0.0072,0.1537
+NEXT,-1,2018-07-17,content_depth,none,5,0.0108,0.1786
+NEXT,-1,2018-07-17,content_depth,votes,5,0.0083,0.1648
+NEXT,-1,2018-07-17,content_depth,playtime,5,0.01,0.2137
+NEXT,-1,2018-07-17,combat,none,1,0.0022,0.0357
+NEXT,-1,2018-07-17,combat,votes,1,0.0029,0.0577
+NEXT,-1,2018-07-17,combat,playtime,1,0.0015,0.0329
+NEXT,-1,2018-07-17,survival_onboarding,none,0,0.0,0.0
+NEXT,-1,2018-07-17,survival_onboarding,votes,0,0.0,0.0
+NEXT,-1,2018-07-17,survival_onboarding,playtime,0,0.0,0.0
+NEXT,-1,2018-07-17,localisation,none,0,0.0,0.0
+NEXT,-1,2018-07-17,localisation,votes,0,0.0,0.0
+NEXT,-1,2018-07-17,localisation,playtime,0,0.0,0.0
+NEXT,-1,2018-07-17,price_value,none,3,0.0065,0.1071
+NEXT,-1,2018-07-17,price_value,votes,3,0.0069,0.1377
+NEXT,-1,2018-07-17,price_value,playtime,3,0.0059,0.1263
+NEXT,-1,2018-07-17,trust_hype,none,3,0.0065,0.1071
+NEXT,-1,2018-07-17,trust_hype,votes,3,0.0066,0.1308
+NEXT,-1,2018-07-17,trust_hype,playtime,3,0.0064,0.1373
+NEXT,0,2018-07-24,performance,none,142,0.0211,0.1757
+NEXT,0,2018-07-24,performance,votes,142,0.0238,0.1819
+NEXT,0,2018-07-24,performance,playtime,142,0.0138,0.1464
+NEXT,0,2018-07-24,crashes,none,109,0.0162,0.1349
+NEXT,0,2018-07-24,crashes,votes,109,0.0175,0.1341
+NEXT,0,2018-07-24,crashes,playtime,109,0.0124,0.1316
+NEXT,0,2018-07-24,save_progress,none,37,0.0055,0.0458
+NEXT,0,2018-07-24,save_progress,votes,37,0.006,0.0456
+NEXT,0,2018-07-24,save_progress,playtime,37,0.0059,0.0627
+NEXT,0,2018-07-24,bugs,none,193,0.0287,0.2389
+NEXT,0,2018-07-24,bugs,votes,193,0.0324,0.2478
+NEXT,0,2018-07-24,bugs,playtime,193,0.0282,0.2986
+NEXT,0,2018-07-24,multiplayer,none,34,0.005,0.0421
+NEXT,0,2018-07-24,multiplayer,votes,34,0.0058,0.0447
+NEXT,0,2018-07-24,multiplayer,playtime,34,0.005,0.0527
+NEXT,0,2018-07-24,controls_ui,none,90,0.0134,0.1114
+NEXT,0,2018-07-24,controls_ui,votes,90,0.0167,0.1277
+NEXT,0,2018-07-24,controls_ui,playtime,90,0.0109,0.1154
+NEXT,0,2018-07-24,vr,none,5,0.0007,0.0062
+NEXT,0,2018-07-24,vr,votes,5,0.001,0.0077
+NEXT,0,2018-07-24,vr,playtime,5,0.0006,0.0064
+NEXT,0,2018-07-24,grind,none,98,0.0146,0.1213
+NEXT,0,2018-07-24,grind,votes,98,0.0195,0.1492
+NEXT,0,2018-07-24,grind,playtime,98,0.0136,0.1442
+NEXT,0,2018-07-24,content_depth,none,151,0.0224,0.1869
+NEXT,0,2018-07-24,content_depth,votes,151,0.029,0.2217
+NEXT,0,2018-07-24,content_depth,playtime,151,0.0183,0.1942
+NEXT,0,2018-07-24,combat,none,24,0.0036,0.0297
+NEXT,0,2018-07-24,combat,votes,24,0.0045,0.0345
+NEXT,0,2018-07-24,combat,playtime,24,0.0032,0.0337
+NEXT,0,2018-07-24,survival_onboarding,none,50,0.0074,0.0619
+NEXT,0,2018-07-24,survival_onboarding,votes,50,0.0082,0.0625
+NEXT,0,2018-07-24,survival_onboarding,playtime,50,0.0049,0.0514
+NEXT,0,2018-07-24,localisation,none,0,0.0,0.0
+NEXT,0,2018-07-24,localisation,votes,0,0.0,0.0
+NEXT,0,2018-07-24,localisation,playtime,0,0.0,0.0
+NEXT,0,2018-07-24,price_value,none,46,0.0068,0.0569
+NEXT,0,2018-07-24,price_value,votes,46,0.0077,0.0593
+NEXT,0,2018-07-24,price_value,playtime,46,0.0055,0.0587
+NEXT,0,2018-07-24,trust_hype,none,52,0.0077,0.0644
+NEXT,0,2018-07-24,trust_hype,votes,52,0.0097,0.0739
+NEXT,0,2018-07-24,trust_hype,playtime,52,0.0071,0.0747
+NEXT,1,2018-07-31,performance,none,76,0.0243,0.1306
+NEXT,1,2018-07-31,performance,votes,76,0.0256,0.1338
+NEXT,1,2018-07-31,performance,playtime,76,0.0173,0.1109
+NEXT,1,2018-07-31,crashes,none,90,0.0287,0.1546
+NEXT,1,2018-07-31,crashes,votes,90,0.0287,0.1498
+NEXT,1,2018-07-31,crashes,playtime,90,0.025,0.16
+NEXT,1,2018-07-31,save_progress,none,25,0.008,0.043
+NEXT,1,2018-07-31,save_progress,votes,25,0.0078,0.0406
+NEXT,1,2018-07-31,save_progress,playtime,25,0.0084,0.0539
+NEXT,1,2018-07-31,bugs,none,197,0.0629,0.3385
+NEXT,1,2018-07-31,bugs,votes,197,0.0679,0.3544
+NEXT,1,2018-07-31,bugs,playtime,197,0.0662,0.4235
+NEXT,1,2018-07-31,multiplayer,none,35,0.0112,0.0601
+NEXT,1,2018-07-31,multiplayer,votes,35,0.0135,0.0702
+NEXT,1,2018-07-31,multiplayer,playtime,35,0.0117,0.075
+NEXT,1,2018-07-31,controls_ui,none,59,0.0188,0.1014
+NEXT,1,2018-07-31,controls_ui,votes,59,0.0241,0.1255
+NEXT,1,2018-07-31,controls_ui,playtime,59,0.0182,0.1161
+NEXT,1,2018-07-31,vr,none,2,0.0006,0.0034
+NEXT,1,2018-07-31,vr,votes,2,0.0008,0.0044
+NEXT,1,2018-07-31,vr,playtime,2,0.0007,0.0042
+NEXT,1,2018-07-31,grind,none,86,0.0275,0.1478
+NEXT,1,2018-07-31,grind,votes,86,0.0354,0.1849
+NEXT,1,2018-07-31,grind,playtime,86,0.0267,0.1705
+NEXT,1,2018-07-31,content_depth,none,118,0.0377,0.2027
+NEXT,1,2018-07-31,content_depth,votes,118,0.0474,0.2471
+NEXT,1,2018-07-31,content_depth,playtime,118,0.0344,0.2198
+NEXT,1,2018-07-31,combat,none,28,0.0089,0.0481
+NEXT,1,2018-07-31,combat,votes,28,0.0116,0.0607
+NEXT,1,2018-07-31,combat,playtime,28,0.0097,0.0618
+NEXT,1,2018-07-31,survival_onboarding,none,27,0.0086,0.0464
+NEXT,1,2018-07-31,survival_onboarding,votes,27,0.011,0.0574
+NEXT,1,2018-07-31,survival_onboarding,playtime,27,0.0078,0.0497
+NEXT,1,2018-07-31,localisation,none,0,0.0,0.0
+NEXT,1,2018-07-31,localisation,votes,0,0.0,0.0
+NEXT,1,2018-07-31,localisation,playtime,0,0.0,0.0
+NEXT,1,2018-07-31,price_value,none,52,0.0166,0.0893
+NEXT,1,2018-07-31,price_value,votes,52,0.0194,0.1013
+NEXT,1,2018-07-31,price_value,playtime,52,0.0159,0.1016
+NEXT,1,2018-07-31,trust_hype,none,33,0.0105,0.0567
+NEXT,1,2018-07-31,trust_hype,votes,33,0.0122,0.0638
+NEXT,1,2018-07-31,trust_hype,playtime,33,0.0115,0.0736
+NEXT,2,2018-08-07,performance,none,27,0.0209,0.0947
+NEXT,2,2018-08-07,performance,votes,27,0.0224,0.0962
+NEXT,2,2018-08-07,performance,playtime,27,0.0183,0.0908
+NEXT,2,2018-08-07,crashes,none,57,0.044,0.2
+NEXT,2,2018-08-07,crashes,votes,57,0.0459,0.1972
+NEXT,2,2018-08-07,crashes,playtime,57,0.0435,0.2156
+NEXT,2,2018-08-07,save_progress,none,15,0.0116,0.0526
+NEXT,2,2018-08-07,save_progress,votes,15,0.0104,0.0447
+NEXT,2,2018-08-07,save_progress,playtime,15,0.0123,0.0607
+NEXT,2,2018-08-07,bugs,none,116,0.0896,0.407
+NEXT,2,2018-08-07,bugs,votes,116,0.0964,0.4144
+NEXT,2,2018-08-07,bugs,playtime,116,0.0935,0.4632
+NEXT,2,2018-08-07,multiplayer,none,15,0.0116,0.0526
+NEXT,2,2018-08-07,multiplayer,votes,15,0.0147,0.0631
+NEXT,2,2018-08-07,multiplayer,playtime,15,0.0123,0.0611
+NEXT,2,2018-08-07,controls_ui,none,35,0.027,0.1228
+NEXT,2,2018-08-07,controls_ui,votes,35,0.0301,0.1293
+NEXT,2,2018-08-07,controls_ui,playtime,35,0.025,0.1239
+NEXT,2,2018-08-07,vr,none,2,0.0015,0.007
+NEXT,2,2018-08-07,vr,votes,2,0.0018,0.0076
+NEXT,2,2018-08-07,vr,playtime,2,0.0014,0.0067
+NEXT,2,2018-08-07,grind,none,58,0.0448,0.2035
+NEXT,2,2018-08-07,grind,votes,58,0.0541,0.2328
+NEXT,2,2018-08-07,grind,playtime,58,0.0446,0.2209
+NEXT,2,2018-08-07,content_depth,none,65,0.0502,0.2281
+NEXT,2,2018-08-07,content_depth,votes,65,0.0607,0.261
+NEXT,2,2018-08-07,content_depth,playtime,65,0.0469,0.2321
+NEXT,2,2018-08-07,combat,none,11,0.0085,0.0386
+NEXT,2,2018-08-07,combat,votes,11,0.0083,0.0359
+NEXT,2,2018-08-07,combat,playtime,11,0.0086,0.0428
+NEXT,2,2018-08-07,survival_onboarding,none,12,0.0093,0.0421
+NEXT,2,2018-08-07,survival_onboarding,votes,12,0.0081,0.0349
+NEXT,2,2018-08-07,survival_onboarding,playtime,12,0.0071,0.035
+NEXT,2,2018-08-07,localisation,none,0,0.0,0.0
+NEXT,2,2018-08-07,localisation,votes,0,0.0,0.0
+NEXT,2,2018-08-07,localisation,playtime,0,0.0,0.0
+NEXT,2,2018-08-07,price_value,none,32,0.0247,0.1123
+NEXT,2,2018-08-07,price_value,votes,32,0.0308,0.1323
+NEXT,2,2018-08-07,price_value,playtime,32,0.0246,0.1219
+NEXT,2,2018-08-07,trust_hype,none,23,0.0178,0.0807
+NEXT,2,2018-08-07,trust_hype,votes,23,0.0204,0.0879
+NEXT,2,2018-08-07,trust_hype,playtime,23,0.0183,0.0906
+NEXT,3,2018-08-14,performance,none,17,0.0295,0.1466
+NEXT,3,2018-08-14,performance,votes,17,0.028,0.1371
+NEXT,3,2018-08-14,performance,playtime,17,0.0208,0.1168
+NEXT,3,2018-08-14,crashes,none,21,0.0364,0.181
+NEXT,3,2018-08-14,crashes,votes,21,0.0353,0.1726
+NEXT,3,2018-08-14,crashes,playtime,21,0.0294,0.1647
+NEXT,3,2018-08-14,save_progress,none,4,0.0069,0.0345
+NEXT,3,2018-08-14,save_progress,votes,4,0.0067,0.033
+NEXT,3,2018-08-14,save_progress,playtime,4,0.0086,0.0479
+NEXT,3,2018-08-14,bugs,none,31,0.0537,0.2672
+NEXT,3,2018-08-14,bugs,votes,31,0.0583,0.2854
+NEXT,3,2018-08-14,bugs,playtime,31,0.0591,0.3308
+NEXT,3,2018-08-14,multiplayer,none,9,0.0156,0.0776
+NEXT,3,2018-08-14,multiplayer,votes,9,0.0168,0.0821
+NEXT,3,2018-08-14,multiplayer,playtime,9,0.0149,0.0835
+NEXT,3,2018-08-14,controls_ui,none,9,0.0156,0.0776
+NEXT,3,2018-08-14,controls_ui,votes,9,0.0165,0.0809
+NEXT,3,2018-08-14,controls_ui,playtime,9,0.0126,0.0706
+NEXT,3,2018-08-14,vr,none,0,0.0,0.0
+NEXT,3,2018-08-14,vr,votes,0,0.0,0.0
+NEXT,3,2018-08-14,vr,playtime,0,0.0,0.0
+NEXT,3,2018-08-14,grind,none,19,0.0329,0.1638
+NEXT,3,2018-08-14,grind,votes,19,0.0349,0.1709
+NEXT,3,2018-08-14,grind,playtime,19,0.0328,0.1835
+NEXT,3,2018-08-14,content_depth,none,25,0.0433,0.2155
+NEXT,3,2018-08-14,content_depth,votes,25,0.0515,0.2521
+NEXT,3,2018-08-14,content_depth,playtime,25,0.037,0.2074
+NEXT,3,2018-08-14,combat,none,2,0.0035,0.0172
+NEXT,3,2018-08-14,combat,votes,2,0.0021,0.0102
+NEXT,3,2018-08-14,combat,playtime,2,0.0035,0.0196
+NEXT,3,2018-08-14,survival_onboarding,none,3,0.0052,0.0259
+NEXT,3,2018-08-14,survival_onboarding,votes,3,0.0046,0.0223
+NEXT,3,2018-08-14,survival_onboarding,playtime,3,0.0025,0.0141
+NEXT,3,2018-08-14,localisation,none,0,0.0,0.0
+NEXT,3,2018-08-14,localisation,votes,0,0.0,0.0
+NEXT,3,2018-08-14,localisation,playtime,0,0.0,0.0
+NEXT,3,2018-08-14,price_value,none,8,0.0139,0.069
+NEXT,3,2018-08-14,price_value,votes,8,0.0149,0.0731
+NEXT,3,2018-08-14,price_value,playtime,8,0.0118,0.0661
+NEXT,3,2018-08-14,trust_hype,none,11,0.0191,0.0948
+NEXT,3,2018-08-14,trust_hype,votes,11,0.02,0.098
+NEXT,3,2018-08-14,trust_hype,playtime,11,0.0182,0.1021
+NEXT,4,2018-08-21,performance,none,6,0.0165,0.0822
+NEXT,4,2018-08-21,performance,votes,6,0.0172,0.082
+NEXT,4,2018-08-21,performance,playtime,6,0.0164,0.0914
+NEXT,4,2018-08-21,crashes,none,13,0.0357,0.1781
+NEXT,4,2018-08-21,crashes,votes,13,0.0383,0.1823
+NEXT,4,2018-08-21,crashes,playtime,13,0.0347,0.1936
+NEXT,4,2018-08-21,save_progress,none,3,0.0082,0.0411
+NEXT,4,2018-08-21,save_progress,votes,3,0.008,0.0382
+NEXT,4,2018-08-21,save_progress,playtime,3,0.008,0.0444
+NEXT,4,2018-08-21,bugs,none,23,0.0632,0.3151
+NEXT,4,2018-08-21,bugs,votes,23,0.0712,0.3388
+NEXT,4,2018-08-21,bugs,playtime,23,0.069,0.385
+NEXT,4,2018-08-21,multiplayer,none,7,0.0192,0.0959
+NEXT,4,2018-08-21,multiplayer,votes,7,0.0262,0.1244
+NEXT,4,2018-08-21,multiplayer,playtime,7,0.0206,0.1148
+NEXT,4,2018-08-21,controls_ui,none,5,0.0137,0.0685
+NEXT,4,2018-08-21,controls_ui,votes,5,0.0171,0.0813
+NEXT,4,2018-08-21,controls_ui,playtime,5,0.0127,0.0709
+NEXT,4,2018-08-21,vr,none,0,0.0,0.0
+NEXT,4,2018-08-21,vr,votes,0,0.0,0.0
+NEXT,4,2018-08-21,vr,playtime,0,0.0,0.0
+NEXT,4,2018-08-21,grind,none,13,0.0357,0.1781
+NEXT,4,2018-08-21,grind,votes,13,0.0414,0.197
+NEXT,4,2018-08-21,grind,playtime,13,0.0426,0.2378
+NEXT,4,2018-08-21,content_depth,none,20,0.0549,0.274
+NEXT,4,2018-08-21,content_depth,votes,20,0.0661,0.3146
+NEXT,4,2018-08-21,content_depth,playtime,20,0.0541,0.3019
+NEXT,4,2018-08-21,combat,none,3,0.0082,0.0411
+NEXT,4,2018-08-21,combat,votes,3,0.0116,0.0551
+NEXT,4,2018-08-21,combat,playtime,3,0.009,0.05
+NEXT,4,2018-08-21,survival_onboarding,none,2,0.0055,0.0274
+NEXT,4,2018-08-21,survival_onboarding,votes,2,0.0079,0.0375
+NEXT,4,2018-08-21,survival_onboarding,playtime,2,0.0054,0.0304
+NEXT,4,2018-08-21,localisation,none,0,0.0,0.0
+NEXT,4,2018-08-21,localisation,votes,0,0.0,0.0
+NEXT,4,2018-08-21,localisation,playtime,0,0.0,0.0
+NEXT,4,2018-08-21,price_value,none,9,0.0247,0.1233
+NEXT,4,2018-08-21,price_value,votes,9,0.0276,0.1312
+NEXT,4,2018-08-21,price_value,playtime,9,0.0238,0.1326
+NEXT,4,2018-08-21,trust_hype,none,6,0.0165,0.0822
+NEXT,4,2018-08-21,trust_hype,votes,6,0.0225,0.107
+NEXT,4,2018-08-21,trust_hype,playtime,6,0.0211,0.1178
+NEXT,5,2018-08-28,performance,none,8,0.0299,0.127
+NEXT,5,2018-08-28,performance,votes,8,0.0369,0.1562
+NEXT,5,2018-08-28,performance,playtime,8,0.0267,0.1164
+NEXT,5,2018-08-28,crashes,none,13,0.0485,0.2063
+NEXT,5,2018-08-28,crashes,votes,13,0.0386,0.1635
+NEXT,5,2018-08-28,crashes,playtime,13,0.051,0.2222
+NEXT,5,2018-08-28,save_progress,none,3,0.0112,0.0476
+NEXT,5,2018-08-28,save_progress,votes,3,0.0173,0.0734
+NEXT,5,2018-08-28,save_progress,playtime,3,0.0127,0.0555
+NEXT,5,2018-08-28,bugs,none,23,0.0858,0.3651
+NEXT,5,2018-08-28,bugs,votes,23,0.1042,0.4417
+NEXT,5,2018-08-28,bugs,playtime,23,0.0959,0.4176
+NEXT,5,2018-08-28,multiplayer,none,5,0.0187,0.0794
+NEXT,5,2018-08-28,multiplayer,votes,5,0.0323,0.137
+NEXT,5,2018-08-28,multiplayer,playtime,5,0.0198,0.0861
+NEXT,5,2018-08-28,controls_ui,none,2,0.0075,0.0317
+NEXT,5,2018-08-28,controls_ui,votes,2,0.0152,0.0643
+NEXT,5,2018-08-28,controls_ui,playtime,2,0.005,0.0218
+NEXT,5,2018-08-28,vr,none,0,0.0,0.0
+NEXT,5,2018-08-28,vr,votes,0,0.0,0.0
+NEXT,5,2018-08-28,vr,playtime,0,0.0,0.0
+NEXT,5,2018-08-28,grind,none,5,0.0187,0.0794
+NEXT,5,2018-08-28,grind,votes,5,0.0338,0.1433
+NEXT,5,2018-08-28,grind,playtime,5,0.0188,0.082
+NEXT,5,2018-08-28,content_depth,none,13,0.0485,0.2063
+NEXT,5,2018-08-28,content_depth,votes,13,0.0674,0.2857
+NEXT,5,2018-08-28,content_depth,playtime,13,0.0541,0.2354
+NEXT,5,2018-08-28,combat,none,2,0.0075,0.0317
+NEXT,5,2018-08-28,combat,votes,2,0.0124,0.0526
+NEXT,5,2018-08-28,combat,playtime,2,0.0074,0.032
+NEXT,5,2018-08-28,survival_onboarding,none,1,0.0037,0.0159
+NEXT,5,2018-08-28,survival_onboarding,votes,1,0.0036,0.0154
+NEXT,5,2018-08-28,survival_onboarding,playtime,1,0.0036,0.0158
+NEXT,5,2018-08-28,localisation,none,0,0.0,0.0
+NEXT,5,2018-08-28,localisation,votes,0,0.0,0.0
+NEXT,5,2018-08-28,localisation,playtime,0,0.0,0.0
+NEXT,5,2018-08-28,price_value,none,9,0.0336,0.1429
+NEXT,5,2018-08-28,price_value,votes,9,0.0432,0.183
+NEXT,5,2018-08-28,price_value,playtime,9,0.0361,0.1571
+NEXT,5,2018-08-28,trust_hype,none,8,0.0299,0.127
+NEXT,5,2018-08-28,trust_hype,votes,8,0.0448,0.19
+NEXT,5,2018-08-28,trust_hype,playtime,8,0.03,0.1305
+NEXT,6,2018-09-04,performance,none,4,0.0237,0.1026
+NEXT,6,2018-09-04,performance,votes,4,0.0262,0.1159
+NEXT,6,2018-09-04,performance,playtime,4,0.0178,0.0889
+NEXT,6,2018-09-04,crashes,none,5,0.0296,0.1282
+NEXT,6,2018-09-04,crashes,votes,5,0.0399,0.1762
+NEXT,6,2018-09-04,crashes,playtime,5,0.0304,0.1521
+NEXT,6,2018-09-04,save_progress,none,2,0.0118,0.0513
+NEXT,6,2018-09-04,save_progress,votes,2,0.0219,0.097
+NEXT,6,2018-09-04,save_progress,playtime,2,0.0144,0.0718
+NEXT,6,2018-09-04,bugs,none,12,0.071,0.3077
+NEXT,6,2018-09-04,bugs,votes,12,0.0946,0.4183
+NEXT,6,2018-09-04,bugs,playtime,12,0.0766,0.3831
+NEXT,6,2018-09-04,multiplayer,none,3,0.0178,0.0769
+NEXT,6,2018-09-04,multiplayer,votes,3,0.0314,0.139
+NEXT,6,2018-09-04,multiplayer,playtime,3,0.0178,0.0893
+NEXT,6,2018-09-04,controls_ui,none,3,0.0178,0.0769
+NEXT,6,2018-09-04,controls_ui,votes,3,0.0192,0.085
+NEXT,6,2018-09-04,controls_ui,playtime,3,0.0151,0.0756
+NEXT,6,2018-09-04,vr,none,0,0.0,0.0
+NEXT,6,2018-09-04,vr,votes,0,0.0,0.0
+NEXT,6,2018-09-04,vr,playtime,0,0.0,0.0
+NEXT,6,2018-09-04,grind,none,7,0.0414,0.1795
+NEXT,6,2018-09-04,grind,votes,7,0.0449,0.1987
+NEXT,6,2018-09-04,grind,playtime,7,0.0384,0.1924
+NEXT,6,2018-09-04,content_depth,none,9,0.0533,0.2308
+NEXT,6,2018-09-04,content_depth,votes,9,0.056,0.2476
+NEXT,6,2018-09-04,content_depth,playtime,9,0.0464,0.232
+NEXT,6,2018-09-04,combat,none,3,0.0178,0.0769
+NEXT,6,2018-09-04,combat,votes,3,0.0215,0.0951
+NEXT,6,2018-09-04,combat,playtime,3,0.0174,0.0872
+NEXT,6,2018-09-04,survival_onboarding,none,0,0.0,0.0
+NEXT,6,2018-09-04,survival_onboarding,votes,0,0.0,0.0
+NEXT,6,2018-09-04,survival_onboarding,playtime,0,0.0,0.0
+NEXT,6,2018-09-04,localisation,none,0,0.0,0.0
+NEXT,6,2018-09-04,localisation,votes,0,0.0,0.0
+NEXT,6,2018-09-04,localisation,playtime,0,0.0,0.0
+NEXT,6,2018-09-04,price_value,none,5,0.0296,0.1282
+NEXT,6,2018-09-04,price_value,votes,5,0.0331,0.1462
+NEXT,6,2018-09-04,price_value,playtime,5,0.0255,0.1279
+NEXT,6,2018-09-04,trust_hype,none,2,0.0118,0.0513
+NEXT,6,2018-09-04,trust_hype,votes,2,0.0111,0.0489
+NEXT,6,2018-09-04,trust_hype,playtime,2,0.0099,0.0495
+NEXT,7,2018-09-11,performance,none,1,0.0103,0.0385
+NEXT,7,2018-09-11,performance,votes,1,0.0054,0.0201
+NEXT,7,2018-09-11,performance,playtime,1,0.0108,0.0415
+NEXT,7,2018-09-11,crashes,none,4,0.0412,0.1538
+NEXT,7,2018-09-11,crashes,votes,4,0.0554,0.2054
+NEXT,7,2018-09-11,crashes,playtime,4,0.0463,0.1785
+NEXT,7,2018-09-11,save_progress,none,2,0.0206,0.0769
+NEXT,7,2018-09-11,save_progress,votes,2,0.0205,0.0762
+NEXT,7,2018-09-11,save_progress,playtime,2,0.0238,0.0915
+NEXT,7,2018-09-11,bugs,none,15,0.1546,0.5769
+NEXT,7,2018-09-11,bugs,votes,15,0.1697,0.6292
+NEXT,7,2018-09-11,bugs,playtime,15,0.1676,0.646
+NEXT,7,2018-09-11,multiplayer,none,1,0.0103,0.0385
+NEXT,7,2018-09-11,multiplayer,votes,1,0.0054,0.0201
+NEXT,7,2018-09-11,multiplayer,playtime,1,0.0073,0.028
+NEXT,7,2018-09-11,controls_ui,none,3,0.0309,0.1154
+NEXT,7,2018-09-11,controls_ui,votes,3,0.0297,0.1102
+NEXT,7,2018-09-11,controls_ui,playtime,3,0.0354,0.1363
+NEXT,7,2018-09-11,vr,none,0,0.0,0.0
+NEXT,7,2018-09-11,vr,votes,0,0.0,0.0
+NEXT,7,2018-09-11,vr,playtime,0,0.0,0.0
+NEXT,7,2018-09-11,grind,none,5,0.0515,0.1923
+NEXT,7,2018-09-11,grind,votes,5,0.0459,0.1701
+NEXT,7,2018-09-11,grind,playtime,5,0.0465,0.1791
+NEXT,7,2018-09-11,content_depth,none,7,0.0722,0.2692
+NEXT,7,2018-09-11,content_depth,votes,7,0.0768,0.2846
+NEXT,7,2018-09-11,content_depth,playtime,7,0.0648,0.2498
+NEXT,7,2018-09-11,combat,none,1,0.0103,0.0385
+NEXT,7,2018-09-11,combat,votes,1,0.0054,0.0201
+NEXT,7,2018-09-11,combat,playtime,1,0.0144,0.0555
+NEXT,7,2018-09-11,survival_onboarding,none,0,0.0,0.0
+NEXT,7,2018-09-11,survival_onboarding,votes,0,0.0,0.0
+NEXT,7,2018-09-11,survival_onboarding,playtime,0,0.0,0.0
+NEXT,7,2018-09-11,localisation,none,0,0.0,0.0
+NEXT,7,2018-09-11,localisation,votes,0,0.0,0.0
+NEXT,7,2018-09-11,localisation,playtime,0,0.0,0.0
+NEXT,7,2018-09-11,price_value,none,1,0.0103,0.0385
+NEXT,7,2018-09-11,price_value,votes,1,0.0054,0.0201
+NEXT,7,2018-09-11,price_value,playtime,1,0.0108,0.0415
+NEXT,7,2018-09-11,trust_hype,none,3,0.0309,0.1154
+NEXT,7,2018-09-11,trust_hype,votes,3,0.0403,0.1493
+NEXT,7,2018-09-11,trust_hype,playtime,3,0.039,0.1503
+NEXT,8,2018-09-18,performance,none,4,0.0377,0.129
+NEXT,8,2018-09-18,performance,votes,4,0.0351,0.1149
+NEXT,8,2018-09-18,performance,playtime,4,0.0338,0.1296
+NEXT,8,2018-09-18,crashes,none,3,0.0283,0.0968
+NEXT,8,2018-09-18,crashes,votes,3,0.0255,0.0834
+NEXT,8,2018-09-18,crashes,playtime,3,0.0248,0.0951
+NEXT,8,2018-09-18,save_progress,none,2,0.0189,0.0645
+NEXT,8,2018-09-18,save_progress,votes,2,0.0211,0.0689
+NEXT,8,2018-09-18,save_progress,playtime,2,0.02,0.0767
+NEXT,8,2018-09-18,bugs,none,12,0.1132,0.3871
+NEXT,8,2018-09-18,bugs,votes,12,0.1234,0.4034
+NEXT,8,2018-09-18,bugs,playtime,12,0.1227,0.4714
+NEXT,8,2018-09-18,multiplayer,none,3,0.0283,0.0968
+NEXT,8,2018-09-18,multiplayer,votes,3,0.0396,0.1295
+NEXT,8,2018-09-18,multiplayer,playtime,3,0.0316,0.1212
+NEXT,8,2018-09-18,controls_ui,none,2,0.0189,0.0645
+NEXT,8,2018-09-18,controls_ui,votes,2,0.019,0.0623
+NEXT,8,2018-09-18,controls_ui,playtime,2,0.018,0.0689
+NEXT,8,2018-09-18,vr,none,0,0.0,0.0
+NEXT,8,2018-09-18,vr,votes,0,0.0,0.0
+NEXT,8,2018-09-18,vr,playtime,0,0.0,0.0
+NEXT,8,2018-09-18,grind,none,4,0.0377,0.129
+NEXT,8,2018-09-18,grind,votes,4,0.0416,0.1359
+NEXT,8,2018-09-18,grind,playtime,4,0.0413,0.1585
+NEXT,8,2018-09-18,content_depth,none,8,0.0755,0.2581
+NEXT,8,2018-09-18,content_depth,votes,8,0.0866,0.2832
+NEXT,8,2018-09-18,content_depth,playtime,8,0.064,0.2457
+NEXT,8,2018-09-18,combat,none,3,0.0283,0.0968
+NEXT,8,2018-09-18,combat,votes,3,0.0371,0.1214
+NEXT,8,2018-09-18,combat,playtime,3,0.0333,0.1278
+NEXT,8,2018-09-18,survival_onboarding,none,2,0.0189,0.0645
+NEXT,8,2018-09-18,survival_onboarding,votes,2,0.0135,0.0442
+NEXT,8,2018-09-18,survival_onboarding,playtime,2,0.0153,0.0587
+NEXT,8,2018-09-18,localisation,none,0,0.0,0.0
+NEXT,8,2018-09-18,localisation,votes,0,0.0,0.0
+NEXT,8,2018-09-18,localisation,playtime,0,0.0,0.0
+NEXT,8,2018-09-18,price_value,none,1,0.0094,0.0323
+NEXT,8,2018-09-18,price_value,votes,1,0.0131,0.0429
+NEXT,8,2018-09-18,price_value,playtime,1,0.0133,0.051
+NEXT,8,2018-09-18,trust_hype,none,1,0.0094,0.0323
+NEXT,8,2018-09-18,trust_hype,votes,1,0.012,0.0392
+NEXT,8,2018-09-18,trust_hype,playtime,1,0.0095,0.0365
+NEXT,9,2018-09-25,performance,none,1,0.0103,0.0526
+NEXT,9,2018-09-25,performance,votes,1,0.0137,0.0599
+NEXT,9,2018-09-25,performance,playtime,1,0.0089,0.052
+NEXT,9,2018-09-25,crashes,none,1,0.0103,0.0526
+NEXT,9,2018-09-25,crashes,votes,1,0.0053,0.023
+NEXT,9,2018-09-25,crashes,playtime,1,0.0148,0.0866
+NEXT,9,2018-09-25,save_progress,none,0,0.0,0.0
+NEXT,9,2018-09-25,save_progress,votes,0,0.0,0.0
+NEXT,9,2018-09-25,save_progress,playtime,0,0.0,0.0
+NEXT,9,2018-09-25,bugs,none,4,0.0412,0.2105
+NEXT,9,2018-09-25,bugs,votes,4,0.0378,0.1648
+NEXT,9,2018-09-25,bugs,playtime,4,0.037,0.2169
+NEXT,9,2018-09-25,multiplayer,none,1,0.0103,0.0526
+NEXT,9,2018-09-25,multiplayer,votes,1,0.0126,0.0548
+NEXT,9,2018-09-25,multiplayer,playtime,1,0.0101,0.0592
+NEXT,9,2018-09-25,controls_ui,none,0,0.0,0.0
+NEXT,9,2018-09-25,controls_ui,votes,0,0.0,0.0
+NEXT,9,2018-09-25,controls_ui,playtime,0,0.0,0.0
+NEXT,9,2018-09-25,vr,none,0,0.0,0.0
+NEXT,9,2018-09-25,vr,votes,0,0.0,0.0
+NEXT,9,2018-09-25,vr,playtime,0,0.0,0.0
+NEXT,9,2018-09-25,grind,none,5,0.0515,0.2632
+NEXT,9,2018-09-25,grind,votes,5,0.0763,0.333
+NEXT,9,2018-09-25,grind,playtime,5,0.0464,0.2717
+NEXT,9,2018-09-25,content_depth,none,8,0.0825,0.4211
+NEXT,9,2018-09-25,content_depth,votes,8,0.1006,0.4388
+NEXT,9,2018-09-25,content_depth,playtime,8,0.0692,0.4052
+NEXT,9,2018-09-25,combat,none,0,0.0,0.0
+NEXT,9,2018-09-25,combat,votes,0,0.0,0.0
+NEXT,9,2018-09-25,combat,playtime,0,0.0,0.0
+NEXT,9,2018-09-25,survival_onboarding,none,1,0.0103,0.0526
+NEXT,9,2018-09-25,survival_onboarding,votes,1,0.0264,0.1154
+NEXT,9,2018-09-25,survival_onboarding,playtime,1,0.0135,0.0793
+NEXT,9,2018-09-25,localisation,none,0,0.0,0.0
+NEXT,9,2018-09-25,localisation,votes,0,0.0,0.0
+NEXT,9,2018-09-25,localisation,playtime,0,0.0,0.0
+NEXT,9,2018-09-25,price_value,none,3,0.0309,0.1579
+NEXT,9,2018-09-25,price_value,votes,3,0.0385,0.168
+NEXT,9,2018-09-25,price_value,playtime,3,0.0187,0.1094
+NEXT,9,2018-09-25,trust_hype,none,2,0.0206,0.1053
+NEXT,9,2018-09-25,trust_hype,votes,2,0.0178,0.0777
+NEXT,9,2018-09-25,trust_hype,playtime,2,0.0236,0.1381
+NEXT,10,2018-10-02,performance,none,1,0.0104,0.0588
+NEXT,10,2018-10-02,performance,votes,1,0.0118,0.0579
+NEXT,10,2018-10-02,performance,playtime,1,0.0118,0.0765
+NEXT,10,2018-10-02,crashes,none,3,0.0312,0.1765
+NEXT,10,2018-10-02,crashes,votes,3,0.0338,0.1655
+NEXT,10,2018-10-02,crashes,playtime,3,0.0286,0.186
+NEXT,10,2018-10-02,save_progress,none,1,0.0104,0.0588
+NEXT,10,2018-10-02,save_progress,votes,1,0.0118,0.0579
+NEXT,10,2018-10-02,save_progress,playtime,1,0.0118,0.0765
+NEXT,10,2018-10-02,bugs,none,6,0.0625,0.3529
+NEXT,10,2018-10-02,bugs,votes,6,0.0816,0.4001
+NEXT,10,2018-10-02,bugs,playtime,6,0.069,0.4489
+NEXT,10,2018-10-02,multiplayer,none,3,0.0312,0.1765
+NEXT,10,2018-10-02,multiplayer,votes,3,0.0567,0.2777
+NEXT,10,2018-10-02,multiplayer,playtime,3,0.0364,0.2371
+NEXT,10,2018-10-02,controls_ui,none,4,0.0417,0.2353
+NEXT,10,2018-10-02,controls_ui,votes,4,0.0514,0.2518
+NEXT,10,2018-10-02,controls_ui,playtime,4,0.0351,0.2282
+NEXT,10,2018-10-02,vr,none,0,0.0,0.0
+NEXT,10,2018-10-02,vr,votes,0,0.0,0.0
+NEXT,10,2018-10-02,vr,playtime,0,0.0,0.0
+NEXT,10,2018-10-02,grind,none,2,0.0208,0.1176
+NEXT,10,2018-10-02,grind,votes,2,0.0304,0.149
+NEXT,10,2018-10-02,grind,playtime,2,0.0255,0.1657
+NEXT,10,2018-10-02,content_depth,none,6,0.0625,0.3529
+NEXT,10,2018-10-02,content_depth,votes,6,0.0834,0.4088
+NEXT,10,2018-10-02,content_depth,playtime,6,0.067,0.4361
+NEXT,10,2018-10-02,combat,none,1,0.0104,0.0588
+NEXT,10,2018-10-02,combat,votes,1,0.0186,0.0911
+NEXT,10,2018-10-02,combat,playtime,1,0.0137,0.0892
+NEXT,10,2018-10-02,survival_onboarding,none,0,0.0,0.0
+NEXT,10,2018-10-02,survival_onboarding,votes,0,0.0,0.0
+NEXT,10,2018-10-02,survival_onboarding,playtime,0,0.0,0.0
+NEXT,10,2018-10-02,localisation,none,0,0.0,0.0
+NEXT,10,2018-10-02,localisation,votes,0,0.0,0.0
+NEXT,10,2018-10-02,localisation,playtime,0,0.0,0.0
+NEXT,10,2018-10-02,price_value,none,2,0.0208,0.1176
+NEXT,10,2018-10-02,price_value,votes,2,0.0242,0.1187
+NEXT,10,2018-10-02,price_value,playtime,2,0.0264,0.1717
+NEXT,10,2018-10-02,trust_hype,none,1,0.0104,0.0588
+NEXT,10,2018-10-02,trust_hype,votes,1,0.0118,0.0579
+NEXT,10,2018-10-02,trust_hype,playtime,1,0.0127,0.0827
+NEXT,11,2018-10-09,performance,none,0,0.0,0.0
+NEXT,11,2018-10-09,performance,votes,0,0.0,0.0
+NEXT,11,2018-10-09,performance,playtime,0,0.0,0.0
+NEXT,11,2018-10-09,crashes,none,0,0.0,0.0
+NEXT,11,2018-10-09,crashes,votes,0,0.0,0.0
+NEXT,11,2018-10-09,crashes,playtime,0,0.0,0.0
+NEXT,11,2018-10-09,save_progress,none,0,0.0,0.0
+NEXT,11,2018-10-09,save_progress,votes,0,0.0,0.0
+NEXT,11,2018-10-09,save_progress,playtime,0,0.0,0.0
+NEXT,11,2018-10-09,bugs,none,5,0.061,0.2632
+NEXT,11,2018-10-09,bugs,votes,5,0.1009,0.3568
+NEXT,11,2018-10-09,bugs,playtime,5,0.0643,0.3419
+NEXT,11,2018-10-09,multiplayer,none,0,0.0,0.0
+NEXT,11,2018-10-09,multiplayer,votes,0,0.0,0.0
+NEXT,11,2018-10-09,multiplayer,playtime,0,0.0,0.0
+NEXT,11,2018-10-09,controls_ui,none,1,0.0122,0.0526
+NEXT,11,2018-10-09,controls_ui,votes,1,0.0252,0.0891
+NEXT,11,2018-10-09,controls_ui,playtime,1,0.015,0.0797
+NEXT,11,2018-10-09,vr,none,0,0.0,0.0
+NEXT,11,2018-10-09,vr,votes,0,0.0,0.0
+NEXT,11,2018-10-09,vr,playtime,0,0.0,0.0
+NEXT,11,2018-10-09,grind,none,4,0.0488,0.2105
+NEXT,11,2018-10-09,grind,votes,4,0.0741,0.2619
+NEXT,11,2018-10-09,grind,playtime,4,0.0415,0.221
+NEXT,11,2018-10-09,content_depth,none,8,0.0976,0.4211
+NEXT,11,2018-10-09,content_depth,votes,8,0.147,0.5194
+NEXT,11,2018-10-09,content_depth,playtime,8,0.0787,0.4189
+NEXT,11,2018-10-09,combat,none,0,0.0,0.0
+NEXT,11,2018-10-09,combat,votes,0,0.0,0.0
+NEXT,11,2018-10-09,combat,playtime,0,0.0,0.0
+NEXT,11,2018-10-09,survival_onboarding,none,0,0.0,0.0
+NEXT,11,2018-10-09,survival_onboarding,votes,0,0.0,0.0
+NEXT,11,2018-10-09,survival_onboarding,playtime,0,0.0,0.0
+NEXT,11,2018-10-09,localisation,none,0,0.0,0.0
+NEXT,11,2018-10-09,localisation,votes,0,0.0,0.0
+NEXT,11,2018-10-09,localisation,playtime,0,0.0,0.0
+NEXT,11,2018-10-09,price_value,none,1,0.0122,0.0526
+NEXT,11,2018-10-09,price_value,votes,1,0.0143,0.0504
+NEXT,11,2018-10-09,price_value,playtime,1,0.0139,0.0739
+NEXT,11,2018-10-09,trust_hype,none,0,0.0,0.0
+NEXT,11,2018-10-09,trust_hype,votes,0,0.0,0.0
+NEXT,11,2018-10-09,trust_hype,playtime,0,0.0,0.0
+Beyond,-4,2019-07-18,performance,none,4,0.0268,0.1212
+Beyond,-4,2019-07-18,performance,votes,4,0.0349,0.137
+Beyond,-4,2019-07-18,performance,playtime,4,0.0181,0.0946
+Beyond,-4,2019-07-18,crashes,none,3,0.0201,0.0909
+Beyond,-4,2019-07-18,crashes,votes,3,0.0226,0.0887
+Beyond,-4,2019-07-18,crashes,playtime,3,0.016,0.0837
+Beyond,-4,2019-07-18,save_progress,none,1,0.0067,0.0303
+Beyond,-4,2019-07-18,save_progress,votes,1,0.0127,0.0499
+Beyond,-4,2019-07-18,save_progress,playtime,1,0.0068,0.0356
+Beyond,-4,2019-07-18,bugs,none,8,0.0537,0.2424
+Beyond,-4,2019-07-18,bugs,votes,8,0.0594,0.2328
+Beyond,-4,2019-07-18,bugs,playtime,8,0.0445,0.2329
+Beyond,-4,2019-07-18,multiplayer,none,3,0.0201,0.0909
+Beyond,-4,2019-07-18,multiplayer,votes,3,0.0442,0.1732
+Beyond,-4,2019-07-18,multiplayer,playtime,3,0.0134,0.0701
+Beyond,-4,2019-07-18,controls_ui,none,3,0.0201,0.0909
+Beyond,-4,2019-07-18,controls_ui,votes,3,0.026,0.1019
+Beyond,-4,2019-07-18,controls_ui,playtime,3,0.0146,0.0764
+Beyond,-4,2019-07-18,vr,none,2,0.0134,0.0606
+Beyond,-4,2019-07-18,vr,votes,2,0.0178,0.0697
+Beyond,-4,2019-07-18,vr,playtime,2,0.0084,0.0438
+Beyond,-4,2019-07-18,grind,none,4,0.0268,0.1212
+Beyond,-4,2019-07-18,grind,votes,4,0.024,0.0942
+Beyond,-4,2019-07-18,grind,playtime,4,0.0324,0.1698
+Beyond,-4,2019-07-18,content_depth,none,3,0.0201,0.0909
+Beyond,-4,2019-07-18,content_depth,votes,3,0.0244,0.0955
+Beyond,-4,2019-07-18,content_depth,playtime,3,0.0176,0.0921
+Beyond,-4,2019-07-18,combat,none,0,0.0,0.0
+Beyond,-4,2019-07-18,combat,votes,0,0.0,0.0
+Beyond,-4,2019-07-18,combat,playtime,0,0.0,0.0
+Beyond,-4,2019-07-18,survival_onboarding,none,2,0.0134,0.0606
+Beyond,-4,2019-07-18,survival_onboarding,votes,2,0.0168,0.0659
+Beyond,-4,2019-07-18,survival_onboarding,playtime,2,0.0063,0.0331
+Beyond,-4,2019-07-18,localisation,none,0,0.0,0.0
+Beyond,-4,2019-07-18,localisation,votes,0,0.0,0.0
+Beyond,-4,2019-07-18,localisation,playtime,0,0.0,0.0
+Beyond,-4,2019-07-18,price_value,none,4,0.0268,0.1212
+Beyond,-4,2019-07-18,price_value,votes,4,0.024,0.0942
+Beyond,-4,2019-07-18,price_value,playtime,4,0.0326,0.1707
+Beyond,-4,2019-07-18,trust_hype,none,2,0.0134,0.0606
+Beyond,-4,2019-07-18,trust_hype,votes,2,0.0148,0.0579
+Beyond,-4,2019-07-18,trust_hype,playtime,2,0.0162,0.085
+Beyond,-3,2019-07-25,performance,none,3,0.037,0.2
+Beyond,-3,2019-07-25,performance,votes,3,0.0299,0.1653
+Beyond,-3,2019-07-25,performance,playtime,3,0.0226,0.1455
+Beyond,-3,2019-07-25,crashes,none,1,0.0123,0.0667
+Beyond,-3,2019-07-25,crashes,votes,1,0.014,0.0776
+Beyond,-3,2019-07-25,crashes,playtime,1,0.007,0.0454
+Beyond,-3,2019-07-25,save_progress,none,1,0.0123,0.0667
+Beyond,-3,2019-07-25,save_progress,votes,1,0.01,0.0551
+Beyond,-3,2019-07-25,save_progress,playtime,1,0.0131,0.0843
+Beyond,-3,2019-07-25,bugs,none,2,0.0247,0.1333
+Beyond,-3,2019-07-25,bugs,votes,2,0.0199,0.1102
+Beyond,-3,2019-07-25,bugs,playtime,2,0.0163,0.1051
+Beyond,-3,2019-07-25,multiplayer,none,0,0.0,0.0
+Beyond,-3,2019-07-25,multiplayer,votes,0,0.0,0.0
+Beyond,-3,2019-07-25,multiplayer,playtime,0,0.0,0.0
+Beyond,-3,2019-07-25,controls_ui,none,2,0.0247,0.1333
+Beyond,-3,2019-07-25,controls_ui,votes,2,0.024,0.1327
+Beyond,-3,2019-07-25,controls_ui,playtime,2,0.0155,0.1001
+Beyond,-3,2019-07-25,vr,none,1,0.0123,0.0667
+Beyond,-3,2019-07-25,vr,votes,1,0.01,0.0551
+Beyond,-3,2019-07-25,vr,playtime,1,0.0131,0.0843
+Beyond,-3,2019-07-25,grind,none,3,0.037,0.2
+Beyond,-3,2019-07-25,grind,votes,3,0.0381,0.2104
+Beyond,-3,2019-07-25,grind,playtime,3,0.0283,0.1826
+Beyond,-3,2019-07-25,content_depth,none,3,0.037,0.2
+Beyond,-3,2019-07-25,content_depth,votes,3,0.0364,0.201
+Beyond,-3,2019-07-25,content_depth,playtime,3,0.0306,0.1971
+Beyond,-3,2019-07-25,combat,none,0,0.0,0.0
+Beyond,-3,2019-07-25,combat,votes,0,0.0,0.0
+Beyond,-3,2019-07-25,combat,playtime,0,0.0,0.0
+Beyond,-3,2019-07-25,survival_onboarding,none,0,0.0,0.0
+Beyond,-3,2019-07-25,survival_onboarding,votes,0,0.0,0.0
+Beyond,-3,2019-07-25,survival_onboarding,playtime,0,0.0,0.0
+Beyond,-3,2019-07-25,localisation,none,0,0.0,0.0
+Beyond,-3,2019-07-25,localisation,votes,0,0.0,0.0
+Beyond,-3,2019-07-25,localisation,playtime,0,0.0,0.0
+Beyond,-3,2019-07-25,price_value,none,2,0.0247,0.1333
+Beyond,-3,2019-07-25,price_value,votes,2,0.0264,0.1459
+Beyond,-3,2019-07-25,price_value,playtime,2,0.0192,0.1238
+Beyond,-3,2019-07-25,trust_hype,none,1,0.0123,0.0667
+Beyond,-3,2019-07-25,trust_hype,votes,1,0.0059,0.0325
+Beyond,-3,2019-07-25,trust_hype,playtime,1,0.0082,0.053
+Beyond,-2,2019-08-01,performance,none,3,0.0275,0.12
+Beyond,-2,2019-08-01,performance,votes,3,0.029,0.1336
+Beyond,-2,2019-08-01,performance,playtime,3,0.0233,0.1358
+Beyond,-2,2019-08-01,crashes,none,3,0.0275,0.12
+Beyond,-2,2019-08-01,crashes,votes,3,0.0341,0.1574
+Beyond,-2,2019-08-01,crashes,playtime,3,0.0182,0.1062
+Beyond,-2,2019-08-01,save_progress,none,3,0.0275,0.12
+Beyond,-2,2019-08-01,save_progress,votes,3,0.0238,0.1099
+Beyond,-2,2019-08-01,save_progress,playtime,3,0.0195,0.1134
+Beyond,-2,2019-08-01,bugs,none,5,0.0459,0.2
+Beyond,-2,2019-08-01,bugs,votes,5,0.0481,0.2218
+Beyond,-2,2019-08-01,bugs,playtime,5,0.0299,0.1738
+Beyond,-2,2019-08-01,multiplayer,none,2,0.0183,0.08
+Beyond,-2,2019-08-01,multiplayer,votes,2,0.0191,0.0882
+Beyond,-2,2019-08-01,multiplayer,playtime,2,0.015,0.0874
+Beyond,-2,2019-08-01,controls_ui,none,1,0.0092,0.04
+Beyond,-2,2019-08-01,controls_ui,votes,1,0.0112,0.0516
+Beyond,-2,2019-08-01,controls_ui,playtime,1,0.0029,0.0166
+Beyond,-2,2019-08-01,vr,none,0,0.0,0.0
+Beyond,-2,2019-08-01,vr,votes,0,0.0,0.0
+Beyond,-2,2019-08-01,vr,playtime,0,0.0,0.0
+Beyond,-2,2019-08-01,grind,none,3,0.0275,0.12
+Beyond,-2,2019-08-01,grind,votes,3,0.0297,0.1369
+Beyond,-2,2019-08-01,grind,playtime,3,0.0274,0.1594
+Beyond,-2,2019-08-01,content_depth,none,8,0.0734,0.32
+Beyond,-2,2019-08-01,content_depth,votes,8,0.0698,0.3215
+Beyond,-2,2019-08-01,content_depth,playtime,8,0.0686,0.3991
+Beyond,-2,2019-08-01,combat,none,0,0.0,0.0
+Beyond,-2,2019-08-01,combat,votes,0,0.0,0.0
+Beyond,-2,2019-08-01,combat,playtime,0,0.0,0.0
+Beyond,-2,2019-08-01,survival_onboarding,none,0,0.0,0.0
+Beyond,-2,2019-08-01,survival_onboarding,votes,0,0.0,0.0
+Beyond,-2,2019-08-01,survival_onboarding,playtime,0,0.0,0.0
+Beyond,-2,2019-08-01,localisation,none,0,0.0,0.0
+Beyond,-2,2019-08-01,localisation,votes,0,0.0,0.0
+Beyond,-2,2019-08-01,localisation,playtime,0,0.0,0.0
+Beyond,-2,2019-08-01,price_value,none,0,0.0,0.0
+Beyond,-2,2019-08-01,price_value,votes,0,0.0,0.0
+Beyond,-2,2019-08-01,price_value,playtime,0,0.0,0.0
+Beyond,-2,2019-08-01,trust_hype,none,0,0.0,0.0
+Beyond,-2,2019-08-01,trust_hype,votes,0,0.0,0.0
+Beyond,-2,2019-08-01,trust_hype,playtime,0,0.0,0.0
+Beyond,-1,2019-08-08,performance,none,27,0.0312,0.1849
+Beyond,-1,2019-08-08,performance,votes,27,0.0344,0.1836
+Beyond,-1,2019-08-08,performance,playtime,27,0.0243,0.1813
+Beyond,-1,2019-08-08,crashes,none,26,0.0301,0.1781
+Beyond,-1,2019-08-08,crashes,votes,26,0.0276,0.1472
+Beyond,-1,2019-08-08,crashes,playtime,26,0.0261,0.1945
+Beyond,-1,2019-08-08,save_progress,none,6,0.0069,0.0411
+Beyond,-1,2019-08-08,save_progress,votes,6,0.0054,0.0288
+Beyond,-1,2019-08-08,save_progress,playtime,6,0.0065,0.0485
+Beyond,-1,2019-08-08,bugs,none,31,0.0358,0.2123
+Beyond,-1,2019-08-08,bugs,votes,31,0.0381,0.2034
+Beyond,-1,2019-08-08,bugs,playtime,31,0.032,0.2384
+Beyond,-1,2019-08-08,multiplayer,none,7,0.0081,0.0479
+Beyond,-1,2019-08-08,multiplayer,votes,7,0.0126,0.0673
+Beyond,-1,2019-08-08,multiplayer,playtime,7,0.008,0.0596
+Beyond,-1,2019-08-08,controls_ui,none,13,0.015,0.089
+Beyond,-1,2019-08-08,controls_ui,votes,13,0.0179,0.0956
+Beyond,-1,2019-08-08,controls_ui,playtime,13,0.0119,0.0889
+Beyond,-1,2019-08-08,vr,none,10,0.0116,0.0685
+Beyond,-1,2019-08-08,vr,votes,10,0.0159,0.0848
+Beyond,-1,2019-08-08,vr,playtime,10,0.0077,0.0571
+Beyond,-1,2019-08-08,grind,none,20,0.0231,0.137
+Beyond,-1,2019-08-08,grind,votes,20,0.0279,0.1492
+Beyond,-1,2019-08-08,grind,playtime,20,0.0227,0.1692
+Beyond,-1,2019-08-08,content_depth,none,26,0.0301,0.1781
+Beyond,-1,2019-08-08,content_depth,votes,26,0.0386,0.206
+Beyond,-1,2019-08-08,content_depth,playtime,26,0.0274,0.2039
+Beyond,-1,2019-08-08,combat,none,2,0.0023,0.0137
+Beyond,-1,2019-08-08,combat,votes,2,0.0025,0.0134
+Beyond,-1,2019-08-08,combat,playtime,2,0.0029,0.0215
+Beyond,-1,2019-08-08,survival_onboarding,none,4,0.0046,0.0274
+Beyond,-1,2019-08-08,survival_onboarding,votes,4,0.0055,0.0295
+Beyond,-1,2019-08-08,survival_onboarding,playtime,4,0.0047,0.0352
+Beyond,-1,2019-08-08,localisation,none,0,0.0,0.0
+Beyond,-1,2019-08-08,localisation,votes,0,0.0,0.0
+Beyond,-1,2019-08-08,localisation,playtime,0,0.0,0.0
+Beyond,-1,2019-08-08,price_value,none,8,0.0092,0.0548
+Beyond,-1,2019-08-08,price_value,votes,8,0.0093,0.0494
+Beyond,-1,2019-08-08,price_value,playtime,8,0.0096,0.0718
+Beyond,-1,2019-08-08,trust_hype,none,7,0.0081,0.0479
+Beyond,-1,2019-08-08,trust_hype,votes,7,0.0064,0.0344
+Beyond,-1,2019-08-08,trust_hype,playtime,7,0.0072,0.0534
+Beyond,0,2019-08-15,performance,none,61,0.0241,0.086
+Beyond,0,2019-08-15,performance,votes,61,0.0292,0.0908
+Beyond,0,2019-08-15,performance,playtime,61,0.02,0.0809
+Beyond,0,2019-08-15,crashes,none,225,0.0887,0.3173
+Beyond,0,2019-08-15,crashes,votes,225,0.105,0.3265
+Beyond,0,2019-08-15,crashes,playtime,225,0.0745,0.3012
+Beyond,0,2019-08-15,save_progress,none,36,0.0142,0.0508
+Beyond,0,2019-08-15,save_progress,votes,36,0.0197,0.0613
+Beyond,0,2019-08-15,save_progress,playtime,36,0.0154,0.0624
+Beyond,0,2019-08-15,bugs,none,268,0.1057,0.378
+Beyond,0,2019-08-15,bugs,votes,268,0.1262,0.3923
+Beyond,0,2019-08-15,bugs,playtime,268,0.108,0.4364
+Beyond,0,2019-08-15,multiplayer,none,44,0.0174,0.0621
+Beyond,0,2019-08-15,multiplayer,votes,44,0.0185,0.0575
+Beyond,0,2019-08-15,multiplayer,playtime,44,0.0173,0.0698
+Beyond,0,2019-08-15,controls_ui,none,75,0.0296,0.1058
+Beyond,0,2019-08-15,controls_ui,votes,75,0.0391,0.1215
+Beyond,0,2019-08-15,controls_ui,playtime,75,0.0226,0.0915
+Beyond,0,2019-08-15,vr,none,24,0.0095,0.0339
+Beyond,0,2019-08-15,vr,votes,24,0.0125,0.0389
+Beyond,0,2019-08-15,vr,playtime,24,0.0068,0.0273
+Beyond,0,2019-08-15,grind,none,59,0.0233,0.0832
+Beyond,0,2019-08-15,grind,votes,59,0.0327,0.1016
+Beyond,0,2019-08-15,grind,playtime,59,0.0237,0.0957
+Beyond,0,2019-08-15,content_depth,none,75,0.0296,0.1058
+Beyond,0,2019-08-15,content_depth,votes,75,0.038,0.1182
+Beyond,0,2019-08-15,content_depth,playtime,75,0.0285,0.115
+Beyond,0,2019-08-15,combat,none,9,0.0035,0.0127
+Beyond,0,2019-08-15,combat,votes,9,0.0053,0.0164
+Beyond,0,2019-08-15,combat,playtime,9,0.0038,0.0153
+Beyond,0,2019-08-15,survival_onboarding,none,19,0.0075,0.0268
+Beyond,0,2019-08-15,survival_onboarding,votes,19,0.01,0.0311
+Beyond,0,2019-08-15,survival_onboarding,playtime,19,0.0052,0.0212
+Beyond,0,2019-08-15,localisation,none,2,0.0008,0.0028
+Beyond,0,2019-08-15,localisation,votes,2,0.0005,0.0014
+Beyond,0,2019-08-15,localisation,playtime,2,0.001,0.0042
+Beyond,0,2019-08-15,price_value,none,34,0.0134,0.048
+Beyond,0,2019-08-15,price_value,votes,34,0.0173,0.0538
+Beyond,0,2019-08-15,price_value,playtime,34,0.0122,0.0494
+Beyond,0,2019-08-15,trust_hype,none,28,0.011,0.0395
+Beyond,0,2019-08-15,trust_hype,votes,28,0.0139,0.0431
+Beyond,0,2019-08-15,trust_hype,playtime,28,0.0107,0.0431
+Beyond,1,2019-08-22,performance,none,16,0.0211,0.0833
+Beyond,1,2019-08-22,performance,votes,16,0.0273,0.1015
+Beyond,1,2019-08-22,performance,playtime,16,0.0161,0.0763
+Beyond,1,2019-08-22,crashes,none,32,0.0422,0.1667
+Beyond,1,2019-08-22,crashes,votes,32,0.0457,0.17
+Beyond,1,2019-08-22,crashes,playtime,32,0.0332,0.1577
+Beyond,1,2019-08-22,save_progress,none,6,0.0079,0.0312
+Beyond,1,2019-08-22,save_progress,votes,6,0.0093,0.0345
+Beyond,1,2019-08-22,save_progress,playtime,6,0.0077,0.0368
+Beyond,1,2019-08-22,bugs,none,67,0.0883,0.349
+Beyond,1,2019-08-22,bugs,votes,67,0.1038,0.3863
+Beyond,1,2019-08-22,bugs,playtime,67,0.0872,0.4143
+Beyond,1,2019-08-22,multiplayer,none,17,0.0224,0.0885
+Beyond,1,2019-08-22,multiplayer,votes,17,0.0242,0.0902
+Beyond,1,2019-08-22,multiplayer,playtime,17,0.0212,0.1005
+Beyond,1,2019-08-22,controls_ui,none,16,0.0211,0.0833
+Beyond,1,2019-08-22,controls_ui,votes,16,0.0257,0.0958
+Beyond,1,2019-08-22,controls_ui,playtime,16,0.0171,0.0812
+Beyond,1,2019-08-22,vr,none,4,0.0053,0.0208
+Beyond,1,2019-08-22,vr,votes,4,0.0061,0.0228
+Beyond,1,2019-08-22,vr,playtime,4,0.0039,0.0187
+Beyond,1,2019-08-22,grind,none,32,0.0422,0.1667
+Beyond,1,2019-08-22,grind,votes,32,0.0491,0.1827
+Beyond,1,2019-08-22,grind,playtime,32,0.0395,0.1876
+Beyond,1,2019-08-22,content_depth,none,44,0.058,0.2292
+Beyond,1,2019-08-22,content_depth,votes,44,0.0748,0.2783
+Beyond,1,2019-08-22,content_depth,playtime,44,0.0563,0.2674
+Beyond,1,2019-08-22,combat,none,4,0.0053,0.0208
+Beyond,1,2019-08-22,combat,votes,4,0.0059,0.022
+Beyond,1,2019-08-22,combat,playtime,4,0.0052,0.0247
+Beyond,1,2019-08-22,survival_onboarding,none,6,0.0079,0.0312
+Beyond,1,2019-08-22,survival_onboarding,votes,6,0.0094,0.0349
+Beyond,1,2019-08-22,survival_onboarding,playtime,6,0.0064,0.0305
+Beyond,1,2019-08-22,localisation,none,0,0.0,0.0
+Beyond,1,2019-08-22,localisation,votes,0,0.0,0.0
+Beyond,1,2019-08-22,localisation,playtime,0,0.0,0.0
+Beyond,1,2019-08-22,price_value,none,14,0.0184,0.0729
+Beyond,1,2019-08-22,price_value,votes,14,0.022,0.0819
+Beyond,1,2019-08-22,price_value,playtime,14,0.0166,0.0787
+Beyond,1,2019-08-22,trust_hype,none,12,0.0158,0.0625
+Beyond,1,2019-08-22,trust_hype,votes,12,0.0213,0.0791
+Beyond,1,2019-08-22,trust_hype,playtime,12,0.0163,0.0774
+Beyond,2,2019-08-29,performance,none,5,0.0136,0.0633
+Beyond,2,2019-08-29,performance,votes,5,0.0171,0.0718
+Beyond,2,2019-08-29,performance,playtime,5,0.0107,0.0549
+Beyond,2,2019-08-29,crashes,none,5,0.0136,0.0633
+Beyond,2,2019-08-29,crashes,votes,5,0.0117,0.049
+Beyond,2,2019-08-29,crashes,playtime,5,0.0078,0.0397
+Beyond,2,2019-08-29,save_progress,none,3,0.0081,0.038
+Beyond,2,2019-08-29,save_progress,votes,3,0.0072,0.0303
+Beyond,2,2019-08-29,save_progress,playtime,3,0.0083,0.0423
+Beyond,2,2019-08-29,bugs,none,34,0.0921,0.4304
+Beyond,2,2019-08-29,bugs,votes,34,0.1065,0.4467
+Beyond,2,2019-08-29,bugs,playtime,34,0.094,0.4803
+Beyond,2,2019-08-29,multiplayer,none,2,0.0054,0.0253
+Beyond,2,2019-08-29,multiplayer,votes,2,0.0078,0.0326
+Beyond,2,2019-08-29,multiplayer,playtime,2,0.0066,0.0339
+Beyond,2,2019-08-29,controls_ui,none,8,0.0217,0.1013
+Beyond,2,2019-08-29,controls_ui,votes,8,0.0294,0.1232
+Beyond,2,2019-08-29,controls_ui,playtime,8,0.0227,0.1158
+Beyond,2,2019-08-29,vr,none,2,0.0054,0.0253
+Beyond,2,2019-08-29,vr,votes,2,0.0069,0.029
+Beyond,2,2019-08-29,vr,playtime,2,0.007,0.0357
+Beyond,2,2019-08-29,grind,none,11,0.0298,0.1392
+Beyond,2,2019-08-29,grind,votes,11,0.0388,0.1628
+Beyond,2,2019-08-29,grind,playtime,11,0.0302,0.1545
+Beyond,2,2019-08-29,content_depth,none,12,0.0325,0.1519
+Beyond,2,2019-08-29,content_depth,votes,12,0.0369,0.1549
+Beyond,2,2019-08-29,content_depth,playtime,12,0.0311,0.1588
+Beyond,2,2019-08-29,combat,none,0,0.0,0.0
+Beyond,2,2019-08-29,combat,votes,0,0.0,0.0
+Beyond,2,2019-08-29,combat,playtime,0,0.0,0.0
+Beyond,2,2019-08-29,survival_onboarding,none,3,0.0081,0.038
+Beyond,2,2019-08-29,survival_onboarding,votes,3,0.0072,0.0303
+Beyond,2,2019-08-29,survival_onboarding,playtime,3,0.0073,0.0372
+Beyond,2,2019-08-29,localisation,none,0,0.0,0.0
+Beyond,2,2019-08-29,localisation,votes,0,0.0,0.0
+Beyond,2,2019-08-29,localisation,playtime,0,0.0,0.0
+Beyond,2,2019-08-29,price_value,none,8,0.0217,0.1013
+Beyond,2,2019-08-29,price_value,votes,8,0.0269,0.1128
+Beyond,2,2019-08-29,price_value,playtime,8,0.0179,0.0916
+Beyond,2,2019-08-29,trust_hype,none,5,0.0136,0.0633
+Beyond,2,2019-08-29,trust_hype,votes,5,0.0183,0.0766
+Beyond,2,2019-08-29,trust_hype,playtime,5,0.0154,0.0786
+Beyond,3,2019-09-05,performance,none,5,0.0243,0.119
+Beyond,3,2019-09-05,performance,votes,5,0.05,0.2197
+Beyond,3,2019-09-05,performance,playtime,5,0.0282,0.1444
+Beyond,3,2019-09-05,crashes,none,8,0.0388,0.1905
+Beyond,3,2019-09-05,crashes,votes,8,0.0564,0.2479
+Beyond,3,2019-09-05,crashes,playtime,8,0.0327,0.1674
+Beyond,3,2019-09-05,save_progress,none,4,0.0194,0.0952
+Beyond,3,2019-09-05,save_progress,votes,4,0.0164,0.0721
+Beyond,3,2019-09-05,save_progress,playtime,4,0.0214,0.1095
+Beyond,3,2019-09-05,bugs,none,21,0.1019,0.5
+Beyond,3,2019-09-05,bugs,votes,21,0.1277,0.5615
+Beyond,3,2019-09-05,bugs,playtime,21,0.1051,0.5377
+Beyond,3,2019-09-05,multiplayer,none,3,0.0146,0.0714
+Beyond,3,2019-09-05,multiplayer,votes,3,0.0147,0.0647
+Beyond,3,2019-09-05,multiplayer,playtime,3,0.0167,0.0855
+Beyond,3,2019-09-05,controls_ui,none,6,0.0291,0.1429
+Beyond,3,2019-09-05,controls_ui,votes,6,0.0502,0.2208
+Beyond,3,2019-09-05,controls_ui,playtime,6,0.0312,0.1598
+Beyond,3,2019-09-05,vr,none,2,0.0097,0.0476
+Beyond,3,2019-09-05,vr,votes,2,0.0133,0.0586
+Beyond,3,2019-09-05,vr,playtime,2,0.0124,0.0632
+Beyond,3,2019-09-05,grind,none,8,0.0388,0.1905
+Beyond,3,2019-09-05,grind,votes,8,0.0621,0.273
+Beyond,3,2019-09-05,grind,playtime,8,0.0421,0.2154
+Beyond,3,2019-09-05,content_depth,none,14,0.068,0.3333
+Beyond,3,2019-09-05,content_depth,votes,14,0.0971,0.4269
+Beyond,3,2019-09-05,content_depth,playtime,14,0.0675,0.3457
+Beyond,3,2019-09-05,combat,none,3,0.0146,0.0714
+Beyond,3,2019-09-05,combat,votes,3,0.0347,0.1525
+Beyond,3,2019-09-05,combat,playtime,3,0.0152,0.0777
+Beyond,3,2019-09-05,survival_onboarding,none,4,0.0194,0.0952
+Beyond,3,2019-09-05,survival_onboarding,votes,4,0.0241,0.1058
+Beyond,3,2019-09-05,survival_onboarding,playtime,4,0.0188,0.0963
+Beyond,3,2019-09-05,localisation,none,0,0.0,0.0
+Beyond,3,2019-09-05,localisation,votes,0,0.0,0.0
+Beyond,3,2019-09-05,localisation,playtime,0,0.0,0.0
+Beyond,3,2019-09-05,price_value,none,3,0.0146,0.0714
+Beyond,3,2019-09-05,price_value,votes,3,0.0344,0.1512
+Beyond,3,2019-09-05,price_value,playtime,3,0.0128,0.0655
+Beyond,3,2019-09-05,trust_hype,none,5,0.0243,0.119
+Beyond,3,2019-09-05,trust_hype,votes,5,0.0516,0.227
+Beyond,3,2019-09-05,trust_hype,playtime,5,0.0232,0.1187
+Beyond,4,2019-09-12,performance,none,3,0.0191,0.0682
+Beyond,4,2019-09-12,performance,votes,3,0.0193,0.067
+Beyond,4,2019-09-12,performance,playtime,3,0.0184,0.0751
+Beyond,4,2019-09-12,crashes,none,9,0.0573,0.2045
+Beyond,4,2019-09-12,crashes,votes,9,0.0477,0.1656
+Beyond,4,2019-09-12,crashes,playtime,9,0.0537,0.2185
+Beyond,4,2019-09-12,save_progress,none,2,0.0127,0.0455
+Beyond,4,2019-09-12,save_progress,votes,2,0.0133,0.0463
+Beyond,4,2019-09-12,save_progress,playtime,2,0.0103,0.0418
+Beyond,4,2019-09-12,bugs,none,19,0.121,0.4318
+Beyond,4,2019-09-12,bugs,votes,19,0.1241,0.4306
+Beyond,4,2019-09-12,bugs,playtime,19,0.1246,0.5073
+Beyond,4,2019-09-12,multiplayer,none,2,0.0127,0.0455
+Beyond,4,2019-09-12,multiplayer,votes,2,0.0158,0.0547
+Beyond,4,2019-09-12,multiplayer,playtime,2,0.0138,0.0561
+Beyond,4,2019-09-12,controls_ui,none,7,0.0446,0.1591
+Beyond,4,2019-09-12,controls_ui,votes,7,0.0528,0.1833
+Beyond,4,2019-09-12,controls_ui,playtime,7,0.0308,0.1255
+Beyond,4,2019-09-12,vr,none,3,0.0191,0.0682
+Beyond,4,2019-09-12,vr,votes,3,0.0179,0.062
+Beyond,4,2019-09-12,vr,playtime,3,0.0081,0.0328
+Beyond,4,2019-09-12,grind,none,6,0.0382,0.1364
+Beyond,4,2019-09-12,grind,votes,6,0.0483,0.1676
+Beyond,4,2019-09-12,grind,playtime,6,0.0394,0.1603
+Beyond,4,2019-09-12,content_depth,none,11,0.0701,0.25
+Beyond,4,2019-09-12,content_depth,votes,11,0.093,0.3228
+Beyond,4,2019-09-12,content_depth,playtime,11,0.0692,0.2819
+Beyond,4,2019-09-12,combat,none,4,0.0255,0.0909
+Beyond,4,2019-09-12,combat,votes,4,0.0392,0.136
+Beyond,4,2019-09-12,combat,playtime,4,0.0322,0.1311
+Beyond,4,2019-09-12,survival_onboarding,none,1,0.0064,0.0227
+Beyond,4,2019-09-12,survival_onboarding,votes,1,0.0074,0.0256
+Beyond,4,2019-09-12,survival_onboarding,playtime,1,0.0068,0.0276
+Beyond,4,2019-09-12,localisation,none,0,0.0,0.0
+Beyond,4,2019-09-12,localisation,votes,0,0.0,0.0
+Beyond,4,2019-09-12,localisation,playtime,0,0.0,0.0
+Beyond,4,2019-09-12,price_value,none,7,0.0446,0.1591
+Beyond,4,2019-09-12,price_value,votes,7,0.045,0.156
+Beyond,4,2019-09-12,price_value,playtime,7,0.0475,0.1935
+Beyond,4,2019-09-12,trust_hype,none,3,0.0191,0.0682
+Beyond,4,2019-09-12,trust_hype,votes,3,0.0169,0.0585
+Beyond,4,2019-09-12,trust_hype,playtime,3,0.015,0.0613
+Beyond,5,2019-09-19,performance,none,3,0.018,0.0714
+Beyond,5,2019-09-19,performance,votes,3,0.0229,0.0741
+Beyond,5,2019-09-19,performance,playtime,3,0.013,0.0587
+Beyond,5,2019-09-19,crashes,none,5,0.0299,0.119
+Beyond,5,2019-09-19,crashes,votes,5,0.0623,0.2014
+Beyond,5,2019-09-19,crashes,playtime,5,0.0304,0.137
+Beyond,5,2019-09-19,save_progress,none,1,0.006,0.0238
+Beyond,5,2019-09-19,save_progress,votes,1,0.0083,0.0269
+Beyond,5,2019-09-19,save_progress,playtime,1,0.0069,0.031
+Beyond,5,2019-09-19,bugs,none,18,0.1078,0.4286
+Beyond,5,2019-09-19,bugs,votes,18,0.1411,0.456
+Beyond,5,2019-09-19,bugs,playtime,18,0.1183,0.5335
+Beyond,5,2019-09-19,multiplayer,none,6,0.0359,0.1429
+Beyond,5,2019-09-19,multiplayer,votes,6,0.0408,0.1318
+Beyond,5,2019-09-19,multiplayer,playtime,6,0.0419,0.189
+Beyond,5,2019-09-19,controls_ui,none,7,0.0419,0.1667
+Beyond,5,2019-09-19,controls_ui,votes,7,0.0843,0.2725
+Beyond,5,2019-09-19,controls_ui,playtime,7,0.0441,0.1988
+Beyond,5,2019-09-19,vr,none,2,0.012,0.0476
+Beyond,5,2019-09-19,vr,votes,2,0.017,0.0551
+Beyond,5,2019-09-19,vr,playtime,2,0.0088,0.0398
+Beyond,5,2019-09-19,grind,none,9,0.0539,0.2143
+Beyond,5,2019-09-19,grind,votes,9,0.0924,0.2987
+Beyond,5,2019-09-19,grind,playtime,9,0.0591,0.2666
+Beyond,5,2019-09-19,content_depth,none,8,0.0479,0.1905
+Beyond,5,2019-09-19,content_depth,votes,8,0.0524,0.1695
+Beyond,5,2019-09-19,content_depth,playtime,8,0.0414,0.1867
+Beyond,5,2019-09-19,combat,none,2,0.012,0.0476
+Beyond,5,2019-09-19,combat,votes,2,0.017,0.0551
+Beyond,5,2019-09-19,combat,playtime,2,0.0143,0.0647
+Beyond,5,2019-09-19,survival_onboarding,none,1,0.006,0.0238
+Beyond,5,2019-09-19,survival_onboarding,votes,1,0.0059,0.0191
+Beyond,5,2019-09-19,survival_onboarding,playtime,1,0.0051,0.0228
+Beyond,5,2019-09-19,localisation,none,0,0.0,0.0
+Beyond,5,2019-09-19,localisation,votes,0,0.0,0.0
+Beyond,5,2019-09-19,localisation,playtime,0,0.0,0.0
+Beyond,5,2019-09-19,price_value,none,4,0.024,0.0952
+Beyond,5,2019-09-19,price_value,votes,4,0.0476,0.1539
+Beyond,5,2019-09-19,price_value,playtime,4,0.0286,0.1288
+Beyond,5,2019-09-19,trust_hype,none,5,0.0299,0.119
+Beyond,5,2019-09-19,trust_hype,votes,5,0.0583,0.1884
+Beyond,5,2019-09-19,trust_hype,playtime,5,0.0389,0.1753
+Beyond,6,2019-09-26,performance,none,3,0.0259,0.1
+Beyond,6,2019-09-26,performance,votes,3,0.0355,0.1268
+Beyond,6,2019-09-26,performance,playtime,3,0.0334,0.1439
+Beyond,6,2019-09-26,crashes,none,3,0.0259,0.1
+Beyond,6,2019-09-26,crashes,votes,3,0.0506,0.1807
+Beyond,6,2019-09-26,crashes,playtime,3,0.0347,0.1493
+Beyond,6,2019-09-26,save_progress,none,1,0.0086,0.0333
+Beyond,6,2019-09-26,save_progress,votes,1,0.0047,0.017
+Beyond,6,2019-09-26,save_progress,playtime,1,0.0097,0.0419
+Beyond,6,2019-09-26,bugs,none,9,0.0776,0.3
+Beyond,6,2019-09-26,bugs,votes,9,0.0895,0.3197
+Beyond,6,2019-09-26,bugs,playtime,9,0.0908,0.391
+Beyond,6,2019-09-26,multiplayer,none,3,0.0259,0.1
+Beyond,6,2019-09-26,multiplayer,votes,3,0.0299,0.1068
+Beyond,6,2019-09-26,multiplayer,playtime,3,0.0232,0.0999
+Beyond,6,2019-09-26,controls_ui,none,2,0.0172,0.0667
+Beyond,6,2019-09-26,controls_ui,votes,2,0.0242,0.0863
+Beyond,6,2019-09-26,controls_ui,playtime,2,0.0201,0.0867
+Beyond,6,2019-09-26,vr,none,1,0.0086,0.0333
+Beyond,6,2019-09-26,vr,votes,1,0.0194,0.0694
+Beyond,6,2019-09-26,vr,playtime,1,0.0115,0.0494
+Beyond,6,2019-09-26,grind,none,8,0.069,0.2667
+Beyond,6,2019-09-26,grind,votes,8,0.073,0.2606
+Beyond,6,2019-09-26,grind,playtime,8,0.0703,0.3027
+Beyond,6,2019-09-26,content_depth,none,9,0.0776,0.3
+Beyond,6,2019-09-26,content_depth,votes,9,0.1057,0.3773
+Beyond,6,2019-09-26,content_depth,playtime,9,0.0797,0.3433
+Beyond,6,2019-09-26,combat,none,2,0.0172,0.0667
+Beyond,6,2019-09-26,combat,votes,2,0.0275,0.0981
+Beyond,6,2019-09-26,combat,playtime,2,0.0152,0.0654
+Beyond,6,2019-09-26,survival_onboarding,none,2,0.0172,0.0667
+Beyond,6,2019-09-26,survival_onboarding,votes,2,0.0161,0.0574
+Beyond,6,2019-09-26,survival_onboarding,playtime,2,0.013,0.0558
+Beyond,6,2019-09-26,localisation,none,0,0.0,0.0
+Beyond,6,2019-09-26,localisation,votes,0,0.0,0.0
+Beyond,6,2019-09-26,localisation,playtime,0,0.0,0.0
+Beyond,6,2019-09-26,price_value,none,3,0.0259,0.1
+Beyond,6,2019-09-26,price_value,votes,3,0.0299,0.1068
+Beyond,6,2019-09-26,price_value,playtime,3,0.0174,0.0749
+Beyond,6,2019-09-26,trust_hype,none,4,0.0345,0.1333
+Beyond,6,2019-09-26,trust_hype,votes,4,0.0393,0.1403
+Beyond,6,2019-09-26,trust_hype,playtime,4,0.0353,0.1521
+Beyond,7,2019-10-03,performance,none,0,0.0,0.0
+Beyond,7,2019-10-03,performance,votes,0,0.0,0.0
+Beyond,7,2019-10-03,performance,playtime,0,0.0,0.0
+Beyond,7,2019-10-03,crashes,none,2,0.0165,0.0645
+Beyond,7,2019-10-03,crashes,votes,2,0.0271,0.0951
+Beyond,7,2019-10-03,crashes,playtime,2,0.017,0.0753
+Beyond,7,2019-10-03,save_progress,none,1,0.0083,0.0323
+Beyond,7,2019-10-03,save_progress,votes,1,0.0073,0.0257
+Beyond,7,2019-10-03,save_progress,playtime,1,0.0081,0.036
+Beyond,7,2019-10-03,bugs,none,5,0.0413,0.1613
+Beyond,7,2019-10-03,bugs,votes,5,0.0353,0.1239
+Beyond,7,2019-10-03,bugs,playtime,5,0.0355,0.1577
+Beyond,7,2019-10-03,multiplayer,none,0,0.0,0.0
+Beyond,7,2019-10-03,multiplayer,votes,0,0.0,0.0
+Beyond,7,2019-10-03,multiplayer,playtime,0,0.0,0.0
+Beyond,7,2019-10-03,controls_ui,none,2,0.0165,0.0645
+Beyond,7,2019-10-03,controls_ui,votes,2,0.0271,0.0951
+Beyond,7,2019-10-03,controls_ui,playtime,2,0.017,0.0753
+Beyond,7,2019-10-03,vr,none,0,0.0,0.0
+Beyond,7,2019-10-03,vr,votes,0,0.0,0.0
+Beyond,7,2019-10-03,vr,playtime,0,0.0,0.0
+Beyond,7,2019-10-03,grind,none,3,0.0248,0.0968
+Beyond,7,2019-10-03,grind,votes,3,0.0297,0.1041
+Beyond,7,2019-10-03,grind,playtime,3,0.026,0.1156
+Beyond,7,2019-10-03,content_depth,none,6,0.0496,0.1935
+Beyond,7,2019-10-03,content_depth,votes,6,0.07,0.2456
+Beyond,7,2019-10-03,content_depth,playtime,6,0.0478,0.2125
+Beyond,7,2019-10-03,combat,none,0,0.0,0.0
+Beyond,7,2019-10-03,combat,votes,0,0.0,0.0
+Beyond,7,2019-10-03,combat,playtime,0,0.0,0.0
+Beyond,7,2019-10-03,survival_onboarding,none,0,0.0,0.0
+Beyond,7,2019-10-03,survival_onboarding,votes,0,0.0,0.0
+Beyond,7,2019-10-03,survival_onboarding,playtime,0,0.0,0.0
+Beyond,7,2019-10-03,localisation,none,0,0.0,0.0
+Beyond,7,2019-10-03,localisation,votes,0,0.0,0.0
+Beyond,7,2019-10-03,localisation,playtime,0,0.0,0.0
+Beyond,7,2019-10-03,price_value,none,2,0.0165,0.0645
+Beyond,7,2019-10-03,price_value,votes,2,0.0224,0.0785
+Beyond,7,2019-10-03,price_value,playtime,2,0.0119,0.0526
+Beyond,7,2019-10-03,trust_hype,none,2,0.0165,0.0645
+Beyond,7,2019-10-03,trust_hype,votes,2,0.02,0.0703
+Beyond,7,2019-10-03,trust_hype,playtime,2,0.0167,0.0742
+Expeditions,-4,2021-03-03,performance,none,1,0.0026,0.0357
+Expeditions,-4,2021-03-03,performance,votes,1,0.002,0.0211
+Expeditions,-4,2021-03-03,performance,playtime,1,0.0028,0.0434
+Expeditions,-4,2021-03-03,crashes,none,2,0.0051,0.0714
+Expeditions,-4,2021-03-03,crashes,votes,2,0.0086,0.0928
+Expeditions,-4,2021-03-03,crashes,playtime,2,0.0066,0.1032
+Expeditions,-4,2021-03-03,save_progress,none,1,0.0026,0.0357
+Expeditions,-4,2021-03-03,save_progress,votes,1,0.002,0.0211
+Expeditions,-4,2021-03-03,save_progress,playtime,1,0.0025,0.0392
+Expeditions,-4,2021-03-03,bugs,none,7,0.0179,0.25
+Expeditions,-4,2021-03-03,bugs,votes,7,0.0296,0.319
+Expeditions,-4,2021-03-03,bugs,playtime,7,0.0185,0.2913
+Expeditions,-4,2021-03-03,multiplayer,none,2,0.0051,0.0714
+Expeditions,-4,2021-03-03,multiplayer,votes,2,0.0086,0.0928
+Expeditions,-4,2021-03-03,multiplayer,playtime,2,0.0061,0.0961
+Expeditions,-4,2021-03-03,controls_ui,none,0,0.0,0.0
+Expeditions,-4,2021-03-03,controls_ui,votes,0,0.0,0.0
+Expeditions,-4,2021-03-03,controls_ui,playtime,0,0.0,0.0
+Expeditions,-4,2021-03-03,vr,none,1,0.0026,0.0357
+Expeditions,-4,2021-03-03,vr,votes,1,0.0041,0.0443
+Expeditions,-4,2021-03-03,vr,playtime,1,0.0011,0.0174
+Expeditions,-4,2021-03-03,grind,none,3,0.0077,0.1071
+Expeditions,-4,2021-03-03,grind,votes,3,0.0072,0.078
+Expeditions,-4,2021-03-03,grind,playtime,3,0.0088,0.1387
+Expeditions,-4,2021-03-03,content_depth,none,7,0.0179,0.25
+Expeditions,-4,2021-03-03,content_depth,votes,7,0.0305,0.3294
+Expeditions,-4,2021-03-03,content_depth,playtime,7,0.0155,0.244
+Expeditions,-4,2021-03-03,combat,none,1,0.0026,0.0357
+Expeditions,-4,2021-03-03,combat,votes,1,0.002,0.0211
+Expeditions,-4,2021-03-03,combat,playtime,1,0.0035,0.0549
+Expeditions,-4,2021-03-03,survival_onboarding,none,0,0.0,0.0
+Expeditions,-4,2021-03-03,survival_onboarding,votes,0,0.0,0.0
+Expeditions,-4,2021-03-03,survival_onboarding,playtime,0,0.0,0.0
+Expeditions,-4,2021-03-03,localisation,none,0,0.0,0.0
+Expeditions,-4,2021-03-03,localisation,votes,0,0.0,0.0
+Expeditions,-4,2021-03-03,localisation,playtime,0,0.0,0.0
+Expeditions,-4,2021-03-03,price_value,none,1,0.0026,0.0357
+Expeditions,-4,2021-03-03,price_value,votes,1,0.002,0.0211
+Expeditions,-4,2021-03-03,price_value,playtime,1,0.0025,0.0392
+Expeditions,-4,2021-03-03,trust_hype,none,2,0.0051,0.0714
+Expeditions,-4,2021-03-03,trust_hype,votes,2,0.0088,0.0947
+Expeditions,-4,2021-03-03,trust_hype,playtime,2,0.0053,0.0838
+Expeditions,-3,2021-03-10,performance,none,1,0.003,0.04
+Expeditions,-3,2021-03-10,performance,votes,1,0.0036,0.039
+Expeditions,-3,2021-03-10,performance,playtime,1,0.0019,0.0295
+Expeditions,-3,2021-03-10,crashes,none,4,0.0118,0.16
+Expeditions,-3,2021-03-10,crashes,votes,4,0.0145,0.156
+Expeditions,-3,2021-03-10,crashes,playtime,4,0.0098,0.1531
+Expeditions,-3,2021-03-10,save_progress,none,0,0.0,0.0
+Expeditions,-3,2021-03-10,save_progress,votes,0,0.0,0.0
+Expeditions,-3,2021-03-10,save_progress,playtime,0,0.0,0.0
+Expeditions,-3,2021-03-10,bugs,none,5,0.0148,0.2
+Expeditions,-3,2021-03-10,bugs,votes,5,0.0233,0.2507
+Expeditions,-3,2021-03-10,bugs,playtime,5,0.0184,0.288
+Expeditions,-3,2021-03-10,multiplayer,none,1,0.003,0.04
+Expeditions,-3,2021-03-10,multiplayer,votes,1,0.0051,0.055
+Expeditions,-3,2021-03-10,multiplayer,playtime,1,0.0031,0.0479
+Expeditions,-3,2021-03-10,controls_ui,none,1,0.003,0.04
+Expeditions,-3,2021-03-10,controls_ui,votes,1,0.0051,0.055
+Expeditions,-3,2021-03-10,controls_ui,playtime,1,0.0019,0.0292
+Expeditions,-3,2021-03-10,vr,none,0,0.0,0.0
+Expeditions,-3,2021-03-10,vr,votes,0,0.0,0.0
+Expeditions,-3,2021-03-10,vr,playtime,0,0.0,0.0
+Expeditions,-3,2021-03-10,grind,none,2,0.0059,0.08
+Expeditions,-3,2021-03-10,grind,votes,2,0.0111,0.1193
+Expeditions,-3,2021-03-10,grind,playtime,2,0.0048,0.0756
+Expeditions,-3,2021-03-10,content_depth,none,8,0.0237,0.32
+Expeditions,-3,2021-03-10,content_depth,votes,8,0.0371,0.3997
+Expeditions,-3,2021-03-10,content_depth,playtime,8,0.0231,0.3617
+Expeditions,-3,2021-03-10,combat,none,2,0.0059,0.08
+Expeditions,-3,2021-03-10,combat,votes,2,0.0066,0.0714
+Expeditions,-3,2021-03-10,combat,playtime,2,0.0056,0.0883
+Expeditions,-3,2021-03-10,survival_onboarding,none,1,0.003,0.04
+Expeditions,-3,2021-03-10,survival_onboarding,votes,1,0.006,0.0643
+Expeditions,-3,2021-03-10,survival_onboarding,playtime,1,0.003,0.0464
+Expeditions,-3,2021-03-10,localisation,none,0,0.0,0.0
+Expeditions,-3,2021-03-10,localisation,votes,0,0.0,0.0
+Expeditions,-3,2021-03-10,localisation,playtime,0,0.0,0.0
+Expeditions,-3,2021-03-10,price_value,none,1,0.003,0.04
+Expeditions,-3,2021-03-10,price_value,votes,1,0.0036,0.039
+Expeditions,-3,2021-03-10,price_value,playtime,1,0.0039,0.0615
+Expeditions,-3,2021-03-10,trust_hype,none,0,0.0,0.0
+Expeditions,-3,2021-03-10,trust_hype,votes,0,0.0,0.0
+Expeditions,-3,2021-03-10,trust_hype,playtime,0,0.0,0.0
+Expeditions,-2,2021-03-17,performance,none,2,0.0072,0.087
+Expeditions,-2,2021-03-17,performance,votes,2,0.0139,0.1391
+Expeditions,-2,2021-03-17,performance,playtime,2,0.0054,0.0757
+Expeditions,-2,2021-03-17,crashes,none,5,0.0181,0.2174
+Expeditions,-2,2021-03-17,crashes,votes,5,0.0192,0.1917
+Expeditions,-2,2021-03-17,crashes,playtime,5,0.0139,0.1942
+Expeditions,-2,2021-03-17,save_progress,none,1,0.0036,0.0435
+Expeditions,-2,2021-03-17,save_progress,votes,1,0.0027,0.0271
+Expeditions,-2,2021-03-17,save_progress,playtime,1,0.005,0.0692
+Expeditions,-2,2021-03-17,bugs,none,9,0.0326,0.3913
+Expeditions,-2,2021-03-17,bugs,votes,9,0.0341,0.3408
+Expeditions,-2,2021-03-17,bugs,playtime,9,0.0319,0.445
+Expeditions,-2,2021-03-17,multiplayer,none,1,0.0036,0.0435
+Expeditions,-2,2021-03-17,multiplayer,votes,1,0.0027,0.0271
+Expeditions,-2,2021-03-17,multiplayer,playtime,1,0.0022,0.0308
+Expeditions,-2,2021-03-17,controls_ui,none,1,0.0036,0.0435
+Expeditions,-2,2021-03-17,controls_ui,votes,1,0.0027,0.0271
+Expeditions,-2,2021-03-17,controls_ui,playtime,1,0.0026,0.0363
+Expeditions,-2,2021-03-17,vr,none,0,0.0,0.0
+Expeditions,-2,2021-03-17,vr,votes,0,0.0,0.0
+Expeditions,-2,2021-03-17,vr,playtime,0,0.0,0.0
+Expeditions,-2,2021-03-17,grind,none,0,0.0,0.0
+Expeditions,-2,2021-03-17,grind,votes,0,0.0,0.0
+Expeditions,-2,2021-03-17,grind,playtime,0,0.0,0.0
+Expeditions,-2,2021-03-17,content_depth,none,6,0.0217,0.2609
+Expeditions,-2,2021-03-17,content_depth,votes,6,0.0313,0.3123
+Expeditions,-2,2021-03-17,content_depth,playtime,6,0.0164,0.2287
+Expeditions,-2,2021-03-17,combat,none,0,0.0,0.0
+Expeditions,-2,2021-03-17,combat,votes,0,0.0,0.0
+Expeditions,-2,2021-03-17,combat,playtime,0,0.0,0.0
+Expeditions,-2,2021-03-17,survival_onboarding,none,1,0.0036,0.0435
+Expeditions,-2,2021-03-17,survival_onboarding,votes,1,0.0046,0.0459
+Expeditions,-2,2021-03-17,survival_onboarding,playtime,1,0.0026,0.0365
+Expeditions,-2,2021-03-17,localisation,none,0,0.0,0.0
+Expeditions,-2,2021-03-17,localisation,votes,0,0.0,0.0
+Expeditions,-2,2021-03-17,localisation,playtime,0,0.0,0.0
+Expeditions,-2,2021-03-17,price_value,none,2,0.0072,0.087
+Expeditions,-2,2021-03-17,price_value,votes,2,0.0084,0.0839
+Expeditions,-2,2021-03-17,price_value,playtime,2,0.0062,0.0862
+Expeditions,-2,2021-03-17,trust_hype,none,0,0.0,0.0
+Expeditions,-2,2021-03-17,trust_hype,votes,0,0.0,0.0
+Expeditions,-2,2021-03-17,trust_hype,playtime,0,0.0,0.0
+Expeditions,-1,2021-03-24,performance,none,3,0.0082,0.0667
+Expeditions,-1,2021-03-24,performance,votes,3,0.0095,0.0552
+Expeditions,-1,2021-03-24,performance,playtime,3,0.0086,0.0878
+Expeditions,-1,2021-03-24,crashes,none,6,0.0163,0.1333
+Expeditions,-1,2021-03-24,crashes,votes,6,0.0232,0.1342
+Expeditions,-1,2021-03-24,crashes,playtime,6,0.0175,0.1779
+Expeditions,-1,2021-03-24,save_progress,none,0,0.0,0.0
+Expeditions,-1,2021-03-24,save_progress,votes,0,0.0,0.0
+Expeditions,-1,2021-03-24,save_progress,playtime,0,0.0,0.0
+Expeditions,-1,2021-03-24,bugs,none,8,0.0217,0.1778
+Expeditions,-1,2021-03-24,bugs,votes,8,0.039,0.2252
+Expeditions,-1,2021-03-24,bugs,playtime,8,0.0246,0.251
+Expeditions,-1,2021-03-24,multiplayer,none,5,0.0136,0.1111
+Expeditions,-1,2021-03-24,multiplayer,votes,5,0.0167,0.0963
+Expeditions,-1,2021-03-24,multiplayer,playtime,5,0.0144,0.1464
+Expeditions,-1,2021-03-24,controls_ui,none,5,0.0136,0.1111
+Expeditions,-1,2021-03-24,controls_ui,votes,5,0.0183,0.1056
+Expeditions,-1,2021-03-24,controls_ui,playtime,5,0.0151,0.1544
+Expeditions,-1,2021-03-24,vr,none,2,0.0054,0.0444
+Expeditions,-1,2021-03-24,vr,votes,2,0.0087,0.0504
+Expeditions,-1,2021-03-24,vr,playtime,2,0.0024,0.0241
+Expeditions,-1,2021-03-24,grind,none,5,0.0136,0.1111
+Expeditions,-1,2021-03-24,grind,votes,5,0.0292,0.1688
+Expeditions,-1,2021-03-24,grind,playtime,5,0.0146,0.1488
+Expeditions,-1,2021-03-24,content_depth,none,11,0.0299,0.2444
+Expeditions,-1,2021-03-24,content_depth,votes,11,0.0555,0.321
+Expeditions,-1,2021-03-24,content_depth,playtime,11,0.0225,0.2288
+Expeditions,-1,2021-03-24,combat,none,2,0.0054,0.0444
+Expeditions,-1,2021-03-24,combat,votes,2,0.0051,0.0292
+Expeditions,-1,2021-03-24,combat,playtime,2,0.0076,0.0773
+Expeditions,-1,2021-03-24,survival_onboarding,none,4,0.0109,0.0889
+Expeditions,-1,2021-03-24,survival_onboarding,votes,4,0.0187,0.1081
+Expeditions,-1,2021-03-24,survival_onboarding,playtime,4,0.0084,0.0858
+Expeditions,-1,2021-03-24,localisation,none,0,0.0,0.0
+Expeditions,-1,2021-03-24,localisation,votes,0,0.0,0.0
+Expeditions,-1,2021-03-24,localisation,playtime,0,0.0,0.0
+Expeditions,-1,2021-03-24,price_value,none,3,0.0082,0.0667
+Expeditions,-1,2021-03-24,price_value,votes,3,0.0111,0.064
+Expeditions,-1,2021-03-24,price_value,playtime,3,0.0075,0.0767
+Expeditions,-1,2021-03-24,trust_hype,none,2,0.0054,0.0444
+Expeditions,-1,2021-03-24,trust_hype,votes,2,0.0191,0.1105
+Expeditions,-1,2021-03-24,trust_hype,playtime,2,0.0047,0.0474
+Expeditions,0,2021-03-31,performance,none,9,0.0072,0.0682
+Expeditions,0,2021-03-31,performance,votes,9,0.0095,0.0716
+Expeditions,0,2021-03-31,performance,playtime,9,0.0047,0.0559
+Expeditions,0,2021-03-31,crashes,none,23,0.0185,0.1742
+Expeditions,0,2021-03-31,crashes,votes,23,0.0259,0.1944
+Expeditions,0,2021-03-31,crashes,playtime,23,0.0161,0.1899
+Expeditions,0,2021-03-31,save_progress,none,9,0.0072,0.0682
+Expeditions,0,2021-03-31,save_progress,votes,9,0.0091,0.0685
+Expeditions,0,2021-03-31,save_progress,playtime,9,0.0063,0.0747
+Expeditions,0,2021-03-31,bugs,none,36,0.029,0.2727
+Expeditions,0,2021-03-31,bugs,votes,36,0.0425,0.3192
+Expeditions,0,2021-03-31,bugs,playtime,36,0.0272,0.3202
+Expeditions,0,2021-03-31,multiplayer,none,10,0.008,0.0758
+Expeditions,0,2021-03-31,multiplayer,votes,10,0.0101,0.0758
+Expeditions,0,2021-03-31,multiplayer,playtime,10,0.0071,0.0832
+Expeditions,0,2021-03-31,controls_ui,none,11,0.0088,0.0833
+Expeditions,0,2021-03-31,controls_ui,votes,11,0.0136,0.1017
+Expeditions,0,2021-03-31,controls_ui,playtime,11,0.0061,0.072
+Expeditions,0,2021-03-31,vr,none,1,0.0008,0.0076
+Expeditions,0,2021-03-31,vr,votes,1,0.001,0.0071
+Expeditions,0,2021-03-31,vr,playtime,1,0.0007,0.0078
+Expeditions,0,2021-03-31,grind,none,9,0.0072,0.0682
+Expeditions,0,2021-03-31,grind,votes,9,0.0108,0.0814
+Expeditions,0,2021-03-31,grind,playtime,9,0.0049,0.0581
+Expeditions,0,2021-03-31,content_depth,none,23,0.0185,0.1742
+Expeditions,0,2021-03-31,content_depth,votes,23,0.0269,0.2015
+Expeditions,0,2021-03-31,content_depth,playtime,23,0.0162,0.1913
+Expeditions,0,2021-03-31,combat,none,2,0.0016,0.0152
+Expeditions,0,2021-03-31,combat,votes,2,0.0032,0.0242
+Expeditions,0,2021-03-31,combat,playtime,2,0.0023,0.0266
+Expeditions,0,2021-03-31,survival_onboarding,none,4,0.0032,0.0303
+Expeditions,0,2021-03-31,survival_onboarding,votes,4,0.0043,0.0326
+Expeditions,0,2021-03-31,survival_onboarding,playtime,4,0.0022,0.0261
+Expeditions,0,2021-03-31,localisation,none,0,0.0,0.0
+Expeditions,0,2021-03-31,localisation,votes,0,0.0,0.0
+Expeditions,0,2021-03-31,localisation,playtime,0,0.0,0.0
+Expeditions,0,2021-03-31,price_value,none,7,0.0056,0.053
+Expeditions,0,2021-03-31,price_value,votes,7,0.0077,0.058
+Expeditions,0,2021-03-31,price_value,playtime,7,0.0045,0.053
+Expeditions,0,2021-03-31,trust_hype,none,10,0.008,0.0758
+Expeditions,0,2021-03-31,trust_hype,votes,10,0.013,0.0972
+Expeditions,0,2021-03-31,trust_hype,playtime,10,0.0079,0.0926
+Expeditions,1,2021-04-07,performance,none,9,0.0135,0.1525
+Expeditions,1,2021-04-07,performance,votes,9,0.0166,0.1656
+Expeditions,1,2021-04-07,performance,playtime,9,0.0101,0.1317
+Expeditions,1,2021-04-07,crashes,none,11,0.0165,0.1864
+Expeditions,1,2021-04-07,crashes,votes,11,0.0165,0.1647
+Expeditions,1,2021-04-07,crashes,playtime,11,0.0155,0.2016
+Expeditions,1,2021-04-07,save_progress,none,2,0.003,0.0339
+Expeditions,1,2021-04-07,save_progress,votes,2,0.0023,0.0232
+Expeditions,1,2021-04-07,save_progress,playtime,2,0.0033,0.0431
+Expeditions,1,2021-04-07,bugs,none,16,0.024,0.2712
+Expeditions,1,2021-04-07,bugs,votes,16,0.0303,0.3033
+Expeditions,1,2021-04-07,bugs,playtime,16,0.0197,0.2569
+Expeditions,1,2021-04-07,multiplayer,none,6,0.009,0.1017
+Expeditions,1,2021-04-07,multiplayer,votes,6,0.0119,0.1194
+Expeditions,1,2021-04-07,multiplayer,playtime,6,0.0057,0.0747
+Expeditions,1,2021-04-07,controls_ui,none,5,0.0075,0.0847
+Expeditions,1,2021-04-07,controls_ui,votes,5,0.0103,0.103
+Expeditions,1,2021-04-07,controls_ui,playtime,5,0.0046,0.0604
+Expeditions,1,2021-04-07,vr,none,1,0.0015,0.0169
+Expeditions,1,2021-04-07,vr,votes,1,0.002,0.0197
+Expeditions,1,2021-04-07,vr,playtime,1,0.0014,0.0187
+Expeditions,1,2021-04-07,grind,none,5,0.0075,0.0847
+Expeditions,1,2021-04-07,grind,votes,5,0.009,0.0903
+Expeditions,1,2021-04-07,grind,playtime,5,0.0061,0.0796
+Expeditions,1,2021-04-07,content_depth,none,12,0.018,0.2034
+Expeditions,1,2021-04-07,content_depth,votes,12,0.0192,0.1924
+Expeditions,1,2021-04-07,content_depth,playtime,12,0.0164,0.2138
+Expeditions,1,2021-04-07,combat,none,0,0.0,0.0
+Expeditions,1,2021-04-07,combat,votes,0,0.0,0.0
+Expeditions,1,2021-04-07,combat,playtime,0,0.0,0.0
+Expeditions,1,2021-04-07,survival_onboarding,none,1,0.0015,0.0169
+Expeditions,1,2021-04-07,survival_onboarding,votes,1,0.0028,0.0277
+Expeditions,1,2021-04-07,survival_onboarding,playtime,1,0.0006,0.0074
+Expeditions,1,2021-04-07,localisation,none,0,0.0,0.0
+Expeditions,1,2021-04-07,localisation,votes,0,0.0,0.0
+Expeditions,1,2021-04-07,localisation,playtime,0,0.0,0.0
+Expeditions,1,2021-04-07,price_value,none,4,0.006,0.0678
+Expeditions,1,2021-04-07,price_value,votes,4,0.0096,0.0961
+Expeditions,1,2021-04-07,price_value,playtime,4,0.0042,0.0546
+Expeditions,1,2021-04-07,trust_hype,none,2,0.003,0.0339
+Expeditions,1,2021-04-07,trust_hype,votes,2,0.0031,0.0313
+Expeditions,1,2021-04-07,trust_hype,playtime,2,0.0024,0.0314
+Expeditions,2,2021-04-14,performance,none,6,0.0127,0.1714
+Expeditions,2,2021-04-14,performance,votes,6,0.0156,0.1732
+Expeditions,2,2021-04-14,performance,playtime,6,0.0136,0.2033
+Expeditions,2,2021-04-14,crashes,none,6,0.0127,0.1714
+Expeditions,2,2021-04-14,crashes,votes,6,0.0125,0.1386
+Expeditions,2,2021-04-14,crashes,playtime,6,0.0117,0.1744
+Expeditions,2,2021-04-14,save_progress,none,1,0.0021,0.0286
+Expeditions,2,2021-04-14,save_progress,votes,1,0.0016,0.0178
+Expeditions,2,2021-04-14,save_progress,playtime,1,0.0019,0.0288
+Expeditions,2,2021-04-14,bugs,none,12,0.0254,0.3429
+Expeditions,2,2021-04-14,bugs,votes,12,0.0315,0.3491
+Expeditions,2,2021-04-14,bugs,playtime,12,0.0238,0.3563
+Expeditions,2,2021-04-14,multiplayer,none,5,0.0106,0.1429
+Expeditions,2,2021-04-14,multiplayer,votes,5,0.0199,0.2211
+Expeditions,2,2021-04-14,multiplayer,playtime,5,0.012,0.1798
+Expeditions,2,2021-04-14,controls_ui,none,3,0.0064,0.0857
+Expeditions,2,2021-04-14,controls_ui,votes,3,0.0107,0.119
+Expeditions,2,2021-04-14,controls_ui,playtime,3,0.0038,0.0568
+Expeditions,2,2021-04-14,vr,none,0,0.0,0.0
+Expeditions,2,2021-04-14,vr,votes,0,0.0,0.0
+Expeditions,2,2021-04-14,vr,playtime,0,0.0,0.0
+Expeditions,2,2021-04-14,grind,none,7,0.0148,0.2
+Expeditions,2,2021-04-14,grind,votes,7,0.0244,0.2706
+Expeditions,2,2021-04-14,grind,playtime,7,0.0146,0.2188
+Expeditions,2,2021-04-14,content_depth,none,13,0.0275,0.3714
+Expeditions,2,2021-04-14,content_depth,votes,13,0.0401,0.4446
+Expeditions,2,2021-04-14,content_depth,playtime,13,0.0248,0.3709
+Expeditions,2,2021-04-14,combat,none,0,0.0,0.0
+Expeditions,2,2021-04-14,combat,votes,0,0.0,0.0
+Expeditions,2,2021-04-14,combat,playtime,0,0.0,0.0
+Expeditions,2,2021-04-14,survival_onboarding,none,1,0.0021,0.0286
+Expeditions,2,2021-04-14,survival_onboarding,votes,1,0.0016,0.0178
+Expeditions,2,2021-04-14,survival_onboarding,playtime,1,0.0022,0.0331
+Expeditions,2,2021-04-14,localisation,none,0,0.0,0.0
+Expeditions,2,2021-04-14,localisation,votes,0,0.0,0.0
+Expeditions,2,2021-04-14,localisation,playtime,0,0.0,0.0
+Expeditions,2,2021-04-14,price_value,none,2,0.0042,0.0571
+Expeditions,2,2021-04-14,price_value,votes,2,0.0099,0.1093
+Expeditions,2,2021-04-14,price_value,playtime,2,0.0053,0.08
+Expeditions,2,2021-04-14,trust_hype,none,2,0.0042,0.0571
+Expeditions,2,2021-04-14,trust_hype,votes,2,0.0054,0.0602
+Expeditions,2,2021-04-14,trust_hype,playtime,2,0.0034,0.0502
+Expeditions,3,2021-04-21,performance,none,1,0.0031,0.0312
+Expeditions,3,2021-04-21,performance,votes,1,0.0022,0.0226
+Expeditions,3,2021-04-21,performance,playtime,1,0.0059,0.0596
+Expeditions,3,2021-04-21,crashes,none,2,0.0061,0.0625
+Expeditions,3,2021-04-21,crashes,votes,2,0.0083,0.0856
+Expeditions,3,2021-04-21,crashes,playtime,2,0.0056,0.0571
+Expeditions,3,2021-04-21,save_progress,none,0,0.0,0.0
+Expeditions,3,2021-04-21,save_progress,votes,0,0.0,0.0
+Expeditions,3,2021-04-21,save_progress,playtime,0,0.0,0.0
+Expeditions,3,2021-04-21,bugs,none,11,0.0336,0.3438
+Expeditions,3,2021-04-21,bugs,votes,11,0.0334,0.3448
+Expeditions,3,2021-04-21,bugs,playtime,11,0.0399,0.4036
+Expeditions,3,2021-04-21,multiplayer,none,2,0.0061,0.0625
+Expeditions,3,2021-04-21,multiplayer,votes,2,0.0059,0.0608
+Expeditions,3,2021-04-21,multiplayer,playtime,2,0.0054,0.0551
+Expeditions,3,2021-04-21,controls_ui,none,2,0.0061,0.0625
+Expeditions,3,2021-04-21,controls_ui,votes,2,0.0044,0.0451
+Expeditions,3,2021-04-21,controls_ui,playtime,2,0.0062,0.0624
+Expeditions,3,2021-04-21,vr,none,1,0.0031,0.0312
+Expeditions,3,2021-04-21,vr,votes,1,0.0022,0.0226
+Expeditions,3,2021-04-21,vr,playtime,1,0.0015,0.0153
+Expeditions,3,2021-04-21,grind,none,3,0.0092,0.0938
+Expeditions,3,2021-04-21,grind,votes,3,0.0096,0.099
+Expeditions,3,2021-04-21,grind,playtime,3,0.0088,0.0896
+Expeditions,3,2021-04-21,content_depth,none,8,0.0245,0.25
+Expeditions,3,2021-04-21,content_depth,votes,8,0.029,0.2992
+Expeditions,3,2021-04-21,content_depth,playtime,8,0.0252,0.255
+Expeditions,3,2021-04-21,combat,none,3,0.0092,0.0938
+Expeditions,3,2021-04-21,combat,votes,3,0.0111,0.1146
+Expeditions,3,2021-04-21,combat,playtime,3,0.0119,0.1204
+Expeditions,3,2021-04-21,survival_onboarding,none,1,0.0031,0.0312
+Expeditions,3,2021-04-21,survival_onboarding,votes,1,0.0022,0.0226
+Expeditions,3,2021-04-21,survival_onboarding,playtime,1,0.0012,0.0121
+Expeditions,3,2021-04-21,localisation,none,0,0.0,0.0
+Expeditions,3,2021-04-21,localisation,votes,0,0.0,0.0
+Expeditions,3,2021-04-21,localisation,playtime,0,0.0,0.0
+Expeditions,3,2021-04-21,price_value,none,1,0.0031,0.0312
+Expeditions,3,2021-04-21,price_value,votes,1,0.0022,0.0226
+Expeditions,3,2021-04-21,price_value,playtime,1,0.0015,0.0153
+Expeditions,3,2021-04-21,trust_hype,none,0,0.0,0.0
+Expeditions,3,2021-04-21,trust_hype,votes,0,0.0,0.0
+Expeditions,3,2021-04-21,trust_hype,playtime,0,0.0,0.0
+Expeditions,4,2021-04-28,performance,none,2,0.0062,0.0667
+Expeditions,4,2021-04-28,performance,votes,2,0.0061,0.0571
+Expeditions,4,2021-04-28,performance,playtime,2,0.0074,0.0899
+Expeditions,4,2021-04-28,crashes,none,4,0.0124,0.1333
+Expeditions,4,2021-04-28,crashes,votes,4,0.0123,0.1143
+Expeditions,4,2021-04-28,crashes,playtime,4,0.0104,0.1257
+Expeditions,4,2021-04-28,save_progress,none,1,0.0031,0.0333
+Expeditions,4,2021-04-28,save_progress,votes,1,0.0023,0.0212
+Expeditions,4,2021-04-28,save_progress,playtime,1,0.0029,0.0355
+Expeditions,4,2021-04-28,bugs,none,8,0.0248,0.2667
+Expeditions,4,2021-04-28,bugs,votes,8,0.0347,0.3222
+Expeditions,4,2021-04-28,bugs,playtime,8,0.0272,0.3303
+Expeditions,4,2021-04-28,multiplayer,none,2,0.0062,0.0667
+Expeditions,4,2021-04-28,multiplayer,votes,2,0.0046,0.0424
+Expeditions,4,2021-04-28,multiplayer,playtime,2,0.0044,0.0528
+Expeditions,4,2021-04-28,controls_ui,none,2,0.0062,0.0667
+Expeditions,4,2021-04-28,controls_ui,votes,2,0.0061,0.0571
+Expeditions,4,2021-04-28,controls_ui,playtime,2,0.0069,0.084
+Expeditions,4,2021-04-28,vr,none,1,0.0031,0.0333
+Expeditions,4,2021-04-28,vr,votes,1,0.0039,0.0359
+Expeditions,4,2021-04-28,vr,playtime,1,0.004,0.0486
+Expeditions,4,2021-04-28,grind,none,5,0.0155,0.1667
+Expeditions,4,2021-04-28,grind,votes,5,0.0221,0.2058
+Expeditions,4,2021-04-28,grind,playtime,5,0.0169,0.2051
+Expeditions,4,2021-04-28,content_depth,none,6,0.0186,0.2
+Expeditions,4,2021-04-28,content_depth,votes,6,0.0221,0.2056
+Expeditions,4,2021-04-28,content_depth,playtime,6,0.0179,0.2167
+Expeditions,4,2021-04-28,combat,none,2,0.0062,0.0667
+Expeditions,4,2021-04-28,combat,votes,2,0.0123,0.1146
+Expeditions,4,2021-04-28,combat,playtime,2,0.0073,0.0885
+Expeditions,4,2021-04-28,survival_onboarding,none,4,0.0124,0.1333
+Expeditions,4,2021-04-28,survival_onboarding,votes,4,0.0091,0.0849
+Expeditions,4,2021-04-28,survival_onboarding,playtime,4,0.0068,0.083
+Expeditions,4,2021-04-28,localisation,none,0,0.0,0.0
+Expeditions,4,2021-04-28,localisation,votes,0,0.0,0.0
+Expeditions,4,2021-04-28,localisation,playtime,0,0.0,0.0
+Expeditions,4,2021-04-28,price_value,none,2,0.0062,0.0667
+Expeditions,4,2021-04-28,price_value,votes,2,0.0046,0.0424
+Expeditions,4,2021-04-28,price_value,playtime,2,0.0063,0.0768
+Expeditions,4,2021-04-28,trust_hype,none,1,0.0031,0.0333
+Expeditions,4,2021-04-28,trust_hype,votes,1,0.0039,0.0359
+Expeditions,4,2021-04-28,trust_hype,playtime,1,0.0037,0.0444
+Expeditions,5,2021-05-05,performance,none,2,0.0064,0.0714
+Expeditions,5,2021-05-05,performance,votes,2,0.0089,0.114
+Expeditions,5,2021-05-05,performance,playtime,2,0.0058,0.0794
+Expeditions,5,2021-05-05,crashes,none,0,0.0,0.0
+Expeditions,5,2021-05-05,crashes,votes,0,0.0,0.0
+Expeditions,5,2021-05-05,crashes,playtime,0,0.0,0.0
+Expeditions,5,2021-05-05,save_progress,none,0,0.0,0.0
+Expeditions,5,2021-05-05,save_progress,votes,0,0.0,0.0
+Expeditions,5,2021-05-05,save_progress,playtime,0,0.0,0.0
+Expeditions,5,2021-05-05,bugs,none,2,0.0064,0.0714
+Expeditions,5,2021-05-05,bugs,votes,2,0.0047,0.0601
+Expeditions,5,2021-05-05,bugs,playtime,2,0.0083,0.114
+Expeditions,5,2021-05-05,multiplayer,none,2,0.0064,0.0714
+Expeditions,5,2021-05-05,multiplayer,votes,2,0.008,0.1018
+Expeditions,5,2021-05-05,multiplayer,playtime,2,0.0076,0.105
+Expeditions,5,2021-05-05,controls_ui,none,2,0.0064,0.0714
+Expeditions,5,2021-05-05,controls_ui,votes,2,0.0063,0.081
+Expeditions,5,2021-05-05,controls_ui,playtime,2,0.0079,0.1079
+Expeditions,5,2021-05-05,vr,none,0,0.0,0.0
+Expeditions,5,2021-05-05,vr,votes,0,0.0,0.0
+Expeditions,5,2021-05-05,vr,playtime,0,0.0,0.0
+Expeditions,5,2021-05-05,grind,none,3,0.0096,0.1071
+Expeditions,5,2021-05-05,grind,votes,3,0.0087,0.111
+Expeditions,5,2021-05-05,grind,playtime,3,0.0106,0.1451
+Expeditions,5,2021-05-05,content_depth,none,4,0.0129,0.1429
+Expeditions,5,2021-05-05,content_depth,votes,4,0.011,0.1411
+Expeditions,5,2021-05-05,content_depth,playtime,4,0.0112,0.1543
+Expeditions,5,2021-05-05,combat,none,0,0.0,0.0
+Expeditions,5,2021-05-05,combat,votes,0,0.0,0.0
+Expeditions,5,2021-05-05,combat,playtime,0,0.0,0.0
+Expeditions,5,2021-05-05,survival_onboarding,none,2,0.0064,0.0714
+Expeditions,5,2021-05-05,survival_onboarding,votes,2,0.0047,0.0601
+Expeditions,5,2021-05-05,survival_onboarding,playtime,2,0.0035,0.048
+Expeditions,5,2021-05-05,localisation,none,1,0.0032,0.0357
+Expeditions,5,2021-05-05,localisation,votes,1,0.0023,0.0301
+Expeditions,5,2021-05-05,localisation,playtime,1,0.0034,0.0469
+Expeditions,5,2021-05-05,price_value,none,0,0.0,0.0
+Expeditions,5,2021-05-05,price_value,votes,0,0.0,0.0
+Expeditions,5,2021-05-05,price_value,playtime,0,0.0,0.0
+Expeditions,5,2021-05-05,trust_hype,none,1,0.0032,0.0357
+Expeditions,5,2021-05-05,trust_hype,votes,1,0.0023,0.0301
+Expeditions,5,2021-05-05,trust_hype,playtime,1,0.0021,0.0286
+Expeditions,6,2021-05-12,performance,none,3,0.0091,0.1071
+Expeditions,6,2021-05-12,performance,votes,3,0.008,0.0984
+Expeditions,6,2021-05-12,performance,playtime,3,0.0084,0.109
+Expeditions,6,2021-05-12,crashes,none,2,0.0061,0.0714
+Expeditions,6,2021-05-12,crashes,votes,2,0.0073,0.0902
+Expeditions,6,2021-05-12,crashes,playtime,2,0.0072,0.094
+Expeditions,6,2021-05-12,save_progress,none,1,0.003,0.0357
+Expeditions,6,2021-05-12,save_progress,votes,1,0.0022,0.0266
+Expeditions,6,2021-05-12,save_progress,playtime,1,0.0053,0.0682
+Expeditions,6,2021-05-12,bugs,none,7,0.0213,0.25
+Expeditions,6,2021-05-12,bugs,votes,7,0.022,0.2712
+Expeditions,6,2021-05-12,bugs,playtime,7,0.0244,0.3161
+Expeditions,6,2021-05-12,multiplayer,none,2,0.0061,0.0714
+Expeditions,6,2021-05-12,multiplayer,votes,2,0.0073,0.0902
+Expeditions,6,2021-05-12,multiplayer,playtime,2,0.0063,0.0818
+Expeditions,6,2021-05-12,controls_ui,none,4,0.0122,0.1429
+Expeditions,6,2021-05-12,controls_ui,votes,4,0.0155,0.1912
+Expeditions,6,2021-05-12,controls_ui,playtime,4,0.0082,0.1068
+Expeditions,6,2021-05-12,vr,none,2,0.0061,0.0714
+Expeditions,6,2021-05-12,vr,votes,2,0.0058,0.0718
+Expeditions,6,2021-05-12,vr,playtime,2,0.0039,0.0508
+Expeditions,6,2021-05-12,grind,none,2,0.0061,0.0714
+Expeditions,6,2021-05-12,grind,votes,2,0.0082,0.101
+Expeditions,6,2021-05-12,grind,playtime,2,0.0079,0.1026
+Expeditions,6,2021-05-12,content_depth,none,13,0.0395,0.4643
+Expeditions,6,2021-05-12,content_depth,votes,13,0.0388,0.4788
+Expeditions,6,2021-05-12,content_depth,playtime,13,0.039,0.5066
+Expeditions,6,2021-05-12,combat,none,0,0.0,0.0
+Expeditions,6,2021-05-12,combat,votes,0,0.0,0.0
+Expeditions,6,2021-05-12,combat,playtime,0,0.0,0.0
+Expeditions,6,2021-05-12,survival_onboarding,none,2,0.0061,0.0714
+Expeditions,6,2021-05-12,survival_onboarding,votes,2,0.0058,0.0718
+Expeditions,6,2021-05-12,survival_onboarding,playtime,2,0.0034,0.044
+Expeditions,6,2021-05-12,localisation,none,0,0.0,0.0
+Expeditions,6,2021-05-12,localisation,votes,0,0.0,0.0
+Expeditions,6,2021-05-12,localisation,playtime,0,0.0,0.0
+Expeditions,6,2021-05-12,price_value,none,0,0.0,0.0
+Expeditions,6,2021-05-12,price_value,votes,0,0.0,0.0
+Expeditions,6,2021-05-12,price_value,playtime,0,0.0,0.0
+Expeditions,6,2021-05-12,trust_hype,none,3,0.0091,0.1071
+Expeditions,6,2021-05-12,trust_hype,votes,3,0.008,0.0984
+Expeditions,6,2021-05-12,trust_hype,playtime,3,0.0091,0.1184
+Expeditions,7,2021-05-19,performance,none,3,0.007,0.1
+Expeditions,7,2021-05-19,performance,votes,3,0.0077,0.1098
+Expeditions,7,2021-05-19,performance,playtime,3,0.0055,0.0863
+Expeditions,7,2021-05-19,crashes,none,5,0.0116,0.1667
+Expeditions,7,2021-05-19,crashes,votes,5,0.0124,0.1773
+Expeditions,7,2021-05-19,crashes,playtime,5,0.013,0.2059
+Expeditions,7,2021-05-19,save_progress,none,0,0.0,0.0
+Expeditions,7,2021-05-19,save_progress,votes,0,0.0,0.0
+Expeditions,7,2021-05-19,save_progress,playtime,0,0.0,0.0
+Expeditions,7,2021-05-19,bugs,none,7,0.0163,0.2333
+Expeditions,7,2021-05-19,bugs,votes,7,0.0159,0.2273
+Expeditions,7,2021-05-19,bugs,playtime,7,0.02,0.3162
+Expeditions,7,2021-05-19,multiplayer,none,2,0.0047,0.0667
+Expeditions,7,2021-05-19,multiplayer,votes,2,0.0047,0.0674
+Expeditions,7,2021-05-19,multiplayer,playtime,2,0.0033,0.0524
+Expeditions,7,2021-05-19,controls_ui,none,3,0.007,0.1
+Expeditions,7,2021-05-19,controls_ui,votes,3,0.0084,0.12
+Expeditions,7,2021-05-19,controls_ui,playtime,3,0.0087,0.1378
+Expeditions,7,2021-05-19,vr,none,2,0.0047,0.0667
+Expeditions,7,2021-05-19,vr,votes,2,0.0035,0.0501
+Expeditions,7,2021-05-19,vr,playtime,2,0.0034,0.0537
+Expeditions,7,2021-05-19,grind,none,3,0.007,0.1
+Expeditions,7,2021-05-19,grind,votes,3,0.0072,0.1026
+Expeditions,7,2021-05-19,grind,playtime,3,0.0093,0.147
+Expeditions,7,2021-05-19,content_depth,none,6,0.014,0.2
+Expeditions,7,2021-05-19,content_depth,votes,6,0.0168,0.24
+Expeditions,7,2021-05-19,content_depth,playtime,6,0.0132,0.2089
+Expeditions,7,2021-05-19,combat,none,0,0.0,0.0
+Expeditions,7,2021-05-19,combat,votes,0,0.0,0.0
+Expeditions,7,2021-05-19,combat,playtime,0,0.0,0.0
+Expeditions,7,2021-05-19,survival_onboarding,none,3,0.007,0.1
+Expeditions,7,2021-05-19,survival_onboarding,votes,3,0.0091,0.1301
+Expeditions,7,2021-05-19,survival_onboarding,playtime,3,0.008,0.1264
+Expeditions,7,2021-05-19,localisation,none,0,0.0,0.0
+Expeditions,7,2021-05-19,localisation,votes,0,0.0,0.0
+Expeditions,7,2021-05-19,localisation,playtime,0,0.0,0.0
+Expeditions,7,2021-05-19,price_value,none,3,0.007,0.1
+Expeditions,7,2021-05-19,price_value,votes,3,0.0072,0.1026
+Expeditions,7,2021-05-19,price_value,playtime,3,0.0086,0.1367
+Expeditions,7,2021-05-19,trust_hype,none,2,0.0047,0.0667
+Expeditions,7,2021-05-19,trust_hype,votes,2,0.0054,0.0776
+Expeditions,7,2021-05-19,trust_hype,playtime,2,0.0046,0.0736
