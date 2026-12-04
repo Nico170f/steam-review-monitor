@@ -22,7 +22,8 @@ Writes outputs/<game>_embed_labels.csv.gz   one row per review: id, language, th
                                             and topic_<name> (combined) per topic
        outputs/<game>_embed_eval.json       keyword, embedding and combined scores against the hand labels
        cache/<game>_embeddings.npy          the embeddings (not in git; rebuilt when missing)
-First run downloads the model (about 470 MB) to ~/.cache/huggingface.
+Needs the packages in requirements-embed.txt (PyTorch and sentence-transformers), which the other
+scripts do not. First run downloads the model (about 470 MB) to ~/.cache/huggingface.
 """
 import argparse
 import json
