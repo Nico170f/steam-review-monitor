@@ -25,9 +25,9 @@ negative_with_topic is the unweighted count behind each share, so the alert rule
 
 Weightings (team decision 29 Nov: test playtime weighting against none and vote weighting):
   none      every review counts once
-  votes     1 + ln(1 + helpful votes): reviews other players found helpful count more, but the log
-            stops one viral review from taking over (the top 1% of Helldivers 2 reviews hold 40.6% of
-            all helpful votes)
+  votes     the vote_weight column from label_reviews.py, 1 + ln(1 + helpful votes): reviews other
+            players found helpful count more, but the log stops one viral review from taking over
+            (the top 1% of Helldivers 2 reviews hold 40.6% of all helpful votes)
   playtime  1 + ln(1 + hours played when the review was written): experienced players count more
 Caveat for the backtest: helpful votes are counted on the day we pulled the data, not in the week the
 review was written, so vote weighting can see votes from the future (a No Man's Sky review from 2018
@@ -45,7 +45,7 @@ import topics_hd2
 OUT = Path("outputs")
 WEIGHTS = {
     "none": lambda d: pd.Series(1.0, index=d.index),
-    "votes": lambda d: 1 + (1 + d["votes_up"].clip(lower=0)).map(math.log),
+    "votes": lambda d: d["vote_weight"],  # set in label_reviews.py: 1 + ln(1 + helpful votes)
     "playtime": lambda d: 1 + (1 + d["playtime_h"].clip(lower=0)).map(math.log),
 }
 
