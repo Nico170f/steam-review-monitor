@@ -106,7 +106,8 @@ def load_game_data(key):
         topics_md = ROOT / "TOPICS.md"
         title = "No Man's Sky"
         appid = 275850
-        subtitle = "Primary Case · 5 Update Windows (NEXT 24 Jul 2018 Focus)"
+        subtitle = "Comparison game · 5 update windows"
+        alerts = []
     else:
         cb = hd2_cb
         windows = [{
@@ -145,7 +146,26 @@ def load_game_data(key):
         topics_md = ROOT / "TOPICS_HD2.md"
         title = "Helldivers 2"
         appid = 553850
-        subtitle = "Backtest Case · 120-Day Window (7.0.0–7.2.3 & Easy Anti-Cheat)"
+        subtitle = "Main case · 120-day window (7.0.0–7.2.3, Easy Anti-Cheat)"
+        alerts_raw = read_csv_records(OUT / "hd2_alerts.csv")
+        alerts = [
+            {
+                "window": r.get("window", ""),
+                "week": int(r["week"]) if r.get("week") not in (None, "") else None,
+                "week_start": r.get("week_start", ""),
+                "weighting": r.get("weighting", "none"),
+                "rank": int(r["rank"]) if r.get("rank") not in (None, "") else 99,
+                "topic": r.get("topic", ""),
+                "score": float(r["score"]) if r.get("score") not in (None, "") else None,
+                "stands_out": str(r.get("stands_out", "")).lower() == "true",
+                "negative_with_topic": int(r["negative_with_topic"]) if r.get("negative_with_topic") not in (None, "") else 0,
+                "complaint_share": float(r["complaint_share"]) if r.get("complaint_share") not in (None, "") else None,
+                "history_share": float(r["history_share"]) if r.get("history_share") not in (None, "") else None,
+                "ratio": float(r["ratio"]) if r.get("ratio") not in (None, "") else None,
+                "rise": float(r["rise"]) if r.get("rise") not in (None, "") else None,
+            }
+            for r in alerts_raw
+        ]
 
     # Normalize types and precompute week_start (Monday UTC) and after flag per window
     df["voted_up"] = df["voted_up"].astype(bool)
@@ -156,7 +176,7 @@ def load_game_data(key):
     df["playtime_h"] = pd.to_numeric(df["playtime_h"], errors="coerce").fillna(0.0)
     df["recommendationid"] = df["recommendationid"].astype(str)
     created_dt = pd.to_datetime(df["created"], utc=True)
-    df["week_start"] = (created_dt - pd.to_timedelta(created_dt.dt.weekday, unit="D")).dt.strftime("%Y-%m-%d")
+    df["week_start"] = (created_dt - pd.to_timedelta(created_dt.dt.day_of_week, unit="D")).dt.strftime("%Y-%m-%d")
 
     win_dates = {w["id"]: w["date"] for w in windows}
     df["is_after"] = df["created"] >= df["window"].map(win_dates)
@@ -195,6 +215,7 @@ def load_game_data(key):
         "eval_summary": eval_summary,
         "eval_topics": eval_topics,
         "profile": profile,
+        "alerts": alerts,
     }
 
 
@@ -475,8 +496,14 @@ def query_reviews(g, params):
     topic = params.get("topic") or None
     q = (params.get("q") or "").strip().lower()
     sort = params.get("sort", "helpful")
-    limit = min(50, max(1, int(params.get("limit", 20))))
-    offset = max(0, int(params.get("offset", 0)))
+    try:
+        limit = min(50, max(1, int(params.get("limit", 20))))
+    except (ValueError, TypeError):
+        limit = 20
+    try:
+        offset = max(0, int(params.get("offset", 0)))
+    except (ValueError, TypeError):
+        offset = 0
 
     sub = apply_filters(
         g["df"], win_id, period=period, verdict=verdict, lang=lang,
@@ -583,10 +610,11 @@ def make_handler(games):
                         "eval_summary": g["eval_summary"],
                         "eval_topics": g["eval_topics"],
                         "profile": g["profile"],
+                        "alerts": g["alerts"],
                     }
                 return self.send_bytes(200, json.dumps(meta, ensure_ascii=False))
 
-            gkey = qs.get("game", "nms")
+            gkey = qs.get("game", "hd2")
             if gkey not in games:
                 return self.send_bytes(400, '{"error": "unknown game"}')
             g = games[gkey]
