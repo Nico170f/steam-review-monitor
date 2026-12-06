@@ -446,7 +446,7 @@ tbody tr.hoverable:hover { background: var(--bg); }
               <button data-sort="delta">Biggest Surge</button>
               <button data-sort="helpful">Most Helpful</button>
             </div>
-            <button class="btn" id="toggleAllTopics">Show all 14</button>
+            <button class="btn" id="toggleAllTopics">Show all</button>
           </div>
         </div>
         <div class="topic-list" id="topicSpotlight"></div>
@@ -680,6 +680,7 @@ const state = {
   team: "",
   topic: "",
   week: "",
+  alertWeek: "",
   q: "",
   sort: "helpful",
   offset: 0,
@@ -729,6 +730,7 @@ function applyGameDefaults(gameKey) {
   state.team = "";
   state.topic = "";
   state.week = "";
+  state.alertWeek = "";
   state.offset = 0;
   state.selectedTrendTopics = null;
 
@@ -804,7 +806,6 @@ function bindControls() {
 
   $("toggleAllTopics").onclick = () => {
     state.showAllTopics = !state.showAllTopics;
-    $("toggleAllTopics").textContent = state.showAllTopics ? "Show top 6" : "Show all 14";
     if (state.summary) renderTopicViews(state.summary);
   };
 
@@ -817,7 +818,7 @@ function bindControls() {
   });
 
   $("weekSelect").onchange = e => {
-    state.week = e.target.value;
+    state.alertWeek = e.target.value;
     if (state.summary) renderWeeklyAlerts(state.summary);
   };
 
@@ -1044,6 +1045,7 @@ function renderTriage(s) {
 
 function renderTopicViews(s) {
   const ordered = sortedTopics(s);
+  $("toggleAllTopics").textContent = state.showAllTopics ? "Show top 6" : `Show all ${ordered.length}`;
   const visible = state.showAllTopics ? ordered : ordered.slice(0, 6);
   const maxShare = Math.max(0.05, ...ordered.map(t => t.share));
 
@@ -1121,27 +1123,34 @@ function renderDumbbellChart(items) {
   });
 }
 
-function suggestAction(topicName, ratio, rise) {
+function suggestAction(topicName, ratio, rise, isAlert = true) {
+  if (!isAlert) {
+    return {
+      action: "Keep watching",
+      cls: "ok",
+      reason: "No backtested alert triggered this week — keep watching",
+    };
+  }
   const r = Number(ratio) || 0;
   const d = Number(rise) || 0;
-  if (topicName === "anti_cheat" || topicName === "cheaters" || topicName === "crashes" || r >= 8 || d >= 0.12) {
+  if (r >= 8 || d >= 0.12) {
     return {
       action: "Escalate to developers",
       cls: "neg",
-      reason: "Severe technical/anti-cheat spike or high historical ratio",
+      reason: "Triggered alert with strong historical ratio or weekly rise",
     };
   }
-  if (topicName === "mods" || topicName === "monetisation" || topicName === "account_platform" || d >= 0.03) {
+  if (r >= 2.5 || d >= 0.03) {
     return {
       action: "Answer in public",
       cls: "warn",
-      reason: "High player confusion / policy friction — publish clear community FAQ",
+      reason: "Triggered alert with moderate rise — clarify in public channels",
     };
   }
   return {
     action: "Keep watching",
     cls: "ok",
-    reason: "Moderate signal — monitor next weekly batch before escalating",
+    reason: "Triggered alert at mild threshold — keep watching",
   };
 }
 
@@ -1161,15 +1170,15 @@ function populateWeekSelect(s) {
     return;
   }
 
-  const defaultWk = state.week && weeks.includes(state.week)
-    ? state.week
+  const defaultWk = state.alertWeek && weeks.includes(state.alertWeek)
+    ? state.alertWeek
     : (weeks.includes("2026-10-20") ? "2026-10-20" : weeks[weeks.length - 1]);
-  state.week = defaultWk;
+  state.alertWeek = defaultWk;
 
   $("weekSelect").innerHTML = weeks.map(wk => {
     const count = activeAlerts.filter(a => a.week_start === wk).length;
     const badge = count ? ` · ${count} alert${count > 1 ? "s" : ""}` : "";
-    return `<option value="${esc(wk)}" ${wk === state.week ? "selected" : ""}>Week of ${esc(wk)}${badge}</option>`;
+    return `<option value="${esc(wk)}" ${wk === state.alertWeek ? "selected" : ""}>Week of ${esc(wk)}${badge}</option>`;
   }).join("");
 }
 
@@ -1177,22 +1186,25 @@ function renderWeeklyAlerts(s) {
   populateWeekSelect(s);
   const g = state.meta[state.game];
   const activeAlerts = activeAlertsForWeighting(g);
-  const wk = state.week;
+  const wk = state.alertWeek;
 
   $("alertWeightingSelect").style.display = state.game === "hd2" ? "inline-block" : "none";
+  $("weeklyActionSub").textContent = "Alert rule weeks run Tuesday to Monday (mapped to Monday bar start) · Click an alert to inspect most helpful reviews";
 
   const alertWeekList = [...new Set(activeAlerts.map(a => a.week_start))].sort();
   const quickJumpHtml = alertWeekList.length ? `
     <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:12px;">
-      <span class="sub" style="margin:0;">Alert weeks:</span>
+      <span class="sub" style="margin:0;">Alert weeks (Tue–Mon rule mapped to Mon):</span>
       ${alertWeekList.map(awk => {
+        const sampleAlert = activeAlerts.find(a => a.week_start === awk);
+        const ruleStart = sampleAlert && sampleAlert.alert_week_start ? sampleAlert.alert_week_start : awk;
         const topics = activeAlerts
           .filter(a => a.week_start === awk)
           .sort((a, b) => a.rank - b.rank)
           .map(a => a.topic)
           .join(", ");
         const isCur = awk === wk;
-        return `<span class="pill ${isCur ? "neg" : "clickable"}" data-jump-week="${esc(awk)}">${esc(awk)} (${esc(topics)})</span>`;
+        return `<span class="pill ${isCur ? "neg" : "clickable"}" data-jump-week="${esc(awk)}">${esc(awk)} (rule ${esc(ruleStart)}: ${esc(topics)})</span>`;
       }).join("")}
     </div>` : "";
 
@@ -1204,13 +1216,14 @@ function renderWeeklyAlerts(s) {
     const top = wkAlerts[0];
     const topInfo = g.topic_info ? g.topic_info[top.topic] : null;
     const topLabel = topInfo ? topInfo.label : top.topic;
-    const topAct = suggestAction(top.topic, top.ratio, top.rise);
+    const topAct = suggestAction(top.topic, top.ratio, top.rise, true);
+    const ruleStart = top.alert_week_start || wk;
 
     $("weeklyAlertsBody").innerHTML = `
       ${quickJumpHtml}
       <div style="margin-bottom:12px;padding:11px 14px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
         <div>
-          <b>This week (${esc(wk)}):</b> prioritize <b>${esc(topLabel)}</b> (<code>${esc(top.topic)}</code>)
+          <b>This week (${esc(wk)} · alert rule ${esc(ruleStart)}):</b> prioritize <b>${esc(topLabel)}</b> (<code>${esc(top.topic)}</code>)
           <div class="sub">${esc(topAct.reason)}</div>
         </div>
         <span class="pill ${topAct.cls}">${esc(topAct.action)}</span>
@@ -1231,7 +1244,7 @@ function renderWeeklyAlerts(s) {
             ${wkAlerts.map(a => {
               const info = g.topic_info ? g.topic_info[a.topic] : null;
               const label = info ? info.label : a.topic;
-              const act = suggestAction(a.topic, a.ratio, a.rise);
+              const act = suggestAction(a.topic, a.ratio, a.rise, true);
               return `<tr class="hoverable" data-alert-topic="${esc(a.topic)}" data-alert-week="${esc(a.week_start)}">
                 <td><b>#${a.rank}</b></td>
                 <td><b>${esc(label)}</b> <span class="sub"><code>${esc(a.topic)}</code></span></td>
@@ -1259,7 +1272,7 @@ function renderWeeklyAlerts(s) {
       <div class="sub" style="margin-bottom:8px;">No backtested alert triggered for week <b>${esc(wk || "—")}</b> (weighting: <code>${esc(state.alertWeighting)}</code>). Top active topics this week:</div>
       <div style="display:flex;flex-direction:column;gap:8px;">
         ${rankedTopics.map(t => {
-          const act = suggestAction(t.name, 0, t.delta_pp / 100);
+          const act = suggestAction(t.name, 0, 0, false);
           return `<div class="topic-row" data-wk-topic="${esc(t.name)}">
             <div class="topic-row-head">
               <div class="topic-title">
@@ -1272,7 +1285,7 @@ function renderWeeklyAlerts(s) {
               </div>
             </div>
             <div class="topic-sub">
-              <span>Overall shift: ${t.delta_pp >= 0 ? "+" : ""}${t.delta_pp.toFixed(1)} pp · Click to view most helpful reviews</span>
+              <span>No alert triggered · Click to view most helpful reviews</span>
             </div>
           </div>`;
         }).join("")}
@@ -1281,8 +1294,8 @@ function renderWeeklyAlerts(s) {
 
   document.querySelectorAll("#weeklyAlertsBody [data-jump-week]").forEach(el => {
     el.onclick = () => {
-      state.week = el.dataset.jumpWeek;
-      $("weekSelect").value = state.week;
+      state.alertWeek = el.dataset.jumpWeek;
+      $("weekSelect").value = state.alertWeek;
       renderWeeklyAlerts(s);
     };
   });

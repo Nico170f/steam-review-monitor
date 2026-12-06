@@ -148,11 +148,19 @@ def load_game_data(key):
         appid = 553850
         subtitle = "Main case · 120-day window (7.0.0–7.2.3, Easy Anti-Cheat)"
         alerts_raw = read_csv_records(OUT / "hd2_alerts.csv")
-        alerts = [
-            {
+        alerts = []
+        for r in alerts_raw:
+            raw_ws = (r.get("week_start") or "").strip()
+            mapped_ws = raw_ws
+            if raw_ws:
+                ws_dt = pd.to_datetime(raw_ws, utc=True, errors="coerce")
+                if pd.notna(ws_dt):
+                    mapped_ws = (ws_dt - pd.to_timedelta(int(ws_dt.day_of_week), unit="D")).strftime("%Y-%m-%d")
+            alerts.append({
                 "window": r.get("window", ""),
                 "week": int(r["week"]) if r.get("week") not in (None, "") else None,
-                "week_start": r.get("week_start", ""),
+                "alert_week_start": raw_ws,
+                "week_start": mapped_ws,
                 "weighting": r.get("weighting", "none"),
                 "rank": int(r["rank"]) if r.get("rank") not in (None, "") else 99,
                 "topic": r.get("topic", ""),
@@ -163,9 +171,7 @@ def load_game_data(key):
                 "history_share": float(r["history_share"]) if r.get("history_share") not in (None, "") else None,
                 "ratio": float(r["ratio"]) if r.get("ratio") not in (None, "") else None,
                 "rise": float(r["rise"]) if r.get("rise") not in (None, "") else None,
-            }
-            for r in alerts_raw
-        ]
+            })
 
     # Normalize types and precompute week_start (Monday UTC) and after flag per window
     df["voted_up"] = df["voted_up"].astype(bool)
