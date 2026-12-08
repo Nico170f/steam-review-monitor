@@ -135,4 +135,21 @@ It builds the weekly topic shares (unweighted, vote-weighted, and votes plus rev
 
 It writes the cause of each hit, miss and quiet-week alert to `outputs/hd2_error_cases.csv`, and the hypothesis checks, a post-hoc rule sensitivity check and the effect of review dating to `outputs/hd2_error_analysis.json`. `BACKTEST_HD2.md` is the write-up.
 
+### Dashboard
+
+```bash
+python3 dashboard.py                    # http://127.0.0.1:8766 (use .venv/bin/python outside the venv)
+python3 dashboard.py --port 8800 --open
+```
+
+The community manager opens it once a week to decide which complaint topics go to the developers, which get a public answer and which to keep watching. You pick a game (for No Man's Sky also one of the five update windows), a weighting and a week. The page opens on week 0, the week of the key update. For that week it shows:
+
+- the weekly negative share and the complaint share of up to three topics, with the update dates from `data/helldivers2_updates.csv` and `data/nms_updates.csv` drawn as lines
+- the week's alerts from `alert_rule.py` in rank order, each with its most helpful negative reviews from that week. Topics that only follow the overall mood are folded away under the ones that stand out
+- every topic's complaint share that week and the week before, with its keyword precision from the hand labels
+
+The dashboard does not compute its own numbers. It reads `outputs/<game>_weekly_baseline.csv`, `_weekly_topics.csv`, `_alerts.csv`, `_topic_labels.csv.gz`, `_label_eval.json` and `_label_eval_topics.csv`, so run those scripts first. At start-up it runs `alert_rule.flags()` on the weekly series and prints a warning if `_alerts.csv` no longer matches. Weeks are the 7-day bins from `weekly_topics.py`, and partial weeks at the edge of a window are left out, as in the alert rule. The example reviews for a topic are the negative, labelled reviews with that topic in the week's bin, so their count equals `negative_with_topic`.
+
+It needs only the standard library and pandas, and it works offline: no CDN and no calls to Steam. It shows the saved reviews and does not pull new ones. Review IDs and Steam IDs never reach the page. The JSON endpoints are `/api/meta`, `/api/series?game=hd2&window=120 days&weighting=none` and `/api/reviews?game=hd2&window=120 days&week=0&topic=anti_cheat`.
+
 Tested with Python 3.14.7, pandas 3.0.6 and matplotlib 3.11.2 on macOS.
