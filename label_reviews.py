@@ -5,7 +5,8 @@
 
 Reads  No Man's Sky: data/nms_updates.csv, data/raw/nms_reviews_<update>.jsonl.gz
        Helldivers 2: data/helldivers2_updates.csv, data/raw/helldivers2_reviews_120d.jsonl.gz
-Writes outputs/<game>_topic_labels.csv.gz   one row per review: id, window, date, language, verdict,
+Writes outputs/<game>_topic_labels.csv.gz   one row per review: id, window, date written and date
+                                            last edited (the text we have is from that day), language, verdict,
                                             helpful votes, playtime, then one True/False column per topic
        outputs/<game>_topic_counts.csv      per window: labelled reviews and the share flagged with each
                                             topic, in negative and in positive reviews, counting each
@@ -74,9 +75,10 @@ def main():
     df, windows = load()
     df = codebook.label(df)
     df["created"] = pd.to_datetime(df["timestamp_created"], unit="s", utc=True).dt.strftime("%Y-%m-%d")
+    df["updated"] = pd.to_datetime(df["timestamp_updated"], unit="s", utc=True).dt.strftime("%Y-%m-%d")
     df["playtime_h"] = (df["author"].map(lambda a: (a or {}).get("playtime_at_review") or 0) / 60).round(1)
     df["vote_weight"] = vote_weight(df["votes_up"]).round(3)
-    cols = ["recommendationid", "window", "created", "language", "voted_up", "votes_up", "vote_weight",
+    cols = ["recommendationid", "window", "created", "updated", "language", "voted_up", "votes_up", "vote_weight",
             "weighted_vote_score", "playtime_h", "labelled", *topic_cols, "update_mention", "n_topics"]
     OUT.mkdir(exist_ok=True)
     df[cols].to_csv(OUT / f"{key}_topic_labels.csv.gz", index=False)
