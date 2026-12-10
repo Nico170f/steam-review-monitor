@@ -1,0 +1,25 @@
+{
+ "versions": 9,
+ "strict_hits": 3,
+ "lenient_hits": 4,
+ "headline_in_top3": 3,
+ "versions_with_alert": 4,
+ "versions_with_fix_confirmed": 2,
+ "expected_strict_by_chance": 1.14,
+ "expected_lenient_by_chance": 2.43,
+ "rising_episodes": 20,
+ "rising_without_trigger": 0,
+ "rising_away_from_updates": 1,
+ "rising_away_and_without_trigger": 0,
+ "strict_hit_versions": [
+  "7.2.0",
+  "7.2.1",
+  "7.2.3"
+ ],
+ "lenient_hit_versions": [
+  "7.0.0",
+  "7.2.0",
+  "7.2.1",
+  "7.2.3"
+ ]
+}

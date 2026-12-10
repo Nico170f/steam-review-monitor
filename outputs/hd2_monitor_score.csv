@@ -1,0 +1,10 @@
+version,kind,date,top_alert,top_z,rising_top3,headline_topics,strict_hit,lenient_hit,headline_in_top3,fix_confirmed,overlaps,chance_strict,chance_lenient
+7.0.0,major,2026-08-12,crashes,5.3,crashes,content; monetisation,False,True,False,,2026-08-18 Helldivers 2: A deep dive into the Illuminate Void; 2026-08-17 Devoid of Liberty: 7.0.1; 2026-08-12 HELLDIVERS 2 Devoid of Liberty Update Out Now,0.14285714285714285,0.5
+7.0.1,patch,2026-08-17,,,,crashes,False,False,False,,2026-08-18 Helldivers 2: A deep dive into the Illuminate Void,0.07142857142857142,0.14285714285714285
+7.0.2,patch,2026-08-25,,,,crashes,False,False,False,crashes,,0.07142857142857142,0.07142857142857142
+7.1.0,major,2026-09-22,,,,balance; enemies_difficulty,False,False,False,,2026-09-25 Launching Devoid of Liberty: A Look Back; 2026-09-24 Devoid of Liberty: 7.1.1,0.14285714285714285,0.5
+7.1.1,patch,2026-09-24,,,,crashes,False,False,False,,2026-09-25 Launching Devoid of Liberty: A Look Back; 2026-09-22 Devoid of Liberty: 7.1.0,0.07142857142857142,0.07142857142857142
+7.2.0,major,2026-10-20,anti_cheat,29.1,anti_cheat; mods; dev_trust,anti_cheat; balance; cheaters; mods; monetisation,True,True,True,,2026-10-22 Devoid of Liberty: 7.2.1; 2026-10-20 Changing anti-cheat in HELLDIVERS 2,0.35714285714285715,0.7142857142857143
+7.2.1,patch,2026-10-22,crashes,8.5,crashes; anti_cheat,crashes,True,True,True,,2026-10-20 Devoid of Liberty: 7.2.0; 2026-10-20 Changing anti-cheat in HELLDIVERS 2,0.07142857142857142,0.07142857142857142
+7.2.2,patch,2026-10-29,,,,balance,False,False,False,,"2026-11-03 Helldivers 2: new poisonous Terminid types, bug caves spawn across the galaxy",0.07142857142857142,0.14285714285714285
+7.2.3,patch,2026-11-11,mods,16.7,mods; dev_trust; bugs,crashes; mods,True,True,True,crashes,2026-11-10 Developer Blog: November 2026,0.14285714285714285,0.21428571428571427
