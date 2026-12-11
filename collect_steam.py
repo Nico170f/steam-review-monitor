@@ -100,7 +100,7 @@ def cmd_news(a):
             break
         enddate = min(n["date"] for n in batch) - 1; time.sleep(PAUSE)
     with open(a.out, "w", newline="") as f:
-        w = csv.writer(f); w.writerow(["date", "title", "is_patchnotes", "url"])
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["date", "title", "is_patchnotes", "url"])
         for n in items:
             w.writerow([day(n["date"]), n["title"], "patchnotes" in (n.get("tags") or []), n["url"]])
     if a.contents:  # full post text, for coding what each update changed

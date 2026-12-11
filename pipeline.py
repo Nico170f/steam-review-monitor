@@ -10,22 +10,22 @@ Custom games (by Steam App ID):
     python3 pipeline.py --add-appid 1091500 --name "Cyberpunk 2077" --days 90
     python3 pipeline.py --game custom_1091500
 
-For built-in games ('hd2', 'nms'), it runs the team's existing scripts:
+The two case-study games ('hd2', 'nms') are frozen: their reviews are the snapshots the report,
+the backtest and monitor.py were run on, so this script never fetches them again. For them it only
+re-runs the team's scripts:
   clean_reviews.py -> label_reviews.py -> weekly_topics.py -> alert_rule.py
 
-For custom games ('custom_<appid>'), it fetches Steam Store metadata (name),
-Steam announcements, and Steam reviews, then runs a self-contained processing
-pipeline using the general topic codebook (`topics.py`) and `alert_rule.flags()`
-to produce identical outputs in `outputs/custom_<appid>_*`.
+For games added by App ID ('custom_<appid>') it fetches the store name, the Steam announcements and
+the reviews, then runs the same steps through the team's own code: the codebook's label() and
+label_reviews.vote_weight() (as label_reviews.py), weekly_topics.series() and alert_rule.flags().
+The codebook is the No Man's Sky one (topics.py). It has not been checked against hand labels for
+any other game. Outputs go to outputs/custom_<appid>_*.
 """
 import argparse
 import datetime as dt
 import gzip
 import json
-import math
 import os
-import re
-import runpy
 import subprocess
 import sys
 import tempfile
@@ -33,13 +33,13 @@ import time
 import urllib.request
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 
 import alert_rule
-import clean_reviews
 import collect_steam
+import label_reviews
 import topics
+import weekly_topics
 
 ROOT = Path(__file__).resolve().parent
 CUSTOM_REGISTRY = ROOT / "data/custom_games.json"
@@ -146,10 +146,13 @@ def register_custom_game(
     if d_end <= d_start:
         raise ValueError("End date must be after start date.")
 
+    u_source = "auto"
     if update_date and update_date.strip():
         u_date = dt.date.fromisoformat(update_date.strip()).isoformat()
+        u_source = "user"
     elif existing.get("update_date"):
         u_date = existing["update_date"]
+        u_source = existing.get("update_source", "auto")
     else:
         # Place Week 0 roughly 2 weeks after start (or at start if window is <= 3 weeks)
         span_days = (d_end - d_start).days
@@ -165,7 +168,8 @@ def register_custom_game(
         "window_start": w_start,
         "window_end": w_end,
         "update_date": u_date,
-        "event": f"tracking window for {resolved_name}",
+        "update_source": u_source,  # "auto": no update was given, week 0 is only a reference date
+        "event": "update" if u_source == "user" else "reference date",
         "news_csv": f"data/{key}_news.csv",
         "news_raw": f"data/raw/{key}_news.jsonl.gz",
         "raw": f"data/raw/{key}_reviews.jsonl.gz",
@@ -284,201 +288,70 @@ def run_step(cmd: list[str], display_cmd: str | None = None, log_cb=None) -> Non
     subprocess.run(cmd, cwd=ROOT, check=True)
 
 
-def run_clean_reviews(py: str, game: str, log_cb=None) -> None:
-    """Run clean_reviews.py while keeping Unix timestamp columns as integers (convert_dates=False)."""
-    shim = (
-        "import pandas as pd, runpy, sys; "
-        "_orig = pd.read_json; "
-        "pd.read_json = lambda *a, **kw: _orig(*a, **{**kw, 'convert_dates': kw.get('convert_dates', False)}); "
-        f"sys.argv = ['clean_reviews.py', '--game', {game!r}]; "
-        "runpy.run_path('clean_reviews.py', run_name='__main__')"
-    )
-    run_step([py, "-c", shim], display_cmd=f"python3 clean_reviews.py --game {game}", log_cb=log_cb)
+def collected_day(spec: dict) -> str | None:
+    """UTC day of the last pull. Reviews from that day are incomplete, so the window stops before it."""
+    meta_path = ROOT / spec["raw"].replace(".jsonl.gz", "_meta.json")
+    if not meta_path.exists():
+        return None
+    stamp = json.loads(meta_path.read_text(encoding="utf-8")).get("collected_at_utc")
+    return stamp[:10] if stamp else None
 
 
-def _compile_topic_patterns(cb) -> dict[str, list[re.Pattern]]:
-    """Extract compiled regexes for each topic from a codebook module (such as topics.py)."""
-    compiled: dict[str, list[re.Pattern]] = {n: [] for n in cb.NAMES}
-    # Check common codebook attributes: PATTERNS, KEYWORDS, RULES, or INFO[n] fields
-    raw_map = None
-    for attr in ("PATTERNS", "KEYWORDS", "REGEXES", "RULES"):
-        if hasattr(cb, attr) and isinstance(getattr(cb, attr), dict):
-            raw_map = getattr(cb, attr)
-            break
-
-    for name in cb.NAMES:
-        items = []
-        if raw_map and name in raw_map:
-            val = raw_map[name]
-            items = list(val.values()) if isinstance(val, dict) else (val if isinstance(val, (list, tuple, set)) else [val])
-        else:
-            info = cb.INFO.get(name, {})
-            for k in ("patterns", "keywords", "regex", "terms"):
-                if k in info:
-                    v = info[k]
-                    items = list(v.values()) if isinstance(v, dict) else (v if isinstance(v, (list, tuple, set)) else [v])
-                    break
-
-        for item in items:
-            if isinstance(item, re.Pattern):
-                compiled[name].append(item)
-            elif isinstance(item, str) and item.strip():
-                try:
-                    compiled[name].append(re.compile(item, re.IGNORECASE))
-                except re.error:
-                    compiled[name].append(re.compile(re.escape(item), re.IGNORECASE))
-    return compiled
+def custom_posts(spec: dict):
+    """Announcements for the weekly table, and the chosen update (none for a reference date)."""
+    p = ROOT / spec["news_csv"]
+    news = pd.read_csv(p) if p.exists() else pd.DataFrame(columns=["date", "title"])
+    news = news.drop_duplicates(["date", "title"])[["date", "title"]].astype(str)
+    if spec.get("update_source") == "user":
+        updates = pd.DataFrame([{"date": spec["update_date"], "title": "update"}])
+    else:
+        updates = pd.DataFrame(columns=["date", "title"])
+    return news, updates
 
 
 def process_custom_game(spec: dict, log_cb=None) -> None:
-    """Clean, topic-label, bin weekly, and run alert rules for a custom game."""
+    """Label, bin and flag a game added by App ID with the same code as the case-study games."""
     key = spec["key"]
     target = ROOT / spec["raw"]
     out_dir = ROOT / "outputs"
     out_dir.mkdir(parents=True, exist_ok=True)
-
     if log_cb:
-        log_cb(f"[{key}] Cleaning and labelling reviews...")
+        log_cb(f"[{key}] Labelling reviews...")
+    if not target.exists():
+        raise RuntimeError(f"No reviews were returned by Steam for App ID {spec['appid']}.")
 
-    rows = []
-    if target.exists():
-        with gzip.open(target, "rt", encoding="utf-8") as f:
-            for line in f:
-                if line.strip():
-                    rows.append(json.loads(line))
-
-    if not rows:
-        raise RuntimeError(f"No reviews were returned by Steam for App ID {spec['appid']} in {spec['window_start']}..{spec['window_end']}.")
-
-    df = pd.DataFrame(rows)
+    df = pd.read_json(target, lines=True, compression="gzip", dtype=False)
     df["recommendationid"] = df["recommendationid"].astype(str)
-    df = df.drop_duplicates(subset=["recommendationid"], keep="last").copy()
+    df = df.drop_duplicates("recommendationid", keep="last").reset_index(drop=True)
 
-    ts_created = pd.to_numeric(df["timestamp_created"], errors="coerce").fillna(0).astype("int64")
-    created_dt = pd.to_datetime(ts_created, unit="s", utc=True)
-    df["created"] = created_dt.dt.strftime("%Y-%m-%d")
-    df["voted_up"] = df["voted_up"].astype(bool)
-    df["language"] = df["language"].fillna("").astype(str)
-    df["votes_up"] = pd.to_numeric(df.get("votes_up", 0), errors="coerce").fillna(0).astype(int)
-    df["weighted_vote_score"] = pd.to_numeric(df.get("weighted_vote_score", 0.0), errors="coerce").fillna(0.0)
-
-    # Extract playtime in hours from author dict if present
-    def extract_playtime_h(author):
-        if isinstance(author, dict):
-            mins = author.get("playtime_at_review") or author.get("playtime_forever") or 0
-            return round(float(mins) / 60.0, 2)
-        return 0.0
-
-    df["playtime_h"] = df["author"].apply(extract_playtime_h) if "author" in df.columns else 0.0
+    # As in label_reviews.py
+    df = topics.label(df)
+    df["created"] = pd.to_datetime(df["timestamp_created"], unit="s", utc=True).dt.strftime("%Y-%m-%d")
+    df["updated"] = pd.to_datetime(df["timestamp_updated"], unit="s", utc=True).dt.strftime("%Y-%m-%d")
+    df["playtime_h"] = (df["author"].map(lambda a: (a or {}).get("playtime_at_review") or 0) / 60).round(1)
+    df["vote_weight"] = label_reviews.vote_weight(df["votes_up"]).round(3)
     df["window"] = spec["window_id"]
 
-    # Filter to window bounds [window_start, window_end)
-    df = df[(df["created"] >= spec["window_start"]) & (df["created"] < spec["window_end"])].copy()
+    start = spec["window_start"]
+    end = min(x for x in (spec["window_end"], collected_day(spec)) if x)
+    df = df[(df["created"] >= start) & (df["created"] < end)].reset_index(drop=True)
     if df.empty:
-        raise RuntimeError(f"No reviews fell inside {spec['window_start']} to {spec['window_end']}.")
+        raise RuntimeError(f"No reviews fell inside {start} to {end}.")
 
-    langs = set(getattr(topics, "LANGS", {"english", "schinese"}))
-    df["labelled"] = df["language"].isin(langs)
-
-    # Clean text for keyword matching
-    raw_texts = df["review"].fillna("").astype(str).tolist()
-    cleaned_texts = [clean_reviews.MARKUP.sub(" ", t) for t in raw_texts]
-
-    patterns = _compile_topic_patterns(topics)
-    is_neg = (~df["voted_up"]).tolist()
-    is_lab = df["labelled"].tolist()
-
-    for name in topics.NAMES:
-        pats = patterns.get(name, [])
-        col = []
-        for txt, neg, lab in zip(cleaned_texts, is_neg, is_lab):
-            if not (neg and lab and pats):
-                col.append(False)
-            else:
-                col.append(any(p.search(txt) is not None for p in pats))
-        df[f"topic_{name}"] = col
-
-    label_cols = [
-        "recommendationid", "window", "created", "language", "voted_up",
-        "labelled", "votes_up", "weighted_vote_score", "playtime_h",
-        *[f"topic_{n}" for n in topics.NAMES],
-    ]
-    df[label_cols].to_csv(out_dir / f"{key}_topic_labels.csv.gz", index=False, compression="gzip")
+    cols = ["recommendationid", "window", "created", "updated", "language", "voted_up", "votes_up", "vote_weight",
+            "weighted_vote_score", "playtime_h", "labelled", *[f"topic_{n}" for n in topics.NAMES],
+            "update_mention", "n_topics"]
+    df[cols].to_csv(out_dir / f"{key}_topic_labels.csv.gz", index=False)
 
     if log_cb:
-        log_cb(f"[{key}] Aggregating weekly series and running alert rules...")
-
-    update_d = dt.date.fromisoformat(spec["update_date"])
-    created_dates = pd.to_datetime(df["created"]).dt.date
-    day_offsets = (created_dates - update_d).apply(lambda td: td.days)
-    df["week"] = (day_offsets // 7).astype(int)
-
-    # Compute distinct days with reviews per week bin so partial edge weeks match weekly_topics.py
-    baseline_rows = []
-    for wk, grp in df.groupby("week", sort=True):
-        wk_start = (update_d + dt.timedelta(days=7 * int(wk))).isoformat()
-        n_rev = int(len(grp))
-        n_neg = int((~grp["voted_up"]).sum())
-        n_lab = int(grp["labelled"].sum())
-        n_lab_neg = int((grp["labelled"] & ~grp["voted_up"]).sum())
-        days_present = int(grp["created"].nunique())
-        baseline_rows.append({
-            "window": spec["window_id"],
-            "week": int(wk),
-            "week_start": wk_start,
-            "days": days_present,
-            "reviews": n_rev,
-            "negative": n_neg,
-            "negative_share": (n_neg / n_rev) if n_rev else np.nan,
-            "labelled": n_lab,
-            "labelled_negative": n_lab_neg,
-        })
-
-    baseline_df = pd.DataFrame(baseline_rows).sort_values("week").reset_index(drop=True)
-    baseline_df.to_csv(out_dir / f"{key}_weekly_baseline.csv", index=False)
-
-    # Build weekly topic shares across all three weightings ('none', 'votes', 'playtime')
-    weekly_rows = []
-    for wk, grp in df.groupby("week", sort=True):
-        wk_start = (update_d + dt.timedelta(days=7 * int(wk))).isoformat()
-        lab_grp = grp[grp["labelled"]]
-        neg_lab_grp = lab_grp[~lab_grp["voted_up"]]
-
-        for weighting in ("none", "votes", "playtime"):
-            if weighting == "none":
-                w_all = np.ones(len(lab_grp), dtype=float)
-                w_neg = np.ones(len(neg_lab_grp), dtype=float)
-            elif weighting == "votes":
-                w_all = 1.0 + lab_grp["votes_up"].to_numpy(dtype=float)
-                w_neg = 1.0 + neg_lab_grp["votes_up"].to_numpy(dtype=float)
-            else:
-                w_all = np.log1p(np.maximum(0.0, lab_grp["playtime_h"].to_numpy(dtype=float))) + 1.0
-                w_neg = np.log1p(np.maximum(0.0, neg_lab_grp["playtime_h"].to_numpy(dtype=float))) + 1.0
-
-            denom_all = float(w_all.sum())
-            denom_neg = float(w_neg.sum())
-
-            for tname in topics.NAMES:
-                col = f"topic_{tname}"
-                mask = neg_lab_grp[col].to_numpy(dtype=bool)
-                n_with = int(mask.sum())
-                num_w = float(w_neg[mask].sum()) if len(mask) else 0.0
-                weekly_rows.append({
-                    "window": spec["window_id"],
-                    "weighting": weighting,
-                    "topic": tname,
-                    "week": int(wk),
-                    "week_start": wk_start,
-                    "negative_with_topic": n_with,
-                    "complaint_share": (num_w / denom_all) if denom_all > 0 else np.nan,
-                    "share_of_negative": (num_w / denom_neg) if denom_neg > 0 else np.nan,
-                })
-
-    weekly_df = pd.DataFrame(weekly_rows).sort_values(["weighting", "topic", "week"]).reset_index(drop=True)
-    weekly_df.to_csv(out_dir / f"{key}_weekly_topics.csv", index=False)
-
-    alerts_df = alert_rule.flags(weekly_df, baseline_df)
-    alerts_df.to_csv(out_dir / f"{key}_alerts.csv", index=False)
+        log_cb(f"[{key}] Weekly series and alert rule...")
+    news, updates = custom_posts(spec)
+    base, top = weekly_topics.series(df[cols], topics.NAMES, [(spec["window_id"], spec["update_date"], start, end)],
+                                     news, updates)
+    assert base["reviews"].sum() == len(df), "every review should land in exactly one week"
+    base.to_csv(out_dir / f"{key}_weekly_baseline.csv", index=False)
+    top.to_csv(out_dir / f"{key}_weekly_topics.csv", index=False)
+    alert_rule.flags(top, base).to_csv(out_dir / f"{key}_alerts.csv", index=False)
 
 
 def run_pipeline(
@@ -500,7 +373,11 @@ def run_pipeline(
         target.parent.mkdir(parents=True, exist_ok=True)
         news_csv.parent.mkdir(parents=True, exist_ok=True)
 
-        if not skip_fetch:
+        if g in GAME_SPECS:
+            if log_cb:
+                log_cb(f"[{g}] Case-study data is frozen; not fetching from Steam.")
+            meta = {"skipped_fetch": True, "frozen": True}
+        elif not skip_fetch:
             if log_cb:
                 log_cb(f"[{g}] Fetching Steam news...")
             collect_steam.cmd_news(
@@ -543,7 +420,7 @@ def run_pipeline(
 
         if g in GAME_SPECS:
             py = sys.executable
-            run_clean_reviews(py, g, log_cb=log_cb)
+            run_step([py, "clean_reviews.py", "--game", g], log_cb=log_cb)
             run_step([py, "label_reviews.py", "--game", g], log_cb=log_cb)
             run_step([py, "weekly_topics.py", "--game", g], log_cb=log_cb)
             run_step([py, "alert_rule.py", "--game", g], log_cb=log_cb)

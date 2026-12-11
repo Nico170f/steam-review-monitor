@@ -1,8 +1,8 @@
 {
  "game": "hd2",
- "reviews": 42708,
+ "reviews": 42451,
  "windows": {
-  "120 days": 42708
+  "120 days": 42451
  },
  "problems": {
   "duplicate_id": {
@@ -16,19 +16,19 @@
    "share_of_negative": 0.0005
   },
   "short": {
-   "reviews": 11787,
-   "share": 0.276,
-   "share_of_negative": 0.1592
+   "reviews": 11729,
+   "share": 0.2763,
+   "share_of_negative": 0.1589
   },
   "has_markup": {
-   "reviews": 304,
-   "share": 0.0071,
+   "reviews": 299,
+   "share": 0.007,
    "share_of_negative": 0.0087
   },
   "edited_later": {
-   "reviews": 3127,
-   "share": 0.0732,
-   "share_of_negative": 0.1079
+   "reviews": 3070,
+   "share": 0.0723,
+   "share_of_negative": 0.107
   },
   "no_playtime": {
    "reviews": 0,
@@ -36,19 +36,19 @@
    "share_of_negative": 0.0
   },
   "free_copy": {
-   "reviews": 454,
+   "reviews": 450,
    "share": 0.0106,
    "share_of_negative": 0.0083
   },
   "refunded": {
    "reviews": 100,
-   "share": 0.0023,
+   "share": 0.0024,
    "share_of_negative": 0.003
   },
   "outside_keyword_languages": {
-   "reviews": 10483,
-   "share": 0.2455,
-   "share_of_negative": 0.1643
+   "reviews": 10438,
+   "share": 0.2459,
+   "share_of_negative": 0.1645
   }
  },
  "short_threshold_chars": 20,

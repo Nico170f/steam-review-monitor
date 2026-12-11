@@ -218,8 +218,10 @@ def load_game(key, custom_spec=None):
             "id": win_id,
             "update_date": custom_spec["update_date"],
             "start": custom_spec["window_start"],
-            "end": custom_spec["window_end"],
-            "event": custom_spec.get("event", f"tracking window for {game_name}"),
+            # pipeline.py stops before the day of the last pull, whose reviews are incomplete
+            "end": min(x for x in (custom_spec["window_end"], pipeline.collected_day(custom_spec)) if x),
+            "event": custom_spec.get("event", "reference date"),
+            "reference": custom_spec.get("update_source", "auto") != "user",
             "reviews": int(b["reviews"].sum()),
             "labelled": int(b["labelled"].sum()),
         }]
@@ -452,14 +454,14 @@ class AppState:
             with self.lock:
                 self.refresh_status["step"] = msg
 
+        # The case-study games are frozen (see pipeline.py), so a refresh only touches added games.
+        targets = list(pipeline.load_custom_games()) if game_key == "all" else [game_key]
+
         def worker():
             try:
-                pipeline.run_pipeline(game=game_key, skip_fetch=skip_fetch, log_cb=log_step)
+                for k in targets:
+                    pipeline.run_pipeline(game=k, skip_fetch=skip_fetch, log_cb=log_step)
                 log_step("Reloading dashboard data into memory...")
-                if game_key == "all":
-                    targets = [*BUILTIN_GAMES.keys(), *pipeline.load_custom_games().keys()]
-                else:
-                    targets = [game_key]
                 reloaded = {k: load_game(k) for k in targets}
                 with self.lock:
                     self.games.update(reloaded)
@@ -535,6 +537,10 @@ def make_handler(state: AppState):
                     games, _ = state.snapshot()
                     allowed = ["all", *games.keys()]
                     game_key = pick(qs, "game", allowed, "all")
+                    if game_key in BUILTIN_GAMES:
+                        raise BadRequest("The case-study games use frozen data. Only games added by App ID are fetched.")
+                    if game_key == "all" and not pipeline.load_custom_games():
+                        raise BadRequest("No games have been added by App ID yet.")
                     skip_fetch = qs.get("skip_fetch", ["0"])[0] in ("1", "true", "yes")
                     started, status = state.start_refresh(game_key=game_key, skip_fetch=skip_fetch)
                     return self.send_json(status, code=202 if started else 409)

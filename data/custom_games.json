@@ -8,7 +8,8 @@
     "window_start": "2026-09-19",
     "window_end": "2026-12-12",
     "update_date": "2026-10-03",
-    "event": "tracking window for Slay the Spire 2",
+    "update_source": "auto",
+    "event": "reference date",
     "news_csv": "data/custom_2868840_news.csv",
     "news_raw": "data/raw/custom_2868840_news.jsonl.gz",
     "raw": "data/raw/custom_2868840_reviews.jsonl.gz"

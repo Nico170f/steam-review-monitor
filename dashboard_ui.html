@@ -251,7 +251,7 @@ summary { cursor: pointer; font-weight: 600; font-size: 15px; }
         <button type="submit" class="btn btn-primary" id="addSubmitBtn">Add &amp; fetch</button>
         <button type="button" class="btn" id="addCancelBtn">Cancel</button>
       </form>
-      <p class="add-hint">Enter the numeric ID from the Steam store URL (store.steampowered.com/app/<strong>1091500</strong>/...). Reviews are labelled using the general complaint codebook.</p>
+      <p class="add-hint">Enter the numeric ID from the Steam store URL (store.steampowered.com/app/<strong>1091500</strong>/...). Reviews are labelled with the No Man's Sky codebook, which has not been checked against other games.</p>
       <p class="add-err" id="addError" hidden></p>
     </div>
   </div>
@@ -412,18 +412,33 @@ function renderGamePicker() {
   }));
 }
 
+// The case-study games use frozen data (pipeline.py); only games added by App ID are fetched.
+function isFrozen() {
+  return Boolean(state.meta && state.game && !game().custom);
+}
+
+function syncRefreshButton() {
+  const btn = $("refreshBtn");
+  btn.disabled = isFrozen();
+  btn.textContent = "Fetch & process";
+  btn.title = isFrozen() ? "Case-study data is frozen. Only games added by App ID are fetched." : "";
+  $("refreshStatus").textContent = isFrozen() ? "Case-study data is frozen" : "";
+}
+
 function setRefreshUI(status) {
   const btn = $("refreshBtn");
   const addBtn = $("addSubmitBtn");
   const label = $("refreshStatus");
   const busy = Boolean(status.running);
-  btn.disabled = busy;
+  btn.disabled = busy || isFrozen();
   if (addBtn) addBtn.disabled = busy;
   btn.textContent = busy ? "Processing..." : "Fetch & process";
   if (status.error) {
     label.textContent = `Error: ${status.error}`;
   } else if (busy) {
     label.textContent = status.step || "Working...";
+  } else if (isFrozen()) {
+    label.textContent = "Case-study data is frozen";
   } else if (status.finished_at) {
     label.textContent = status.step || "Up to date";
   } else {
@@ -449,8 +464,7 @@ function pollRefreshStatus(reloadWhenDone) {
         }
       }
     } catch (e) {
-      $("refreshBtn").disabled = false;
-      $("refreshBtn").textContent = "Fetch & process";
+      syncRefreshButton();
       $("refreshStatus").textContent = e.message;
     }
   }, 1500);
@@ -468,8 +482,7 @@ async function triggerRefresh() {
     setRefreshUI(status);
     pollRefreshStatus(true);
   } catch (e) {
-    btn.disabled = false;
-    btn.textContent = "Fetch & process";
+    syncRefreshButton();
     $("refreshStatus").textContent = `Failed: ${e.message}`;
   }
 }
@@ -522,8 +535,7 @@ async function submitAddGame(ev) {
     pollRefreshStatus(true);
   } catch (e) {
     $("addSubmitBtn").disabled = false;
-    $("refreshBtn").disabled = false;
-    $("refreshStatus").textContent = "";
+    syncRefreshButton();
     errBox.textContent = e.message;
     errBox.hidden = false;
   }
@@ -568,6 +580,7 @@ async function init() {
 async function setGame(key) {
   state.game = key;
   renderGamePicker();
+  syncRefreshButton();
   const g = game();
   state.window = g.default_window;
   state.slots = [null, null, null];
@@ -646,7 +659,10 @@ function renderAll() {
 
 function renderContext() {
   const g = game(), w = state.series.window;
-  $("contextLine").textContent = `${g.role} (App ID ${g.appid}): ${w.event} on ${dateLong(w.update_date)}. Week 0 starts that day. ` +
+  const anchor = w.reference
+    ? `${g.role} (App ID ${g.appid}). No update was chosen, so week 0 starts on a reference date, ${dateLong(w.update_date)}. `
+    : `${g.role} (App ID ${g.appid}): ${w.event} on ${dateLong(w.update_date)}. Week 0 starts that day. `;
+  $("contextLine").textContent = anchor +
     `${fmt(w.reviews)} reviews from ${dateLong(w.start)} to ${dateLong(addDays(w.end, -1))}.`;
   $("topicNote").textContent = "Negative reviews with the topic, as a share of reviews with topic labels" +
     (state.weighting === "none" ? "." : `, ${state.meta.weightings.find(x => x.id === state.weighting).label.toLowerCase()}.`);
@@ -656,8 +672,10 @@ function renderWeek() {
   const w = current(), i = state.idx, prev = state.series.weeks[i - 1];
   const n = state.series.weeks.length;
   $("weekTitle").textContent = `Week of ${dateLong(w.start)}`;
-  const where = w.week === 0 ? "week 0, starts on the update day"
-    : w.week > 0 ? `week ${w.week} after the update` : `${plural(-w.week, "week", "weeks")} before the update`;
+  const ref = state.series.window.reference;
+  const day = ref ? "reference date" : "update day", event = ref ? "reference date" : "update";
+  const where = w.week === 0 ? `week 0, starts on the ${day}`
+    : w.week > 0 ? `week ${w.week} after the ${event}` : `${plural(-w.week, "week", "weeks")} before the ${event}`;
   $("weekSub").textContent = `${dateShort(w.start)} to ${dateLong(addDays(w.end, -1))}, ${where}`;
   $("prevWeek").disabled = i === 0;
   $("nextWeek").disabled = i === n - 1;
@@ -1031,7 +1049,7 @@ function renderQuality() {
   if (q && q.available === false) {
     $("qualityBody").replaceChildren(
       el("p", {}, `${g.name} was added dynamically by Steam App ID (${g.appid}), so there is no hand-labelled validation sample for it yet.`),
-      el("p", {}, `English and Simplified Chinese negative reviews (${pct(w.labelled / Math.max(1, w.reviews), 0)} of reviews in this window) are labelled using the general complaint keyword codebook (topics.py).`),
+      el("p", {}, `English and Simplified Chinese negative reviews (${pct(w.labelled / Math.max(1, w.reviews), 0)} of reviews in this window) are labelled with the No Man's Sky keyword codebook (topics.py, label_reviews.py). Its topics were not checked against hand labels for this game, so read them as rough.`),
     );
     return;
   }
@@ -1075,8 +1093,9 @@ function renderNotes() {
     ? ` ${plural(s.partial.length, "partial week", "partial weeks")} at the edge of the window (${plural(partialReviews, "review", "reviews")}) ${s.partial.length === 1 ? "is" : "are"} left out, as in the alert rule.`
     : "";
   $("notes").replaceChildren(
-    el("p", {}, `Reviews were pulled from Steam on ${g.collected ? dateLong(g.collected) : "the latest run"}. Use "Fetch & process" to pull incremental updates from Steam, or "+ Add game" to track another Steam App ID.`),
-    el("p", {}, `Weeks are 7-day bins counted from the update day (weekly_topics.py).${partial}`),
+    el("p", {}, `Reviews were pulled from Steam on ${g.collected ? dateLong(g.collected) : "the latest run"}. ` +
+      (g.custom ? `"Fetch & process" pulls the reviews written since then.` : `This case-study data is frozen, so the report, the backtest and the monitor use the same reviews. "+ Add game" tracks another Steam App ID.`)),
+    el("p", {}, `Weeks are 7-day bins counted from the ${s.window.reference ? "reference date" : "update day"} (weekly_topics.py).${partial}`),
     el("p", {}, `Alert rule (alert_rule.py): a topic is flagged when its complaint share is at least ${r.ratio} times its mean over up to ${r.history} earlier full weeks, ` +
       `at least ${Math.round(r.min_rise * 100)} points above that mean, and carried by at least ${r.min_count} negative reviews. ` +
       `It stands out when its share of the negative reviews also grew at least ${r.stand_out} times. Rank 1 is the complaint to pass on first.`),

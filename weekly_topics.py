@@ -76,23 +76,20 @@ def in_bin(table, start, end):
     return "; ".join(t["date"].str[5:] + " " + t["title"])
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--game", choices=["nms", "hd2"], default="nms")
-    game = ap.parse_args().game
-    names = (topics_hd2 if game == "hd2" else topics).NAMES
+def series(df, names, wins, news, updates):
+    """Weekly baseline and topic rows for labelled reviews (columns as label_reviews.py writes them).
 
-    df = pd.read_csv(OUT / f"{game}_topic_labels.csv.gz")
-    if game == "hd2":
-        df["window"] = "120 days"  # label_reviews.py splits Helldivers 2 by major version; here it is one window
+    wins is a list of (window name, update date, first day, end day exclusive). pipeline.py calls this
+    for games added by App ID, so every game goes through the same weekly bins and weightings.
+    """
+    df = df.copy()
     df["day"] = pd.to_datetime(df["created"])
     df["negative"] = ~df["voted_up"].astype(bool)
     for w, f in WEIGHTS.items():
         df[f"w_{w}"] = f(df)
-    news, updates = posts(game)
 
     base_rows, topic_rows = [], []
-    for name, update, start, end in windows(game):
+    for name, update, start, end in wins:
         d = df[(df["window"] == name) & (df["day"] >= start) & (df["day"] < end)].copy()
         anchor = pd.Timestamp(update)
         d["week"] = ((d["day"] - anchor).dt.days // 7).astype(int)
@@ -118,8 +115,21 @@ def main():
                         "complaint_share": round(hit[f"w_{w}"].sum() / lab[f"w_{w}"].sum(), 4) if len(lab) else None,
                         "share_of_negative": round(hit[f"w_{w}"].sum() / neg[f"w_{w}"].sum(), 4) if len(neg) else None,
                     })
+    return pd.DataFrame(base_rows), pd.DataFrame(topic_rows)
 
-    base, top = pd.DataFrame(base_rows), pd.DataFrame(topic_rows)
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--game", choices=["nms", "hd2"], default="nms")
+    game = ap.parse_args().game
+    names = (topics_hd2 if game == "hd2" else topics).NAMES
+
+    df = pd.read_csv(OUT / f"{game}_topic_labels.csv.gz")
+    if game == "hd2":
+        df["window"] = "120 days"  # label_reviews.py splits Helldivers 2 by major version; here it is one window
+    news, updates = posts(game)
+
+    base, top = series(df, names, windows(game), news, updates)
     assert base["reviews"].sum() == len(df), "every review should land in exactly one week"
     OUT.mkdir(exist_ok=True)
     base.to_csv(OUT / f"{game}_weekly_baseline.csv", index=False)
