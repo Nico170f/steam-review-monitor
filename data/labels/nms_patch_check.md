@@ -40,7 +40,24 @@ Each checker works alone and does not see the other's answers. For each row in t
 
 | Checker | Date | Rows OK / 124 | Rows disputed (version, topic, why) | Missing rows proposed | Calls 1–11 (agree / alternative) |
 |---|---|---|---|---|---|
-| Casper | | | | | |
+| Casper | 11 Dec 2026 | 119 | 1.53 `save_progress`: listed → headline (call 4, only 1.53 leads with save fixes); 1.57 `combat`: wrong topic, these are bug fixes and `bugs` is already coded; 1.60 `controls_ui` and `multiplayer`: headline → listed (not headline); Expeditions `performance`: remove (only in a section heading, no performance change described) | None | Agree with 1–3 and 5–11. Call 4: other, `save_progress` headline for 1.53 only. Answers in `nms_check_casper.csv` |
 | Nicolai | 11 Dec 2026 | 123 | Expeditions, `survival_onboarding`: headline → listed (no reason given) | None (read all posts) | Agree with 1–9 and 11. Call 10: alternative (listed) for `survival_onboarding`, agree on `combat` |
 
-Agreement and the final changes go in `BACKTEST_NMS.md` when scoring is done.
+Both checkers worked independently. Casper used the review page (`nms_check_tool.html`) and exported `nms_check_casper.csv`. Nicolai filled in this form directly, working on Viktor's computer, so his check was committed from Viktor's GitHub account; he opened no alert output.
+
+## Agreement and final changes
+
+- **Rows:** both checkers kept 118 of the 124 draft rows unchanged (95%). They disagreed on 6 rows, all on roles or on whether to keep a row. Neither found a missing change or a quote that was not in the post.
+- **Judgement calls:** both gave the same answer on 9 of 11. They differed on call 4 (1.51–1.53 save fixes) and call 10 (Expeditions).
+- **Settled together on 11 Dec 2026**, before any No Man's Sky alert was opened:
+
+| # | Row in the draft | Casper | Nicolai | Final |
+|---|---|---|---|---|
+| 1 | 1.53 `save_progress`, listed | headline | listed | headline |
+| 2 | 1.57 `combat`, listed | remove | keep | removed |
+| 3 | 1.60 `controls_ui`, headline | listed | headline | listed |
+| 4 | 1.60 `multiplayer`, headline | listed | headline | listed |
+| 5 | Expeditions `performance`, headline | remove | keep | removed |
+| 6 | Expeditions `survival_onboarding`, headline | headline | listed | listed |
+
+The final ground truth in `data/nms_patch_topics.csv` has 122 rows for 22 versions (47 headline, 75 listed). `check_nms_evidence.py` finds every quote in its post. It is now fixed: scoring is next, and the result goes in `BACKTEST_NMS.md`.

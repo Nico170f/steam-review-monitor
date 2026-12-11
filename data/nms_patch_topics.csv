@@ -57,7 +57,7 @@ foundation,2016-11-27,major,save_progress,listed,Steam post,save points (essenti
 1.52,2018-07-27,patch,crashes,listed,Steam post,Fixed a crash in the base-building system; Prevented occasional crash in animation
 1.52,2018-07-27,patch,performance,listed,Steam post,reduced memory footprint of physics; Reduce memory footprint of planetary textures from space
 1.53,2018-08-02,patch,bugs,headline,Steam post,Galactic Commission missions that involved freighters; ships docked aboard a freighter; jettisoned into space after warping
-1.53,2018-08-02,patch,save_progress,listed,Steam post,invalid characters could cause saves to fail to load; Fix to restore savegames for players affected by a specific issue with freighter expeditions
+1.53,2018-08-02,patch,save_progress,headline,Steam post,invalid characters could cause saves to fail to load; Fix to restore savegames for players affected by a specific issue with freighter expeditions
 1.53,2018-08-02,patch,crashes,listed,Steam post,Fix for an occasional white screen crash during loading; Memory optimisations to improve stability
 1.53,2018-08-02,patch,multiplayer,listed,Steam post,fleet tutorial in multiplayer; warping aboard another player's freighter
 1.53,2018-08-02,patch,localisation,listed,Steam post,"Improvements for text translations, especially Japanese"
@@ -68,7 +68,6 @@ foundation,2016-11-27,major,save_progress,listed,Steam post,save points (essenti
 1.57,2018-08-17,patch,crashes,headline,Steam post,highest priority stability issues; crash related to creatures; crash related to terrain generation; PC shader compilation ... crash
 1.57,2018-08-17,patch,bugs,headline,Steam post,as well as gameplay fixes and improvements; base NPC workers to become unresponsive; damaged frigates from being completely repaired
 1.57,2018-08-17,patch,performance,listed,Steam post,Various performance improvements; 30% improvement to initial game load; boost performance on lower spec PCs
-1.57,2018-08-17,patch,combat,listed,Steam post,Pulse Engine to escape between waves of Sentinel space fighters; Improved target locking for ship PvP; increased the damage dealt by biological horrors
 1.57,2018-08-17,patch,controls_ui,listed,Steam post,HUD would prompt to mark icons; Improved the mapping of the Steam Controller
 1.57,2018-08-17,patch,grind,listed,Steam post,Substantially increased the length of time fuel lasts in the hydroponic trays
 1.57,2018-08-17,patch,survival_onboarding,listed,Steam post,Increased the visibility of underground toxic hazards
@@ -79,8 +78,8 @@ foundation,2016-11-27,major,save_progress,listed,Steam post,save points (essenti
 1.59,2018-09-07,patch,crashes,listed,Steam post,players could become stuck on a black screen
 1.59,2018-09-07,patch,controls_ui,listed,Steam post,some slots hidden by other UI elements
 1.60,2018-09-20,patch,content_depth,headline,Steam post,notably the new features we previewed: customise the player's body shape; new Quicksilver Synthesis Bot items; new attack behaviours to the Biological Horrors
-1.60,2018-09-20,patch,controls_ui,headline,Steam post,Enabled quick menu keybinding for PC players
-1.60,2018-09-20,patch,multiplayer,headline,Steam post,Fixed an issue that could prevent other players' bases from downloading while exploring; Added text chat functionality to Orb multiplayer on PC
+1.60,2018-09-20,patch,controls_ui,listed,Steam post,Enabled quick menu keybinding for PC players
+1.60,2018-09-20,patch,multiplayer,listed,Steam post,Fixed an issue that could prevent other players' bases from downloading while exploring; Added text chat functionality to Orb multiplayer on PC
 1.60,2018-09-20,patch,bugs,headline,Steam post,It includes a large list of fixes and improvements
 1.60,2018-09-20,patch,crashes,listed,Steam post,crash in base building; crash in the main menu; crash in the inventory system; a number of miscellaneous crashes
 1.60,2018-09-20,patch,survival_onboarding,listed,Steam post,Dying after falling into space no longer removes items from your inventory
@@ -119,7 +118,6 @@ dev_update_2,2019-09-18,patch,localisation,listed,Steam post,Various localised t
 expeditions,2021-03-31,major,content_depth,headline,Steam post,EXPEDITIONS ... a seasonal and community focused mode; MILESTONES AND PHASES; MISSION OVERHAUL; EXCLUSIVE NEW REWARDS; SEASONS
 expeditions,2021-03-31,major,multiplayer,headline,Steam post,gives travellers a whole new way to explore together; SHARED EXPEDITIONS; RENDEZVOUS POINTS
 expeditions,2021-03-31,major,controls_ui,headline,Steam post,UI AND HUD OVERHAUL - The in-game HUD has been completely refreshed
-expeditions,2021-03-31,major,survival_onboarding,headline,Steam post,Improvements to early game balance ... the best time to get back into playing; a returning player looking for a fresh start
+expeditions,2021-03-31,major,survival_onboarding,listed,Steam post,Improvements to early game balance ... the best time to get back into playing; a returning player looking for a fresh start
 expeditions,2021-03-31,major,combat,headline,Steam post,"From a new UI, to scanning capabilities, to combat enhancements"
 expeditions,2021-03-31,major,bugs,headline,Steam post,BUG FIXES AND PERFORMANCE
-expeditions,2021-03-31,major,performance,headline,Steam post,BUG FIXES AND PERFORMANCE
