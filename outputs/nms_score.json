@@ -1,0 +1,253 @@
+{
+ "weekly": {
+  "primary_all": {
+   "versions": 22,
+   "versions_with_alert": 3,
+   "strict_hits": 1,
+   "expected_strict_by_chance": 3.36,
+   "p_strict_vs_chance": 0.978,
+   "lenient_hits": 1,
+   "expected_lenient_by_chance": 8.71,
+   "p_lenient_vs_chance": 1.0,
+   "headline_in_top3": 2,
+   "strict_hit_versions": [
+    "1.53"
+   ],
+   "lenient_hit_versions": [
+    "1.53"
+   ]
+  },
+  "primary_major": {
+   "versions": 4,
+   "versions_with_alert": 1,
+   "strict_hits": 0,
+   "expected_strict_by_chance": 1.29,
+   "p_strict_vs_chance": 1.0,
+   "lenient_hits": 0,
+   "expected_lenient_by_chance": 1.57,
+   "p_lenient_vs_chance": 1.0,
+   "headline_in_top3": 0,
+   "strict_hit_versions": [],
+   "lenient_hit_versions": []
+  },
+  "primary_patch": {
+   "versions": 18,
+   "versions_with_alert": 2,
+   "strict_hits": 1,
+   "expected_strict_by_chance": 2.07,
+   "p_strict_vs_chance": 0.892,
+   "lenient_hits": 1,
+   "expected_lenient_by_chance": 7.14,
+   "p_lenient_vs_chance": 1.0,
+   "headline_in_top3": 2,
+   "strict_hit_versions": [
+    "1.53"
+   ],
+   "lenient_hit_versions": [
+    "1.53"
+   ]
+  },
+  "secondary_all": {
+   "versions": 11,
+   "versions_with_alert": 1,
+   "strict_hits": 0,
+   "expected_strict_by_chance": 2.36,
+   "p_strict_vs_chance": 1.0,
+   "lenient_hits": 0,
+   "expected_lenient_by_chance": 5.07,
+   "p_lenient_vs_chance": 1.0,
+   "headline_in_top3": 0,
+   "strict_hit_versions": [],
+   "lenient_hit_versions": []
+  },
+  "secondary_major": {
+   "versions": 4,
+   "versions_with_alert": 1,
+   "strict_hits": 0,
+   "expected_strict_by_chance": 1.29,
+   "p_strict_vs_chance": 1.0,
+   "lenient_hits": 0,
+   "expected_lenient_by_chance": 1.57,
+   "p_lenient_vs_chance": 1.0,
+   "headline_in_top3": 0,
+   "strict_hit_versions": [],
+   "lenient_hit_versions": []
+  },
+  "secondary_patch": {
+   "versions": 7,
+   "versions_with_alert": 0,
+   "strict_hits": 0,
+   "expected_strict_by_chance": 1.07,
+   "p_strict_vs_chance": 1.0,
+   "lenient_hits": 0,
+   "expected_lenient_by_chance": 3.5,
+   "p_lenient_vs_chance": 1.0,
+   "headline_in_top3": 0,
+   "strict_hit_versions": [],
+   "lenient_hit_versions": []
+  },
+  "alerts_total": 8,
+  "full_weeks": 72,
+  "weeks_without_version": 50,
+  "alerts_in_weeks_without_version": [
+   {
+    "window": "Foundation",
+    "week_start": "2016-11-13",
+    "topic": "grind"
+   },
+   {
+    "window": "NEXT",
+    "week_start": "2018-09-11",
+    "topic": "bugs"
+   }
+  ]
+ },
+ "monitor": {
+  "primary_all": {
+   "versions": 22,
+   "versions_with_alert": 5,
+   "strict_hits": 2,
+   "expected_strict_by_chance": 3.36,
+   "p_strict_vs_chance": 0.881,
+   "lenient_hits": 3,
+   "expected_lenient_by_chance": 8.71,
+   "p_lenient_vs_chance": 0.999,
+   "headline_in_top3": 4,
+   "strict_hit_versions": [
+    "1.52",
+    "1.53"
+   ],
+   "lenient_hit_versions": [
+    "1.51",
+    "1.52",
+    "1.53"
+   ]
+  },
+  "primary_major": {
+   "versions": 4,
+   "versions_with_alert": 1,
+   "strict_hits": 0,
+   "expected_strict_by_chance": 1.29,
+   "p_strict_vs_chance": 1.0,
+   "lenient_hits": 0,
+   "expected_lenient_by_chance": 1.57,
+   "p_lenient_vs_chance": 1.0,
+   "headline_in_top3": 1,
+   "strict_hit_versions": [],
+   "lenient_hit_versions": []
+  },
+  "primary_patch": {
+   "versions": 18,
+   "versions_with_alert": 4,
+   "strict_hits": 2,
+   "expected_strict_by_chance": 2.07,
+   "p_strict_vs_chance": 0.633,
+   "lenient_hits": 3,
+   "expected_lenient_by_chance": 7.14,
+   "p_lenient_vs_chance": 0.994,
+   "headline_in_top3": 3,
+   "strict_hit_versions": [
+    "1.52",
+    "1.53"
+   ],
+   "lenient_hit_versions": [
+    "1.51",
+    "1.52",
+    "1.53"
+   ]
+  },
+  "secondary_all": {
+   "versions": 11,
+   "versions_with_alert": 1,
+   "strict_hits": 0,
+   "expected_strict_by_chance": 2.36,
+   "p_strict_vs_chance": 1.0,
+   "lenient_hits": 0,
+   "expected_lenient_by_chance": 5.07,
+   "p_lenient_vs_chance": 1.0,
+   "headline_in_top3": 1,
+   "strict_hit_versions": [],
+   "lenient_hit_versions": []
+  },
+  "secondary_major": {
+   "versions": 4,
+   "versions_with_alert": 1,
+   "strict_hits": 0,
+   "expected_strict_by_chance": 1.29,
+   "p_strict_vs_chance": 1.0,
+   "lenient_hits": 0,
+   "expected_lenient_by_chance": 1.57,
+   "p_lenient_vs_chance": 1.0,
+   "headline_in_top3": 1,
+   "strict_hit_versions": [],
+   "lenient_hit_versions": []
+  },
+  "secondary_patch": {
+   "versions": 7,
+   "versions_with_alert": 0,
+   "strict_hits": 0,
+   "expected_strict_by_chance": 1.07,
+   "p_strict_vs_chance": 1.0,
+   "lenient_hits": 0,
+   "expected_lenient_by_chance": 3.5,
+   "p_lenient_vs_chance": 1.0,
+   "headline_in_top3": 0,
+   "strict_hit_versions": [],
+   "lenient_hit_versions": []
+  },
+  "rising_episodes": 15,
+  "rising_with_no_post_3_days_before": [
+   {
+    "window": "Beyond",
+    "topic": "controls_ui",
+    "start": "2019-08-21"
+   },
+   {
+    "window": "Beyond",
+    "topic": "grind",
+    "start": "2019-08-28"
+   },
+   {
+    "window": "Beyond",
+    "topic": "content_depth",
+    "start": "2019-08-28"
+   },
+   {
+    "window": "Beyond",
+    "topic": "content_depth",
+    "start": "2019-09-02"
+   },
+   {
+    "window": "Expeditions",
+    "topic": "bugs",
+    "start": "2021-04-09"
+   },
+   {
+    "window": "Expeditions",
+    "topic": "bugs",
+    "start": "2021-04-30"
+   },
+   {
+    "window": "NEXT",
+    "topic": "bugs",
+    "start": "2018-07-31"
+   },
+   {
+    "window": "NEXT",
+    "topic": "content_depth",
+    "start": "2018-08-12"
+   },
+   {
+    "window": "NEXT",
+    "topic": "crashes",
+    "start": "2018-08-22"
+   },
+   {
+    "window": "NEXT",
+    "topic": "multiplayer",
+    "start": "2018-08-26"
+   }
+  ],
+  "versions_with_fix_confirmed": 1
+ }
+}
