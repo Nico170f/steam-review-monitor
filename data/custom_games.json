@@ -1,0 +1,16 @@
+{
+  "custom_2868840": {
+    "key": "custom_2868840",
+    "appid": 2868840,
+    "name": "Slay the Spire 2",
+    "role": "Added game",
+    "window_id": "Recent window",
+    "window_start": "2026-09-19",
+    "window_end": "2026-12-12",
+    "update_date": "2026-10-03",
+    "event": "tracking window for Slay the Spire 2",
+    "news_csv": "data/custom_2868840_news.csv",
+    "news_raw": "data/raw/custom_2868840_news.jsonl.gz",
+    "raw": "data/raw/custom_2868840_reviews.jsonl.gz"
+  }
+}

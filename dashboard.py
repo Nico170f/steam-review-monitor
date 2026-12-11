@@ -3,28 +3,17 @@
     python3 dashboard.py                 serves http://127.0.0.1:8766
     python3 dashboard.py --port 8800 --open
 
-Each week the community manager decides which complaint topics to escalate to the developers,
-which to answer in public and which to keep watching. For one game and update window the page
-shows the weekly negative share, the weekly complaint share of the topics, the alerts of the
-selected week and the most helpful negative reviews behind each alert.
+Supports the built-in case-study games (Helldivers 2, No Man's Sky) plus any game added
+by Steam App ID from the UI ("+ Add game") or `pipeline.py --add-appid <appid>`.
 
-The dashboard recomputes nothing. Every number comes from the team's outputs:
-  outputs/<game>_weekly_baseline.csv      negative share per week (weekly_topics.py)
-  outputs/<game>_weekly_topics.csv        complaint share per week, topic and weighting (weekly_topics.py)
-  outputs/<game>_alerts.csv               flagged topics per week and weighting, ranked (alert_rule.py)
-  outputs/<game>_topic_labels.csv.gz      topic labels per review (label_reviews.py), for the examples
-  outputs/<game>_label_eval.json and outputs/<game>_label_eval_topics.csv
-                                          keyword labels against the hand labels (evaluate_labels.py)
-Update dates come from weekly_topics.posts(), topic names and teams from the codebooks
-(topics.py, topics_hd2.py), and review text from data/raw/. At start-up the alerts file is
-checked against alert_rule.flags() on the weekly series, so a stale file is reported.
-
-Weeks are the team's 7-day bins counted from the key update, so week 0 starts on the update day.
-Partial weeks at the edge of a window (fewer than 7 days with reviews) are left out, as in
-alert_rule.py. The page works offline: it fetches nothing from Steam or any CDN. Reviewer Steam
-IDs are not in the data, and review IDs are not sent to the page.
-
-Standard library plus pandas.
+Endpoints:
+  GET  /                                  serves dashboard_ui.html
+  GET  /api/meta                          all loaded games, windows, topics, rule settings
+  GET  /api/series                        weekly negative share, topic shares, alerts, markers
+  GET  /api/reviews                       most helpful negative reviews for a week & topic
+  POST /api/games                         register a new game by Steam App ID and fetch/process it
+  POST /api/refresh?game=<key|all>        incremental fetch + re-run pipeline in background
+  GET  /api/refresh/status                current background job status
 """
 import argparse
 import datetime as dt
@@ -46,6 +35,7 @@ import pandas as pd
 
 import alert_rule
 import clean_reviews
+import pipeline
 import topics
 import topics_hd2
 import weekly_topics
@@ -62,14 +52,14 @@ WEIGHTINGS = [
 ]
 LANGUAGES = {"english": "English", "schinese": "Simplified Chinese"}  # the labelled languages (topics.LANGS)
 
-GAMES = {
+BUILTIN_GAMES = {
     "hd2": {
         "name": "Helldivers 2",
         "appid": 553850,
         "role": "Main case",
         "codebook": topics_hd2,
         "raw": "data/raw/helldivers2_reviews_120d.jsonl.gz",
-        "hand_labels_from": "the 120-day window",  # games.py: the sample is drawn from GAMES["hd2"]["raw"]
+        "hand_labels_from": "the 120-day window",
         "event": {"120 days": "update 7.2.0 and the switch to Easy Anti-Cheat"},
     },
     "nms": {
@@ -78,8 +68,8 @@ GAMES = {
         "role": "Comparison game",
         "codebook": topics,
         "raw": "data/raw/nms_reviews_*.jsonl.gz",
-        "hand_labels_from": "the NEXT window",     # games.py: the sample is drawn from nms_reviews_next
-        "event": {},  # filled from data/nms_updates.csv: "<update> update"
+        "hand_labels_from": "the NEXT window",
+        "event": {},
     },
 }
 
@@ -115,9 +105,10 @@ def load_texts(pattern):
     for path in sorted(glob.glob(pattern)):
         with gzip.open(path, "rt", encoding="utf-8") as f:
             for line in f:
-                r = json.loads(line)
-                edited = (r.get("timestamp_updated") or 0) > (r.get("timestamp_created") or 0) + DAY
-                texts[str(r["recommendationid"])] = (r.get("review") or "", edited)
+                if line.strip():
+                    r = json.loads(line)
+                    edited = (r.get("timestamp_updated") or 0) > (r.get("timestamp_created") or 0) + DAY
+                    texts[str(r["recommendationid"])] = (r.get("review") or "", edited)
     return texts
 
 
@@ -131,89 +122,174 @@ def check_alerts(key, weekly, baseline, alerts):
               f"Rerun: python3 alert_rule.py --game {key}", file=sys.stderr, flush=True)
 
 
-def collected_on(key):
+def collected_on(key, custom_spec=None):
     """Date of the latest pull for the game, from data/raw/*_meta.json."""
-    pattern = "data/raw/helldivers2_reviews_*_meta.json" if key == "hd2" else "data/raw/nms_reviews_*_meta.json"
+    if key == "hd2":
+        pattern = "data/raw/helldivers2_reviews_*_meta.json"
+    elif key == "nms":
+        pattern = "data/raw/nms_reviews_*_meta.json"
+    else:
+        pattern = f"data/raw/{key}_reviews_meta.json"
     stamps = [json.loads(Path(p).read_text())["collected_at_utc"] for p in glob.glob(pattern)]
     return max(stamps)[:10] if stamps else None
 
 
-def load_game(key):
+def load_custom_news(news_csv_path):
+    """Load announcements and update rows from a custom game's *_news.csv."""
+    p = Path(news_csv_path)
+    if not p.exists():
+        empty = pd.DataFrame(columns=["date", "title"])
+        return empty, empty
+    df = pd.read_csv(p)
+    if df.empty:
+        empty = pd.DataFrame(columns=["date", "title"])
+        return empty, empty
+    if "date" not in df.columns and "timestamp" in df.columns:
+        df["date"] = pd.to_datetime(df["timestamp"], unit="s", utc=True).dt.strftime("%Y-%m-%d")
+    df["date"] = df["date"].astype(str).str.slice(0, 10)
+    df["title"] = df.get("title", "").fillna("").astype(str)
+    news = df[["date", "title"]].copy()
+    is_update = df["title"].str.contains(r"\b(?:patch|update|hotfix|version|v\d+\.\d+|release)\b", case=False, regex=True)
+    updates = news[is_update].copy()
+    return news, updates
+
+
+def load_game(key, custom_spec=None):
     """Read one game's outputs into memory."""
-    cfg = GAMES[key]
-    cb = cfg["codebook"]
+    is_builtin = key in BUILTIN_GAMES
+    if is_builtin:
+        cfg = BUILTIN_GAMES[key]
+        cb = cfg["codebook"]
+        raw_pattern = cfg["raw"]
+        game_name = cfg["name"]
+        appid = cfg["appid"]
+        role = cfg["role"]
+        hand_labels_from = cfg["hand_labels_from"]
+    else:
+        if custom_spec is None:
+            custom_spec = pipeline.load_custom_games()[key]
+        cb = topics
+        raw_pattern = custom_spec["raw"]
+        game_name = custom_spec["name"]
+        appid = int(custom_spec["appid"])
+        role = custom_spec.get("role", "Added game")
+        hand_labels_from = None
+
     baseline = pd.read_csv(OUT / f"{key}_weekly_baseline.csv")
     weekly = pd.read_csv(OUT / f"{key}_weekly_topics.csv")
-    alerts = pd.read_csv(OUT / f"{key}_alerts.csv")
+    alerts = pd.read_csv(OUT / f"{key}_alerts.csv") if (OUT / f"{key}_alerts.csv").exists() else alert_rule.flags(weekly, baseline)
     check_alerts(key, weekly, baseline, alerts)
 
     labels_path = OUT / f"{key}_topic_labels.csv.gz"
     if not labels_path.exists():
-        raise SystemExit(f"{labels_path} is missing; run label_reviews.py --game {key} first")
+        raise RuntimeError(f"{labels_path} is missing; run pipeline.py --game {key} first")
     labels = pd.read_csv(labels_path)
     if key == "hd2":
-        labels["window"] = "120 days"  # as in weekly_topics.py: one window for Helldivers 2
+        labels["window"] = "120 days"
+    elif not is_builtin:
+        labels["window"] = custom_spec.get("window_id", "Recent window")
     labels["recommendationid"] = labels["recommendationid"].astype(str)
     labels["voted_up"] = labels["voted_up"].astype(bool)
     labels["labelled"] = labels["labelled"].astype(bool)
 
-    news, updates = weekly_topics.posts(key)
-    events = dict(cfg["event"])
-    focus = None
-    if key == "nms":
-        u = pd.read_csv("data/nms_updates.csv")
-        events.update({r["update"]: f"{r['update']} update" for _, r in u.iterrows()})
-        focus = u.loc[u["focus"].astype(bool), "update"].iloc[0]
+    if is_builtin:
+        news, updates = weekly_topics.posts(key)
+        events = dict(cfg["event"])
+        focus = None
+        if key == "nms":
+            u = pd.read_csv("data/nms_updates.csv")
+            events.update({r["update"]: f"{r['update']} update" for _, r in u.iterrows()})
+            focus = u.loc[u["focus"].astype(bool), "update"].iloc[0]
 
-    windows = []
-    for name, update, start, end in weekly_topics.windows(key):
-        b = baseline[baseline["window"] == name]
-        windows.append({
-            "id": name, "update_date": update, "start": start, "end": end,
-            "event": events.get(name, name),
-            "reviews": int(b["reviews"].sum()), "labelled": int(b["labelled"].sum()),
-        })
+        windows = []
+        for name, update, start, end in weekly_topics.windows(key):
+            b = baseline[baseline["window"] == name]
+            windows.append({
+                "id": name, "update_date": update, "start": start, "end": end,
+                "event": events.get(name, name),
+                "reviews": int(b["reviews"].sum()), "labelled": int(b["labelled"].sum()),
+            })
+    else:
+        news, updates = load_custom_news(custom_spec["news_csv"])
+        focus = None
+        win_id = custom_spec.get("window_id", "Recent window")
+        b = baseline[baseline["window"] == win_id]
+        windows = [{
+            "id": win_id,
+            "update_date": custom_spec["update_date"],
+            "start": custom_spec["window_start"],
+            "end": custom_spec["window_end"],
+            "event": custom_spec.get("event", f"tracking window for {game_name}"),
+            "reviews": int(b["reviews"].sum()),
+            "labelled": int(b["labelled"].sum()),
+        }]
 
-    eval_summary = json.loads((OUT / f"{key}_label_eval.json").read_text(encoding="utf-8"))
-    eval_topics = pd.read_csv(OUT / f"{key}_label_eval_topics.csv").set_index("topic")
+    eval_json_path = OUT / f"{key}_label_eval.json"
+    eval_topics_path = OUT / f"{key}_label_eval_topics.csv"
+    has_eval = eval_json_path.exists() and eval_topics_path.exists()
+
+    if has_eval:
+        eval_summary = json.loads(eval_json_path.read_text(encoding="utf-8"))
+        eval_topics = pd.read_csv(eval_topics_path).set_index("topic")
+        kw = eval_summary.get("topics_keyword_languages", {})
+        comp = eval_summary.get("complaint_detection", {})
+        agree = eval_summary.get("agreement_before_adjudication", {})
+        quality = {
+            "available": True,
+            "hand_labelled": eval_summary.get("labeled_rows"),
+            "keyword_reviews": kw.get("reviews"),
+            "precision": kw.get("precision"), "recall": kw.get("recall"), "f1": kw.get("f1"),
+            "complaint_any_topic": comp.get("any_keyword_topic"),
+            "complaint_negative_baseline": comp.get("negative_review_baseline"),
+            "agreement_reviews": agree.get("reviews"), "complaint_kappa": agree.get("complaint_kappa"),
+        }
+    else:
+        eval_topics = pd.DataFrame()
+        quality = {"available": False}
+
     topic_list = []
     for n in cb.NAMES:
-        ev = eval_topics.loc[n] if n in eval_topics.index else {}
+        ev = eval_topics.loc[n] if (has_eval and n in eval_topics.index) else {}
         topic_list.append({
             "name": n, "label": cb.INFO[n]["label"], "team": cb.INFO[n]["team"],
             "hand": num(ev.get("hand")), "precision": num(ev.get("precision")),
             "recall": num(ev.get("recall")), "f1": num(ev.get("f1")),
         })
-    kw = eval_summary.get("topics_keyword_languages", {})
-    comp = eval_summary.get("complaint_detection", {})
-    agree = eval_summary.get("agreement_before_adjudication", {})
-    quality = {
-        "hand_labelled": eval_summary.get("labeled_rows"),
-        "keyword_reviews": kw.get("reviews"),
-        "precision": kw.get("precision"), "recall": kw.get("recall"), "f1": kw.get("f1"),
-        "complaint_any_topic": comp.get("any_keyword_topic"),
-        "complaint_negative_baseline": comp.get("negative_review_baseline"),
-        "agreement_reviews": agree.get("reviews"), "complaint_kappa": agree.get("complaint_kappa"),
-    }
 
     return {
-        "key": key, "name": cfg["name"], "appid": cfg["appid"], "role": cfg["role"],
+        "key": key, "name": game_name, "appid": appid, "role": role,
+        "custom": not is_builtin,
         "codebook": cb, "baseline": baseline, "weekly": weekly, "alerts": alerts, "labels": labels,
-        "texts": load_texts(cfg["raw"]), "news": news, "updates": updates,
+        "texts": load_texts(raw_pattern), "news": news, "updates": updates,
         "windows": windows, "window_ids": {w["id"]: w for w in windows},
         "default_window": focus or windows[0]["id"],
-        "topics": topic_list, "quality": quality, "collected": collected_on(key),
+        "topics": topic_list, "quality": quality, "collected": collected_on(key, custom_spec),
+        "hand_labels_from": hand_labels_from,
     }
+
+
+def load_all_games():
+    games = {}
+    for k in BUILTIN_GAMES:
+        games[k] = load_game(k)
+    for k, spec in pipeline.load_custom_games().items():
+        try:
+            games[k] = load_game(k, spec)
+        except Exception as exc:
+            print(f"Skipping custom game {k} (not yet processed): {exc}", file=sys.stderr, flush=True)
+    return games
 
 
 def meta(games):
     """Everything the page needs once: games, windows, topics, label quality, weightings, rule settings."""
     return {
+        "game_order": list(games.keys()),
         "games": {k: {
             "key": k, "name": g["name"], "appid": g["appid"], "role": g["role"],
+            "custom": g["custom"],
             "windows": g["windows"], "default_window": g["default_window"],
             "topics": g["topics"], "quality": g["quality"], "collected": g["collected"],
-            "hand_labels_from": GAMES[k]["hand_labels_from"],
+            "hand_labels_from": g["hand_labels_from"],
         } for k, g in games.items()},
         "weightings": WEIGHTINGS,
         "rule": {"ratio": alert_rule.RATIO, "min_rise": alert_rule.MIN_RISE, "min_count": alert_rule.MIN_COUNT,
@@ -330,9 +406,98 @@ def pick_int(qs, name, default=None, lo=None, hi=None):
     return v
 
 
-def make_handler(games):
-    meta_json = json.dumps(meta(games), ensure_ascii=False)
+class AppState:
+    """Thread-safe holder for loaded game data and background refresh/add state."""
 
+    def __init__(self, games):
+        self.lock = threading.RLock()
+        self.refresh_lock = threading.Lock()
+        self.games = games
+        self.meta_json = json.dumps(meta(games), ensure_ascii=False)
+        self.refresh_status = {
+            "running": False,
+            "game": None,
+            "activate_game": None,
+            "step": "Idle",
+            "started_at": None,
+            "finished_at": None,
+            "error": None,
+        }
+
+    def snapshot(self):
+        with self.lock:
+            return self.games, self.meta_json
+
+    def status_snapshot(self):
+        with self.lock:
+            return dict(self.refresh_status)
+
+    def start_refresh(self, game_key="all", skip_fetch=False, activate_game=None):
+        if not self.refresh_lock.acquire(blocking=False):
+            return False, self.status_snapshot()
+
+        with self.lock:
+            self.refresh_status = {
+                "running": True,
+                "game": game_key,
+                "activate_game": activate_game,
+                "step": f"Starting pipeline for {game_key}...",
+                "started_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+                "finished_at": None,
+                "error": None,
+            }
+
+        def log_step(msg):
+            print(f"[refresh] {msg}", flush=True)
+            with self.lock:
+                self.refresh_status["step"] = msg
+
+        def worker():
+            try:
+                pipeline.run_pipeline(game=game_key, skip_fetch=skip_fetch, log_cb=log_step)
+                log_step("Reloading dashboard data into memory...")
+                if game_key == "all":
+                    targets = [*BUILTIN_GAMES.keys(), *pipeline.load_custom_games().keys()]
+                else:
+                    targets = [game_key]
+                reloaded = {k: load_game(k) for k in targets}
+                with self.lock:
+                    self.games.update(reloaded)
+                    self.meta_json = json.dumps(meta(self.games), ensure_ascii=False)
+                    self.refresh_status["running"] = False
+                    self.refresh_status["step"] = "Up to date"
+                    self.refresh_status["finished_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+            except Exception as exc:
+                traceback.print_exc()
+                with self.lock:
+                    self.refresh_status["running"] = False
+                    self.refresh_status["step"] = "Failed"
+                    self.refresh_status["error"] = str(exc)
+                    self.refresh_status["finished_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+            finally:
+                self.refresh_lock.release()
+
+        threading.Thread(target=worker, daemon=True).start()
+        return True, self.status_snapshot()
+
+    def add_and_fetch_game(self, appid, name=None, start=None, end=None, update_date=None, days=84):
+        try:
+            spec = pipeline.register_custom_game(
+                appid=appid,
+                name=name,
+                start=start,
+                end=end,
+                update_date=update_date,
+                days=days,
+            )
+        except ValueError as exc:
+            raise BadRequest(str(exc)) from None
+
+        started, status = self.start_refresh(game_key=spec["key"], skip_fetch=False, activate_game=spec["key"])
+        return started, status, spec
+
+
+def make_handler(state: AppState):
     class Handler(BaseHTTPRequestHandler):
         def log_message(self, *args):
             pass
@@ -349,12 +514,65 @@ def make_handler(games):
         def send_json(self, obj, code=200):
             self.send(code, json.dumps(obj, ensure_ascii=False))
 
+        def read_json_body(self):
+            length = int(self.headers.get("Content-Length") or 0)
+            if length <= 0:
+                return {}
+            raw = self.rfile.read(length).decode("utf-8")
+            try:
+                data = json.loads(raw)
+                if not isinstance(data, dict):
+                    raise BadRequest("JSON body must be an object")
+                return data
+            except json.JSONDecodeError:
+                raise BadRequest("Invalid JSON body") from None
+
+        def do_POST(self):
+            url = urlparse(self.path)
+            qs = parse_qs(url.query)
+            try:
+                if url.path == "/api/refresh":
+                    games, _ = state.snapshot()
+                    allowed = ["all", *games.keys()]
+                    game_key = pick(qs, "game", allowed, "all")
+                    skip_fetch = qs.get("skip_fetch", ["0"])[0] in ("1", "true", "yes")
+                    started, status = state.start_refresh(game_key=game_key, skip_fetch=skip_fetch)
+                    return self.send_json(status, code=202 if started else 409)
+                if url.path == "/api/games":
+                    body = self.read_json_body()
+                    raw_appid = body.get("appid")
+                    try:
+                        appid = int(raw_appid)
+                    except (TypeError, ValueError):
+                        raise BadRequest("Please enter a valid numeric Steam App ID.") from None
+                    days = int(body.get("days") or 84)
+                    started, status, spec = state.add_and_fetch_game(
+                        appid=appid,
+                        name=body.get("name"),
+                        start=body.get("start"),
+                        end=body.get("end"),
+                        update_date=body.get("update_date"),
+                        days=days,
+                    )
+                    return self.send_json({"status": status, "game": spec}, code=202 if started else 409)
+                return self.send_json({"error": "not found"}, 404)
+            except BadRequest as e:
+                return self.send_json({"error": str(e)}, 400)
+            except Exception:
+                traceback.print_exc()
+                return self.send_json({"error": "internal error, see the server console"}, 500)
+
         def do_GET(self):
             url = urlparse(self.path)
             qs = parse_qs(url.query)
             try:
                 if url.path == "/":
+                    if not UI_FILE.exists():
+                        return self.send_json({"error": f"UI file missing at {UI_FILE}"}, 500)
                     return self.send(200, UI_FILE.read_text(encoding="utf-8"), "text/html")
+                if url.path == "/api/refresh/status":
+                    return self.send_json(state.status_snapshot())
+                games, meta_json = state.snapshot()
                 if url.path == "/api/meta":
                     return self.send(200, meta_json)
                 if url.path in ("/api/series", "/api/reviews"):
@@ -390,9 +608,10 @@ def main():
 
     os.chdir(ROOT)  # the team scripts read data/ and outputs/ relative to the project folder
     print("Loading the team's outputs...", flush=True)
-    games = {k: load_game(k) for k in GAMES}
+    games = load_all_games()
+    state = AppState(games)
     url = f"http://127.0.0.1:{args.port}"
-    server = ThreadingHTTPServer(("127.0.0.1", args.port), make_handler(games))
+    server = ThreadingHTTPServer(("127.0.0.1", args.port), make_handler(state))
     print(f"Dashboard at {url} (Ctrl+C to stop)", flush=True)
     if args.open:
         threading.Timer(0.5, lambda: webbrowser.open(url)).start()

@@ -1,8 +1,8 @@
 {
  "appid": 553850,
  "window_start_utc": "2026-07-19",
- "window_end_utc": "2026-11-16",
- "collected_at_utc": "2026-11-16T06:25:25+00:00",
- "reviews": 42451,
- "pages": 427
+ "window_end_utc": "2026-11-17",
+ "collected_at_utc": "2026-12-11T01:20:56+00:00",
+ "reviews": 42708,
+ "last_delta_rows": 1437
 }

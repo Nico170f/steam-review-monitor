@@ -32,7 +32,7 @@ body {
 }
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
 h1, h2, h3, h4, p { margin: 0; }
-button, select { font: inherit; color: inherit; }
+button, select, input { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 [hidden] { display: none !important; }
 
@@ -41,9 +41,43 @@ header.top { border-bottom: 1px solid var(--line); }
 .top-row { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; padding-top: 20px; padding-bottom: 18px; }
 h1 { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
 .top-row p { color: var(--ink-2); font-size: 13px; margin-top: 2px; }
+.top-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.refresh-wrap { display: inline-flex; align-items: center; gap: 8px; }
+.btn {
+  height: 32px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 8px;
+  background: #fff; font-size: 13px; font-weight: 500; cursor: pointer; white-space: nowrap;
+}
+.btn:hover:not(:disabled) { background: var(--fill); }
+.btn:disabled { opacity: 0.55; cursor: default; }
+.btn-primary {
+  background: var(--accent); border-color: var(--accent); color: #fff;
+}
+.btn-primary:hover:not(:disabled) { background: #0055b3; }
+.refresh-status { font-size: 12px; color: var(--ink-2); max-width: 240px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Add-game panel */
+.add-panel {
+  border-top: 1px solid var(--line); background: var(--fill); padding: 16px 0;
+}
+.add-form {
+  display: flex; align-items: flex-end; gap: 12px 16px; flex-wrap: wrap;
+}
+.add-form label {
+  display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--ink-2);
+}
+.add-form input, .add-form select {
+  height: 32px; padding: 0 10px; border: 1px solid var(--line-strong); border-radius: 8px;
+  background: #fff; font-size: 13px; color: var(--ink);
+}
+.add-form select { padding-right: 30px; }
+.add-form input[name="appid"] { width: 130px; font-variant-numeric: tabular-nums; }
+.add-form input[name="name"] { width: 190px; }
+.add-form input[type="date"] { width: 140px; }
+.add-hint { font-size: 12px; color: var(--ink-2); margin-top: 8px; }
+.add-err { font-size: 12px; color: #b3261e; margin-top: 8px; }
 
 /* Segmented control */
-.seg { display: inline-flex; background: var(--track); border-radius: 9px; padding: 2px; gap: 2px; }
+.seg { display: inline-flex; background: var(--track); border-radius: 9px; padding: 2px; gap: 2px; flex-wrap: wrap; }
 .seg button {
   border: 0; background: transparent; min-height: 28px; padding: 0 14px; border-radius: 7px;
   font-size: 13px; font-weight: 500; cursor: pointer;
@@ -185,9 +219,40 @@ summary { cursor: pointer; font-weight: 600; font-size: 15px; }
       <h1>Steam review monitor</h1>
       <p>Weekly complaint topics for the community manager</p>
     </div>
-    <div class="seg" id="gamePicker" role="group" aria-label="Game">
-      <button type="button" data-game="hd2" aria-pressed="true">Helldivers 2</button>
-      <button type="button" data-game="nms" aria-pressed="false">No Man's Sky</button>
+    <div class="top-actions">
+      <div class="refresh-wrap">
+        <span class="refresh-status" id="refreshStatus" aria-live="polite"></span>
+        <button type="button" class="btn" id="refreshBtn">Fetch &amp; process</button>
+        <button type="button" class="btn" id="toggleAddBtn" aria-expanded="false">+ Add game</button>
+      </div>
+      <div class="seg" id="gamePicker" role="group" aria-label="Game"></div>
+    </div>
+  </div>
+  <div class="add-panel" id="addPanel" hidden>
+    <div class="wrap">
+      <form class="add-form" id="addGameForm">
+        <label>Steam App ID
+          <input type="text" name="appid" inputmode="numeric" pattern="[0-9]+" placeholder="e.g. 1091500" required>
+        </label>
+        <label>Game name (optional)
+          <input type="text" name="name" placeholder="Auto-detected from Steam">
+        </label>
+        <label>Lookback window
+          <select name="days">
+            <option value="28">Last 4 weeks</option>
+            <option value="56">Last 8 weeks</option>
+            <option value="84" selected>Last 12 weeks</option>
+            <option value="112">Last 16 weeks</option>
+          </select>
+        </label>
+        <label>Week 0 date (optional)
+          <input type="date" name="update_date">
+        </label>
+        <button type="submit" class="btn btn-primary" id="addSubmitBtn">Add &amp; fetch</button>
+        <button type="button" class="btn" id="addCancelBtn">Cancel</button>
+      </form>
+      <p class="add-hint">Enter the numeric ID from the Steam store URL (store.steampowered.com/app/<strong>1091500</strong>/...). Reviews are labelled using the general complaint codebook.</p>
+      <p class="add-err" id="addError" hidden></p>
     </div>
   </div>
 </header>
@@ -311,7 +376,7 @@ const measure = (() => {
 
 const state = {
   meta: null, game: null, window: null, weighting: "none", series: null, idx: 0,
-  slots: [null, null, null], selected: null, token: 0, request: 0,
+  slots: [null, null, null], selected: null, token: 0, request: 0, pollTimer: null,
 };
 const game = () => state.meta.games[state.game];
 const topicInfo = name => game().topics.find(t => t.name === name);
@@ -323,8 +388,8 @@ function alertsAt(i) {
   return w ? state.series.alerts.filter(a => a.week === w.week).sort((a, b) => a.rank - b.rank) : [];
 }
 
-async function getJSON(url) {
-  const res = await fetch(url);
+async function getJSON(url, opts) {
+  const res = await fetch(url, opts);
   const body = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(body.error || `HTTP ${res.status}`);
   return body;
@@ -334,15 +399,153 @@ function showError(e) {
   $("error").textContent = `Could not load the data (${e.message}). Check that dashboard.py is still running, then reload the page.`;
 }
 
+function renderGamePicker() {
+  const keys = state.meta.game_order || Object.keys(state.meta.games);
+  $("gamePicker").replaceChildren(...keys.map(k => {
+    const g = state.meta.games[k];
+    return el("button", {
+      type: "button",
+      "data-game": k,
+      "aria-pressed": String(k === state.game),
+      onclick: () => { if (k !== state.game) setGame(k); },
+    }, g.name);
+  }));
+}
+
+function setRefreshUI(status) {
+  const btn = $("refreshBtn");
+  const addBtn = $("addSubmitBtn");
+  const label = $("refreshStatus");
+  const busy = Boolean(status.running);
+  btn.disabled = busy;
+  if (addBtn) addBtn.disabled = busy;
+  btn.textContent = busy ? "Processing..." : "Fetch & process";
+  if (status.error) {
+    label.textContent = `Error: ${status.error}`;
+  } else if (busy) {
+    label.textContent = status.step || "Working...";
+  } else if (status.finished_at) {
+    label.textContent = status.step || "Up to date";
+  } else {
+    label.textContent = "";
+  }
+}
+
+function pollRefreshStatus(reloadWhenDone) {
+  clearTimeout(state.pollTimer);
+  state.pollTimer = setTimeout(async () => {
+    try {
+      const status = await getJSON("/api/refresh/status");
+      setRefreshUI(status);
+      if (status.running) {
+        pollRefreshStatus(true);
+      } else if (reloadWhenDone && !status.error) {
+        state.meta = await getJSON("/api/meta");
+        renderGamePicker();
+        if (status.activate_game && state.meta.games[status.activate_game]) {
+          await setGame(status.activate_game);
+        } else {
+          await loadSeries(true);
+        }
+      }
+    } catch (e) {
+      $("refreshBtn").disabled = false;
+      $("refreshBtn").textContent = "Fetch & process";
+      $("refreshStatus").textContent = e.message;
+    }
+  }, 1500);
+}
+
+async function triggerRefresh() {
+  const btn = $("refreshBtn");
+  btn.disabled = true;
+  btn.textContent = "Starting...";
+  try {
+    const q = new URLSearchParams({ game: state.game || "all" });
+    const res = await fetch(`/api/refresh?${q}`, { method: "POST" });
+    const status = await res.json().catch(() => ({}));
+    if (!res.ok && res.status !== 409) throw new Error(status.error || `HTTP ${res.status}`);
+    setRefreshUI(status);
+    pollRefreshStatus(true);
+  } catch (e) {
+    btn.disabled = false;
+    btn.textContent = "Fetch & process";
+    $("refreshStatus").textContent = `Failed: ${e.message}`;
+  }
+}
+
+function toggleAddPanel(open) {
+  const panel = $("addPanel");
+  const show = open != null ? open : panel.hidden;
+  panel.hidden = !show;
+  $("toggleAddBtn").setAttribute("aria-expanded", String(show));
+  $("addError").hidden = true;
+  if (show) {
+    const input = $("addGameForm").querySelector('input[name="appid"]');
+    if (input) input.focus();
+  }
+}
+
+async function submitAddGame(ev) {
+  ev.preventDefault();
+  const form = ev.target;
+  const errBox = $("addError");
+  errBox.hidden = true;
+  const fd = new FormData(form);
+  const appid = String(fd.get("appid") || "").trim();
+  if (!/^\d+$/.test(appid)) {
+    errBox.textContent = "Please enter a numeric Steam App ID (for example 1091500).";
+    errBox.hidden = false;
+    return;
+  }
+  const payload = {
+    appid: Number(appid),
+    name: String(fd.get("name") || "").trim() || null,
+    days: Number(fd.get("days") || 84),
+    update_date: String(fd.get("update_date") || "").trim() || null,
+  };
+  $("addSubmitBtn").disabled = true;
+  $("refreshBtn").disabled = true;
+  $("refreshStatus").textContent = `Adding App ${appid}...`;
+  try {
+    const res = await fetch("/api/games", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    const body = await res.json().catch(() => ({}));
+    if (!res.ok && res.status !== 409) throw new Error(body.error || `HTTP ${res.status}`);
+    const status = body.status || body;
+    toggleAddPanel(false);
+    form.reset();
+    setRefreshUI(status);
+    pollRefreshStatus(true);
+  } catch (e) {
+    $("addSubmitBtn").disabled = false;
+    $("refreshBtn").disabled = false;
+    $("refreshStatus").textContent = "";
+    errBox.textContent = e.message;
+    errBox.hidden = false;
+  }
+}
+
 async function init() {
+  $("refreshBtn").addEventListener("click", triggerRefresh);
+  $("toggleAddBtn").addEventListener("click", () => toggleAddPanel());
+  $("addCancelBtn").addEventListener("click", () => toggleAddPanel(false));
+  $("addGameForm").addEventListener("submit", submitAddGame);
+
   try {
     state.meta = await getJSON("/api/meta");
   } catch (e) {
     return showError(e);
   }
+  getJSON("/api/refresh/status").then(s => {
+    setRefreshUI(s);
+    if (s.running) pollRefreshStatus(true);
+  }).catch(() => {});
+
   $("weightingSelect").replaceChildren(...state.meta.weightings.map(w => el("option", { value: w.id }, w.label)));
-  document.querySelectorAll("#gamePicker button").forEach(b =>
-    b.addEventListener("click", () => { if (b.dataset.game !== state.game) setGame(b.dataset.game); }));
   $("windowSelect").addEventListener("change", e => {
     state.window = e.target.value;
     state.slots = [null, null, null];
@@ -357,16 +560,18 @@ async function init() {
     clearTimeout(timer);
     timer = setTimeout(() => { if (state.series && state.series.weeks.length) renderCharts(); }, 60);
   }).observe($("charts"));
-  await setGame("hd2");
+
+  const firstKey = (state.meta.game_order && state.meta.game_order[0]) || "hd2";
+  await setGame(firstKey);
 }
 
 async function setGame(key) {
   state.game = key;
+  renderGamePicker();
   const g = game();
   state.window = g.default_window;
   state.slots = [null, null, null];
   state.selected = null;
-  document.querySelectorAll("#gamePicker button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.game === key)));
   $("windowField").hidden = g.windows.length < 2;
   $("windowSelect").replaceChildren(...g.windows.map(w => el("option", { value: w.id }, `${w.id}, ${dateLong(w.update_date)}`)));
   $("windowSelect").value = state.window;
@@ -441,7 +646,7 @@ function renderAll() {
 
 function renderContext() {
   const g = game(), w = state.series.window;
-  $("contextLine").textContent = `${g.role}: ${w.event} on ${dateLong(w.update_date)}. Week 0 starts that day. ` +
+  $("contextLine").textContent = `${g.role} (App ID ${g.appid}): ${w.event} on ${dateLong(w.update_date)}. Week 0 starts that day. ` +
     `${fmt(w.reviews)} reviews from ${dateLong(w.start)} to ${dateLong(addDays(w.end, -1))}.`;
   $("topicNote").textContent = "Negative reviews with the topic, as a share of reviews with topic labels" +
     (state.weighting === "none" ? "." : `, ${state.meta.weightings.find(x => x.id === state.weighting).label.toLowerCase()}.`);
@@ -682,13 +887,14 @@ function renderTopicChart() {
 /* ---------- Topic table ---------- */
 
 function renderTopicTable() {
-  const i = state.idx;
+  const i = state.idx, hasEval = Boolean(game().quality && game().quality.available !== false);
   const ranks = new Map(alertsAt(i).map(a => [a.topic, a.rank]));
   const rows = game().topics.map(t => ({ t, share: shareAt(t.name, i), prev: i > 0 ? shareAt(t.name, i - 1) : null, n: countAt(t.name, i) }))
     .sort((a, b) => (b.share ?? -1) - (a.share ?? -1));
   const head = el("thead", {}, el("tr", {},
     el("th", {}, "Topic"), el("th", { class: "num" }, "Alert"), el("th", { class: "num" }, "This week"), el("th", { class: "num opt" }, "Week before"),
-    el("th", { class: "num" }, "Negative reviews"), el("th", { class: "num opt" }, "Label precision")));
+    el("th", { class: "num" }, "Negative reviews"),
+    hasEval ? el("th", { class: "num opt" }, "Label precision") : null));
   const body = el("tbody", {}, rows.map(r => {
     const slot = state.slots.indexOf(r.t.name);
     const name = el("button", { type: "button", class: "topic-name", "aria-pressed": String(state.selected === r.t.name) }, r.t.label);
@@ -700,7 +906,7 @@ function renderTopicTable() {
       el("td", { class: "num" }, pct(r.share)),
       el("td", { class: "num opt" }, pct(r.prev)),
       el("td", { class: "num" }, fmt(r.n)),
-      el("td", { class: "num opt" }, dec(r.t.precision)));
+      hasEval ? el("td", { class: "num opt" }, dec(r.t.precision)) : null);
     return tr;
   }));
   $("topicTable").replaceChildren(head, body);
@@ -753,10 +959,11 @@ function itemShell(name, rank, meta, numbers, open, token, closable) {
 function alertItem(a, open, token) {
   const info = topicInfo(a.topic);
   const weighted = state.weighting === "none" ? "" : " (weighted)";
+  const precNote = info.precision != null ? ` Label precision ${dec(info.precision)}.` : "";
   return itemShell(a.topic, a.rank, `${info.team} · ${a.stands_out ? "stands out" : "follows the overall mood"}`, [
     el("strong", {}, pct(a.complaint_share)),
     ` of labelled reviews${weighted}, against ${pct(a.history_share)} on average in the weeks before (${dec(a.ratio, 1)} times). `,
-    `${plural(a.negative_with_topic, "negative review", "negative reviews")}. Label precision ${dec(info.precision)}.`,
+    `${plural(a.negative_with_topic, "negative review", "negative reviews")}.${precNote}`,
   ], open, token, false);
 }
 
@@ -764,9 +971,10 @@ function topicItem(name, open, closable, token) {
   const info = topicInfo(name), i = state.idx;
   const weighted = state.weighting === "none" ? "" : " (weighted)";
   const prev = i > 0 ? `, ${pct(shareAt(name, i - 1))} the week before` : "";
+  const precNote = info.precision != null ? ` Label precision ${dec(info.precision)}.` : "";
   return itemShell(name, null, `${info.team} · no alert`, [
     el("strong", {}, pct(shareAt(name, i))), ` of labelled reviews${weighted}${prev}. `,
-    `${plural(countAt(name, i), "negative review", "negative reviews")}. Label precision ${dec(info.precision)}.`,
+    `${plural(countAt(name, i), "negative review", "negative reviews")}.${precNote}`,
   ], open, token, closable);
 }
 
@@ -820,6 +1028,13 @@ function reviewCard(r) {
 
 function renderQuality() {
   const g = game(), q = g.quality, w = state.series.window;
+  if (q && q.available === false) {
+    $("qualityBody").replaceChildren(
+      el("p", {}, `${g.name} was added dynamically by Steam App ID (${g.appid}), so there is no hand-labelled validation sample for it yet.`),
+      el("p", {}, `English and Simplified Chinese negative reviews (${pct(w.labelled / Math.max(1, w.reviews), 0)} of reviews in this window) are labelled using the general complaint keyword codebook (topics.py).`),
+    );
+    return;
+  }
   const any = q.complaint_any_topic || {}, base = q.complaint_negative_baseline || {};
   const rows = g.topics.map(t => el("tr", {},
     el("td", {}, t.label), el("td", {}, t.team), el("td", { class: "num" }, fmt(t.hand)),
@@ -860,13 +1075,13 @@ function renderNotes() {
     ? ` ${plural(s.partial.length, "partial week", "partial weeks")} at the edge of the window (${plural(partialReviews, "review", "reviews")}) ${s.partial.length === 1 ? "is" : "are"} left out, as in the alert rule.`
     : "";
   $("notes").replaceChildren(
-    el("p", {}, `Reviews were pulled from Steam on ${dateLong(g.collected)}. The page reads the saved files and fetches nothing new.`),
+    el("p", {}, `Reviews were pulled from Steam on ${g.collected ? dateLong(g.collected) : "the latest run"}. Use "Fetch & process" to pull incremental updates from Steam, or "+ Add game" to track another Steam App ID.`),
     el("p", {}, `Weeks are 7-day bins counted from the update day (weekly_topics.py).${partial}`),
     el("p", {}, `Alert rule (alert_rule.py): a topic is flagged when its complaint share is at least ${r.ratio} times its mean over up to ${r.history} earlier full weeks, ` +
       `at least ${Math.round(r.min_rise * 100)} points above that mean, and carried by at least ${r.min_count} negative reviews. ` +
       `It stands out when its share of the negative reviews also grew at least ${r.stand_out} times. Rank 1 is the complaint to pass on first.`),
     el("p", {}, "Helpful votes were counted on the pull date, so older reviews had more time to collect them. " +
-      "Steam returns each review as last edited. \"Edited later\" marks reviews changed more than a day after they were written."),
+      "Steam returns each review as last edited. 'Edited later' marks reviews changed more than a day after they were written."),
     el("p", {}, "Data from the Steam Web API, by Valve. Not endorsed by Valve. Reviewer Steam IDs were dropped at collection."),
   );
 }
