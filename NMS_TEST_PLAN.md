@@ -11,11 +11,13 @@ Do the two alert rules, frozen as they are after the Helldivers 2 work, point at
 
 Both are scored once on their outputs for No Man's Sky. Neither is changed, re-run with other settings or re-tuned after the scores are seen.
 
+Amended 11 Dec 2026, before any coding: the ground truth is drafted by Claude and checked by two people, the same procedure as for Helldivers 2 (see `BACKTEST_HD2.md`). The first version named Casper as coder.
+
 ## Blinding
 
-- The ground truth is coded by Casper and checked independently by Nicolai. Neither has seen any No Man's Sky alert, and neither opens `outputs/nms_alerts.csv`, `outputs/nms_monitor_*` or the dashboard's No Man's Sky view until the ground truth is committed.
-- Viktor and David have seen or produced those outputs, so they do not code or check, and they do not discuss No Man's Sky alerts with the coders until then.
-- Coding uses only the text of the Steam posts (`data/raw/nms_news.jsonl.gz`) and `TOPICS.md`.
+- The ground truth is drafted by Claude (an AI assistant) from the post text, then checked independently by Casper and by Nicolai, as the Helldivers 2 ground truth was. None of the three has seen any No Man's Sky alert, and none opens `outputs/nms_alerts.csv`, `outputs/nms_monitor_*` or the dashboard's No Man's Sky view until the ground truth is committed.
+- Viktor and David have seen or produced those outputs, so they do not draft or check, and they do not discuss No Man's Sky alerts with the checkers until then.
+- Drafting and checking use only the text of the Steam posts (`data/raw/nms_news.jsonl.gz`) and `TOPICS.md`.
 
 ## Versions
 
@@ -44,7 +46,7 @@ A known limit: Steam's launch posts for the big updates are short and may link t
 - **listed:** a topic that appears only in the body.
 - Each row quotes the text that supports it.
 
-Nicolai checks every row (quote found, topic fits) and looks for missing changes, without seeing Casper's reasons first. Agreement is reported. Disagreements are settled by discussion and recorded in the file's history.
+Casper and Nicolai each check every draft row (quote found, topic fits, role right) and look for missing changes, independently of each other. The draft lists its judgement calls, and each checker answers them. Agreement with the draft and between the checkers is reported. Disagreements are settled by discussion and recorded in the file's history. The report states that the draft was made with an AI assistant and checked by two people, for both games.
 
 ## Scoring (fixed now)
 
@@ -68,7 +70,8 @@ The scores of both rules against chance, whatever they are, in the report and on
 | Day | Step | Who |
 |---|---|---|
 | 1 | Agree on and commit this protocol; pull the post text | team, Casper |
-| 2–3 | Code the ground truth; independent check | Casper, Nicolai |
+| 2 | Draft the ground truth | Claude |
+| 2–3 | Independent checks | Casper, Nicolai |
 | 3 | Commit the ground truth | Casper |
 | 4 | Score both rules once | Casper |
 | 5 | Write-up, report section, slides | Casper |
