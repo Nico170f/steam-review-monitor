@@ -1,0 +1,125 @@
+version,date,kind,topic,role,source,evidence
+foundation,2016-11-27,major,content_depth,headline,Steam post,three game modes ... base building ... The third key update in Foundation are Freighters
+foundation,2016-11-27,major,survival_onboarding,headline,Steam post,Survival mode pits players against a more brutal environment where merely staying alive is a challenge in itself
+foundation,2016-11-27,major,grind,listed,Steam post,Creative mode ... without any resource requirements; automated mining harvesters; stackable products
+foundation,2016-11-27,major,controls_ui,listed,Steam post,a new intelligent quick access menu
+foundation,2016-11-27,major,save_progress,listed,Steam post,save points (essential for survival mode)
+1.12,2016-12-07,patch,crashes,headline,Steam post,Fixed a number of rare crashes; SLI ... disable TAA and the game should run; Running the game via the .exe file should no longer give Steam Init errors
+1.12,2016-12-07,patch,bugs,headline,Steam post,prevented NPCs from giving you mission critical dialogue; core items to be transferred from exosuit inventory to starship inventory; underwater buildings could spawn without doors
+1.12,2016-12-07,patch,controls_ui,listed,Steam post,Allowed remapping of the build menu and quick menu commands to support Azerty keyboards
+1.13,2016-12-12,patch,bugs,headline,Steam post,Fixed a bug that would make the player character small; Fixed the instantaneous death loop ... in survival mode; Removed duplicated planets from discoveries menu
+1.13,2016-12-12,patch,controls_ui,listed,Steam post,"Fix for steam controller not being able to warp; Removed up, down, left, right as quick menu navigation keys"
+1.13,2016-12-12,patch,combat,listed,Steam post,Space battles will now vary in size more and players should see bigger battles
+1.13,2016-12-12,patch,crashes,listed,Steam post,Fixed some rare crashes
+1.3,2017-08-11,major,content_depth,headline,Steam post,30 hours of branching story and deeper lore; Procedurally generated guild missions; Increased biome variety and Rare exotic biomes
+1.3,2017-08-11,major,grind,headline,Steam post,"Much deeper interstellar trading; Star Systems have varying wealth, conflict and economies"
+1.3,2017-08-11,major,combat,headline,Steam post,"Overhauled Space combat controls, weapons and AI"
+1.3,2017-08-11,major,controls_ui,headline,Steam post,Galaxy map and many other UI improvements
+1.3,2017-08-11,major,multiplayer,headline,Steam post,Joint exploration; see and communicate with up to 16 other travellers and explore the universe together
+1.31,2017-08-13,patch,crashes,headline,Steam post,crash when accessing the galactic map; crash ... when pinning certain tech; crash ... attempt to save the game
+1.31,2017-08-13,patch,save_progress,listed,Steam post,Fixed a crash which occurs when players with particularly long play-throughs attempt to save the game
+1.31,2017-08-13,patch,bugs,listed,Steam post,guild missions not crediting correctly
+1.32,2017-08-17,patch,bugs,headline,Steam post,Players who had previously learned all alien words are now able to progress through the story; base NPCs to stop responding; prevents some players from progressing when sent to an Atlas station
+1.32,2017-08-17,patch,grind,listed,Steam post,"The power of Analysis Visor upgrades has been significantly improved, resulting in much higher rewards"
+1.32,2017-08-17,patch,crashes,listed,Steam post,Fixed some rare crashes
+1.33,2017-08-22,patch,bugs,headline,Steam post,player bases were given the name “Unknown Base”; players could become stuck in the final atlas station; missions can send you to depot which has already been destroyed
+1.33,2017-08-22,patch,controls_ui,listed,Steam post,Added joypad and keyboard controls for switching between inventories; Improved UI error messages; Improved ship speed output on ship HUD
+1.33,2017-08-22,patch,save_progress,listed,Steam post,Reduced cases where terrain editing changes are lost when reloading a save; upgrading from a previous save would cause player bases to be floating or underground
+1.33,2017-08-22,patch,grind,listed,Steam post,S-class ships having incorrect pricing and numbers of slots; Improved pricing of base building parts in normal mode
+1.33,2017-08-22,patch,survival_onboarding,listed,Steam post,Increased guidance for finding Convergence Cubes; Reduced difficulty of the final armourer mission
+1.33,2017-08-22,patch,localisation,listed,Steam post,Fixed crash in string translation; Fixed occasional hang in displaying some multi-byte characters
+1.33,2017-08-22,patch,crashes,listed,Steam post,Fixed very occasional crash in rendering; occasional crash relating to destructible objects
+1.34,2017-08-25,patch,bugs,headline,Steam post,Fixed responses made to Artemis and Apollo; Prevented players being blocked from progressing ... story portal; glyphs not to be awarded correctly
+1.34,2017-08-25,patch,save_progress,listed,Steam post,large numbers of portal visits would be added to save files ... impeding the ability to save the game
+1.34,2017-08-25,patch,controls_ui,listed,Steam post,Allowed scrolling of names on the discovery page; Improved ordering of icons on the galactic map
+1.35,2017-09-01,patch,controls_ui,headline,Steam post,"quality of life tweaks; Each individual ship now has procedural handling; Improved transferring items between inventories; Improved user interface navigation using Q, E, W, S and A and D keys"
+1.35,2017-09-01,patch,bugs,headline,Steam post,while also fixing some of the remaining issues you've reported to us; It's no longer possible to lose the Atlas Path by using a black hole
+1.35,2017-09-01,patch,grind,listed,Steam post,It's now possible to craft multiples of the same product at once; Reduced the amount of resource required to repair tech in Survival mode
+1.35,2017-09-01,patch,save_progress,listed,Steam post,Fixed an issue preventing players with very long play times being able to save
+1.35,2017-09-01,patch,combat,listed,Steam post,Balanced the damage potential of the Scatter Blaster upgrade
+1.35,2017-09-01,patch,crashes,listed,Steam post,Fixed some rare crashes
+1.37,2017-09-15,patch,controls_ui,headline,Steam post,"a new ship control scheme for mouse & keyboard players, an upload all discoveries option"
+1.37,2017-09-15,patch,grind,headline,Steam post,improved trade prices; Improved pricing of freighters and freighter trade-in values; Increased tech fragment rewards
+1.37,2017-09-15,patch,bugs,listed,Steam post,Fixed an issue where some players did not receive all of the portal glyphs; Fixed an issue that caused players to skip certain Atlas Stations
+1.37,2017-09-15,patch,combat,listed,Steam post,Added a penalty to standing for killing civilian ships
+1.37,2017-09-15,patch,survival_onboarding,listed,Steam post,Improved planet temperature ranges; Improved storms on lush planets
+1.37,2017-09-15,patch,performance,listed,Steam post,Reduced FPS when the game is not in focus
+1.51,2018-07-26,patch,crashes,headline,Steam post,Fixed a crash caused by memory corruption; a crash in the animation system; a crash when saving on a freighter; crash in geometry streaming
+1.51,2018-07-26,patch,save_progress,listed,Steam post,players who saved after partially repairing some items of technology would be unable to load that savegame; upgrade modules ... would not be saved correctly
+1.51,2018-07-26,patch,bugs,listed,Steam post,freighter bases would be in the wrong position; portable refiners placed near each other would share inventories
+1.51,2018-07-26,patch,performance,listed,Steam post,Fixed a number of memory leaks; Improvements to texture caching for AMD GPUs
+1.51,2018-07-26,patch,multiplayer,listed,Steam post,warping in multiplayer could cause players to spawn on a planet rather than in space
+1.51,2018-07-26,patch,survival_onboarding,listed,Steam post,Added a tutorial mission to guide players through the restoration of their old base; unable to warp during the antimatter stage of the tutorial
+1.51,2018-07-26,patch,grind,listed,Steam post,Granted players nanites when they dismantle their Obsolete Technology
+1.51,2018-07-26,patch,controls_ui,listed,Steam post,new controls were missing from the controls page
+1.52,2018-07-27,patch,bugs,headline,Steam post,incorrect item in the repair interaction; wrong animations; freighters incorrectly reported they did not have enough fuel to warp
+1.52,2018-07-27,patch,save_progress,listed,Steam post,Fixed an issue that will restore more savegames for players who saved with partially repaired tech
+1.52,2018-07-27,patch,crashes,listed,Steam post,Fixed a crash in the base-building system; Prevented occasional crash in animation
+1.52,2018-07-27,patch,performance,listed,Steam post,reduced memory footprint of physics; Reduce memory footprint of planetary textures from space
+1.53,2018-08-02,patch,bugs,headline,Steam post,Galactic Commission missions that involved freighters; ships docked aboard a freighter; jettisoned into space after warping
+1.53,2018-08-02,patch,save_progress,listed,Steam post,invalid characters could cause saves to fail to load; Fix to restore savegames for players affected by a specific issue with freighter expeditions
+1.53,2018-08-02,patch,crashes,listed,Steam post,Fix for an occasional white screen crash during loading; Memory optimisations to improve stability
+1.53,2018-08-02,patch,multiplayer,listed,Steam post,fleet tutorial in multiplayer; warping aboard another player's freighter
+1.53,2018-08-02,patch,localisation,listed,Steam post,"Improvements for text translations, especially Japanese"
+1.53,2018-08-02,patch,grind,listed,Steam post,Fixed a number of incorrect prices
+1.54,2018-08-07,patch,crashes,headline,Steam post,Fix for crash while reloading mission markers from save; Fix for occasional crash when looking up data about substances in UI pages
+1.54,2018-08-07,patch,save_progress,listed,Steam post,"invalid characters could be inserted into a save, causing it to fail to load"
+1.54,2018-08-07,patch,performance,listed,Steam post,lockless small block allocator for physics to reduce memory footprint
+1.57,2018-08-17,patch,crashes,headline,Steam post,highest priority stability issues; crash related to creatures; crash related to terrain generation; PC shader compilation ... crash
+1.57,2018-08-17,patch,bugs,headline,Steam post,as well as gameplay fixes and improvements; base NPC workers to become unresponsive; damaged frigates from being completely repaired
+1.57,2018-08-17,patch,performance,listed,Steam post,Various performance improvements; 30% improvement to initial game load; boost performance on lower spec PCs
+1.57,2018-08-17,patch,combat,listed,Steam post,Pulse Engine to escape between waves of Sentinel space fighters; Improved target locking for ship PvP; increased the damage dealt by biological horrors
+1.57,2018-08-17,patch,controls_ui,listed,Steam post,HUD would prompt to mark icons; Improved the mapping of the Steam Controller
+1.57,2018-08-17,patch,grind,listed,Steam post,Substantially increased the length of time fuel lasts in the hydroponic trays
+1.57,2018-08-17,patch,survival_onboarding,listed,Steam post,Increased the visibility of underground toxic hazards
+1.57,2018-08-17,patch,multiplayer,listed,Steam post,Mining Beam and other weapon effects displayed the wrong colour in multiplayer
+1.59,2018-09-07,patch,bugs,headline,Steam post,Patch 1.59 is live on all platforms today and has a number of critical fixes; portals to close and not lead players back
+1.59,2018-09-07,patch,content_depth,headline,Steam post,It also introduces the new items to the Quicksilver Synthesis Bot; request their assistance in documenting the changes
+1.59,2018-09-07,patch,save_progress,listed,Steam post,discoveries to stop saving; players with corrupt saves would be recovered but have no ship
+1.59,2018-09-07,patch,crashes,listed,Steam post,players could become stuck on a black screen
+1.59,2018-09-07,patch,controls_ui,listed,Steam post,some slots hidden by other UI elements
+1.60,2018-09-20,patch,content_depth,headline,Steam post,notably the new features we previewed: customise the player's body shape; new Quicksilver Synthesis Bot items; new attack behaviours to the Biological Horrors
+1.60,2018-09-20,patch,controls_ui,headline,Steam post,Enabled quick menu keybinding for PC players
+1.60,2018-09-20,patch,multiplayer,headline,Steam post,Fixed an issue that could prevent other players' bases from downloading while exploring; Added text chat functionality to Orb multiplayer on PC
+1.60,2018-09-20,patch,bugs,headline,Steam post,It includes a large list of fixes and improvements
+1.60,2018-09-20,patch,crashes,listed,Steam post,crash in base building; crash in the main menu; crash in the inventory system; a number of miscellaneous crashes
+1.60,2018-09-20,patch,survival_onboarding,listed,Steam post,Dying after falling into space no longer removes items from your inventory
+1.60,2018-09-20,patch,combat,listed,Steam post,ricochet projectiles not to damage some objects; too few predators to be interested in hunting the player
+1.60,2018-09-20,patch,performance,listed,Steam post,optimisations to the audio system; a number of additional general optimisations
+1.60,2018-09-20,patch,save_progress,listed,Steam post,technology to vanish when being repaired
+1.60,2018-09-20,patch,grind,listed,Steam post,value of repaired ships + weapons to be too low when trading in
+1.61,2018-09-27,patch,bugs,headline,Steam post,addresses a few high priority issues; build menu would occasionally switch to the quick menu; multiple mission markers
+1.61,2018-09-27,patch,content_depth,headline,Steam post,introduces the Space Anomaly's next community research mission; exclusive collectibles
+1.61,2018-09-27,patch,crashes,listed,Steam post,Fixed a crash in the quick menu
+1.61,2018-09-27,patch,localisation,listed,Steam post,Improved some translated text
+dev_update_5,2018-10-05,patch,content_depth,headline,Steam post,"a large update focused on improving and extending planetary exocraft! A brand new exocraft ... the Pilgrim; upgrade modules; paint, decals"
+dev_update_5,2018-10-05,patch,multiplayer,headline,Steam post,Multiplayer racing has been fixed
+dev_update_5,2018-10-05,patch,grind,headline,Steam post,"inventory sizes have been increased, and summoning has been made easier"
+dev_update_5,2018-10-05,patch,bugs,listed,Steam post,Delivery missions to require the wrong substance; Exocraft could not mine terrain resources
+dev_update_5,2018-10-05,patch,crashes,listed,Steam post,crash related to the Quick Menu; crash in AI ship behaviour; crash in the terrain system
+dev_update_5,2018-10-05,patch,performance,listed,Steam post,Improved the performance of terrain tessellation on PC; poor performance on the Discoveries menu; excess memory usage on some AMD systems
+dev_update_5,2018-10-05,patch,combat,listed,Steam post,players could not lose a 5-Star wanted level; Blaze Javelin from firing while zoomed in
+dev_update_5,2018-10-05,patch,controls_ui,listed,Steam post,Expanded the Exocraft Quick Menu options; speedometer display to the HUD
+dev_update_5,2018-10-05,patch,save_progress,listed,Steam post,frigate cargo would be lost; player position being saved incorrectly
+beyond,2019-08-15,major,vr,headline,Steam post,Virtual Reality support; VR user Interface; VR user interactions; VR controller support
+beyond,2019-08-15,major,multiplayer,headline,Steam post,16-32 multiplayer; Multiplayer missions; Ambient multiplayer; A new social hub
+beyond,2019-08-15,major,content_depth,headline,Steam post,New traveller NPCs; Alien Languages; New alien encounters; Creature taming/riding/milking; Cooking & Recipes
+beyond,2019-08-15,major,performance,headline,Steam post,Optimisation; Vulkan; PC graphics options
+beyond,2019-08-15,major,controls_ui,headline,Steam post,Discovery Page overhaul; Expanded controller support; First person exocraft driving
+beyond,2019-08-15,major,grind,headline,Steam post,Technology trees; Gameplay Balance
+dev_update_2,2019-09-18,patch,bugs,headline,Steam post,still working intensely to address high-priority issues; Fixed a number of mission flow issues in standard Nexus missions
+dev_update_2,2019-09-18,patch,content_depth,headline,Steam post,we also have a larger feature to announce: a community event ... Encrypted Missions ... a full suit of Vy'keen-style armour
+dev_update_2,2019-09-18,patch,grind,listed,Steam post,Increased the reward from standard Nexus missions; Increased the stack multiplier on a significant number of products
+dev_update_2,2019-09-18,patch,performance,listed,Steam post,Introduced a number of PC VR rendering optimisations; general PC optimisations
+dev_update_2,2019-09-18,patch,vr,listed,Steam post,Blaze Javelin not to work in VR
+dev_update_2,2019-09-18,patch,controls_ui,listed,Steam post,control conflict issues when plugging multiple gamepads; stuttering issues when using mouselook on the Steam controller
+dev_update_2,2019-09-18,patch,crashes,listed,Steam post,workaround to prevent a crash bug in older AMD drivers; inventory-related crashes; rare networking crash
+dev_update_2,2019-09-18,patch,multiplayer,listed,Steam post,automatic chat messages when transferring items to players not in your current group
+dev_update_2,2019-09-18,patch,localisation,listed,Steam post,Various localised text improvements
+expeditions,2021-03-31,major,content_depth,headline,Steam post,EXPEDITIONS ... a seasonal and community focused mode; MILESTONES AND PHASES; MISSION OVERHAUL; EXCLUSIVE NEW REWARDS; SEASONS
+expeditions,2021-03-31,major,multiplayer,headline,Steam post,gives travellers a whole new way to explore together; SHARED EXPEDITIONS; RENDEZVOUS POINTS
+expeditions,2021-03-31,major,controls_ui,headline,Steam post,UI AND HUD OVERHAUL - The in-game HUD has been completely refreshed
+expeditions,2021-03-31,major,survival_onboarding,headline,Steam post,Improvements to early game balance ... the best time to get back into playing; a returning player looking for a fresh start
+expeditions,2021-03-31,major,combat,headline,Steam post,"From a new UI, to scanning capabilities, to combat enhancements"
+expeditions,2021-03-31,major,bugs,headline,Steam post,BUG FIXES AND PERFORMANCE
+expeditions,2021-03-31,major,performance,headline,Steam post,BUG FIXES AND PERFORMANCE
