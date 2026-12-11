@@ -41,6 +41,6 @@ Each checker works alone and does not see the other's answers. For each row in t
 | Checker | Date | Rows OK / 124 | Rows disputed (version, topic, why) | Missing rows proposed | Calls 1–11 (agree / alternative) |
 |---|---|---|---|---|---|
 | Casper | | | | | |
-| Nicolai | | | | | |
+| Nicolai | 11 Dec 2026 | 123 | Expeditions, `survival_onboarding`: headline → listed (no reason given) | None (read all posts) | Agree with 1–9 and 11. Call 10: alternative (listed) for `survival_onboarding`, agree on `combat` |
 
 Agreement and the final changes go in `BACKTEST_NMS.md` when scoring is done.
