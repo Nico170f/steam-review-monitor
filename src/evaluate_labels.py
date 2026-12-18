@@ -1,7 +1,7 @@
 """Compare the hand labels with the keyword topic labels of one game's codebook.
 
-    .venv/bin/python evaluate_labels.py --game hd2     # Helldivers 2, topics_hd2.py
-    .venv/bin/python evaluate_labels.py --game nms     # No Man's Sky, topics.py (default)
+    .venv/bin/python src/evaluate_labels.py --game hd2     # Helldivers 2, topics_hd2.py
+    .venv/bin/python src/evaluate_labels.py --game nms     # No Man's Sky, topics.py (default)
 
 Reads  data/labels/<prefix>_labels.csv              (hand labels, see data/labels/LABELING_GUIDE.md)
        data/labels/<prefix>_labels_second.csv       (optional, second labeler on the double_label rows)

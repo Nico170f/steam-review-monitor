@@ -1,7 +1,7 @@
 """Weekly topic series and the negative-share baseline, the input for the alert rule and the backtest.
 
-    .venv/bin/python weekly_topics.py              No Man's Sky, the five update windows
-    .venv/bin/python weekly_topics.py --game hd2   Helldivers 2, the 120-day window
+    .venv/bin/python src/weekly_topics.py              No Man's Sky, the five update windows
+    .venv/bin/python src/weekly_topics.py --game hd2   Helldivers 2, the 120-day window
 
 Reads  outputs/<game>_topic_labels.csv.gz (from label_reviews.py), the update list and news posts
 Writes outputs/<game>_weekly_baseline.csv  one row per week: reviews, negative share (the baseline),

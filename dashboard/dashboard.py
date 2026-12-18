@@ -1,7 +1,7 @@
 """Community manager dashboard for the Steam review monitor.
 
-    python3 dashboard.py                 serves http://127.0.0.1:8766
-    python3 dashboard.py --port 8800 --open
+    python3 dashboard/dashboard.py                 serves http://127.0.0.1:8766
+    python3 dashboard/dashboard.py --port 8800 --open
 
 Supports the built-in case-study games (Helldivers 2, No Man's Sky) plus any game added
 by Steam App ID from the UI ("+ Add game") or `pipeline.py --add-appid <appid>`.
@@ -33,15 +33,18 @@ from urllib.parse import parse_qs, urlparse
 
 import pandas as pd
 
-import alert_rule
-import clean_reviews
-import pipeline
-import topics
-import topics_hd2
-import weekly_topics
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(ROOT / "src"))  # the team scripts live in src/
 
-ROOT = Path(__file__).resolve().parent
-UI_FILE = ROOT / "dashboard_ui.html"
+import alert_rule  # noqa: E402
+import clean_reviews  # noqa: E402
+import pipeline  # noqa: E402
+import topics  # noqa: E402
+import topics_hd2  # noqa: E402
+import weekly_topics  # noqa: E402
+
+UI_FILE = HERE / "dashboard_ui.html"
 OUT = Path("outputs")  # relative, like the team scripts; main() changes to the project folder
 DAY = clean_reviews.DAY  # edited more than a day after it was written = edited later, as in clean_reviews.py
 
@@ -119,7 +122,7 @@ def check_alerts(key, weekly, baseline, alerts):
         pd.testing.assert_frame_equal(expected, alerts.reset_index(drop=True), check_dtype=False, atol=1e-4)
     except AssertionError:
         print(f"WARNING: outputs/{key}_alerts.csv differs from alert_rule.py on outputs/{key}_weekly_topics.csv. "
-              f"Rerun: python3 alert_rule.py --game {key}", file=sys.stderr, flush=True)
+              f"Rerun: python3 src/alert_rule.py --game {key}", file=sys.stderr, flush=True)
 
 
 def collected_on(key, custom_spec=None):
@@ -182,7 +185,7 @@ def load_game(key, custom_spec=None):
 
     labels_path = OUT / f"{key}_topic_labels.csv.gz"
     if not labels_path.exists():
-        raise RuntimeError(f"{labels_path} is missing; run pipeline.py --game {key} first")
+        raise RuntimeError(f"{labels_path} is missing; run src/pipeline.py --game {key} first")
     labels = pd.read_csv(labels_path)
     if key == "hd2":
         labels["window"] = "120 days"

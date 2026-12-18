@@ -1,13 +1,13 @@
 # No Man's Sky ground truth: draft and checks
 
-The draft is `data/nms_patch_topics.csv`: 124 rows for 22 versions (50 headline, 74 listed). Claude drafted it on 11 Dec 2026 from the Steam post text in `nms_patch_coding.md`, following `NMS_TEST_PLAN.md`. No alert or monitor output was read. A script confirmed that every quoted fragment appears in its post.
+The draft is `data/nms_patch_topics.csv`: 124 rows for 22 versions (50 headline, 74 listed). Claude drafted it on 11 Dec 2026 from the Steam post text in `nms_patch_coding.md`. No alert or monitor output was read. A script confirmed that every quoted fragment appears in its post.
 
 ## How the draft was coded
 
 - **Versions:** the 19 posts marked `version` in the coding sheet, plus Development Update 5 (Patch 1.63) and Development Update 2 (Patch 2.12), because both list changes shipped that day. The three posts with fewer than 7 days left in their window (1.38, Developer Update 6 and the Mass Effect post) are not coded. Neither is the NEXT launch.
 - **Headline:** a topic named in the post's intro or highlight list. If a post is only a list of fixes and its intro names no focus, the topic with the most items is headline. Two topics with about the same number of items are both headline.
 - **Listed:** a topic that appears only in the body.
-- **Mapping the changes to topics in `TOPICS.md`:**
+- **Mapping the changes to topics in `TOPICS_NMS.md`:**
   - New modes, story, missions, items and creatures → `content_depth`.
   - Economy, prices, rewards, resource costs and inventory space → `grind`.
   - Ship handling, key bindings, controllers, menus, HUD and the galaxy map → `controls_ui`.
@@ -60,4 +60,4 @@ Both checkers worked independently. Casper used the review page (`nms_check_tool
 | 5 | Expeditions `performance`, headline | remove | keep | removed |
 | 6 | Expeditions `survival_onboarding`, headline | headline | listed | listed |
 
-The final ground truth in `data/nms_patch_topics.csv` has 122 rows for 22 versions (47 headline, 75 listed). `check_nms_evidence.py` finds every quote in its post. It is now fixed: scoring is next, and the result goes in `BACKTEST_NMS.md`.
+The final ground truth in `data/nms_patch_topics.csv` has 122 rows for 22 versions (47 headline, 75 listed). `check_nms_evidence.py` finds every quote in its post. It is now fixed, and `score_nms.py` scores the rules against it.

@@ -1,6 +1,6 @@
 """Check that every evidence quote in the No Man's Sky ground truth appears in its Steam post.
 
-    python3 check_nms_evidence.py
+    python3 src/check_nms_evidence.py
 
 The evidence column joins fragments with ";" and shortens with "..."; each fragment must appear,
 word for word, in the post text of that version (data/labels/nms_patch_coding.md). Case, spacing

@@ -1,7 +1,7 @@
 """First profile of the Steam review sample (numbers for the proposal).
 
 Run from the project folder after collect_steam.py:
-  ../.venv/bin/python profile_sample.py
+  .venv/bin/python src/profile_sample.py
 Reads  data/raw/helldivers2_reviews_120d.jsonl.gz, data/helldivers2_weekly.csv, data/helldivers2_news.csv
 Writes outputs/sample_profile.json
 """

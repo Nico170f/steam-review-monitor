@@ -1,7 +1,7 @@
 """Draw the 200 reviews we label by hand for one game.
 
-    .venv/bin/python make_label_sample.py --game hd2     # Helldivers 2
-    .venv/bin/python make_label_sample.py --game nms     # No Man's Sky NEXT window (default)
+    .venv/bin/python src/make_label_sample.py --game hd2     # Helldivers 2
+    .venv/bin/python src/make_label_sample.py --game nms     # No Man's Sky NEXT window (default)
 
 The sample is stratified by period (before/after the game's key update), language
 (English/Simplified Chinese/other) and verdict (negative/positive); the quotas are in games.py.

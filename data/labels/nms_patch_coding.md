@@ -1,6 +1,6 @@
 # No Man's Sky coding sheet
 
-Built from the Steam post text only. Code each version in `nms_patch_coding.csv` (rules in `NMS_TEST_PLAN.md`, topics in `TOPICS.md`). Do not open any No Man's Sky alert output.
+Built from the Steam post text only. Code each version in `nms_patch_coding.csv` (topics in `TOPICS_NMS.md`). Do not open any No Man's Sky alert output.
 
 ## foundation · Foundation · 2016-11-27 · version
 

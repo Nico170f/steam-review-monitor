@@ -5,8 +5,8 @@ This is the discovery step behind the codebooks in topics.py (No Man's Sky) and 
 reviews behind them, then write the topics by hand.
 
 Run from the project folder:
-  .venv/bin/python explore_topics.py          No Man's Sky, all five windows
-  .venv/bin/python explore_topics.py hd2      Helldivers 2
+  .venv/bin/python src/explore_topics.py          No Man's Sky, all five windows
+  .venv/bin/python src/explore_topics.py hd2      Helldivers 2
 Reads  data/raw/nms_reviews_<update>.jsonl.gz or data/raw/helldivers2_reviews_120d.jsonl.gz
 Writes outputs/nmf_topics.txt or outputs/nmf_topics_hd2.txt
 """

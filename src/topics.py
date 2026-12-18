@@ -4,7 +4,7 @@ Each topic is a complaint area a community manager can route to one team. A revi
 several topics, or none. Topics are found with keyword patterns for English and Simplified
 Chinese, the two biggest review languages (about 60% and 20% of the NEXT window). Other
 languages are not labelled. The topics came from reading the NMF groups in
-outputs/nmf_topics.txt and samples of the reviews behind them. TOPICS.md defines each topic
+outputs/nmf_topics.txt and samples of the reviews behind them. TOPICS_NMS.md defines each topic
 (what counts, what does not) for hand labelling.
 
 Patterns aim at complaints, not mentions. Words that come up in praise as often as in complaints

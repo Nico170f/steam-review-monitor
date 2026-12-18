@@ -1,9 +1,9 @@
 """Backtest the weekly topic alerts against the Helldivers 2 patch notes.
 
-    .venv/bin/python backtest.py                    reviews dated by their last edit (default)
-    .venv/bin/python backtest.py --date created     reviews dated by when they were first posted
-    .venv/bin/python backtest.py --series team      on the team's weekly series from weekly_topics.py
-    .venv/bin/python backtest.py --rule team        the team's alert rule (alert_rule.py) on the team
+    .venv/bin/python src/backtest.py                    reviews dated by their last edit (default)
+    .venv/bin/python src/backtest.py --date created     reviews dated by when they were first posted
+    .venv/bin/python src/backtest.py --series team      on the team's weekly series from weekly_topics.py
+    .venv/bin/python src/backtest.py --rule team        the team's alert rule (alert_rule.py) on the team
                                                     series: the pipeline the dashboard shows
 
 Primary outcome (fixed in the proposal): for how many updates does the top alert in the week of
