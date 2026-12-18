@@ -208,4 +208,21 @@ The negative-share baseline fires in the anti-cheat week too, but can't say whic
 it. Weighting by votes or playtime gives the same hits and adds false alarms (5 and 2 quiet-week
 alerts against 0), so the rule runs unweighted.
 
+### Dashboard
+
+```bash
+python3 dashboard.py                    # http://127.0.0.1:8766 (use .venv/bin/python outside the venv)
+python3 dashboard.py --port 8800 --open
+```
+
+The community manager opens it once a week to decide which complaint topics go to the developers, which get a public answer and which to keep watching. You pick a game (for No Man's Sky also one of the five update windows), a weighting and a week. The page opens on week 0, the week of the key update. For that week it shows:
+
+- the weekly negative share and the complaint share of up to three topics, with the update dates from `data/helldivers2_updates.csv` and `data/nms_updates.csv` drawn as lines
+- the week's alerts from `alert_rule.py` in rank order, each with its most helpful negative reviews from that week. Topics that only follow the overall mood are folded away under the ones that stand out
+- every topic's complaint share that week and the week before, with its keyword precision from the hand labels
+
+The dashboard does not compute its own numbers. It reads `outputs/<game>_weekly_baseline.csv`, `_weekly_topics.csv`, `_alerts.csv`, `_topic_labels.csv.gz`, `_label_eval.json` and `_label_eval_topics.csv`, so run those scripts first. At start-up it runs `alert_rule.flags()` on the weekly series and prints a warning if `_alerts.csv` no longer matches. Weeks are the 7-day bins from `weekly_topics.py`, and partial weeks at the edge of a window are left out, as in the alert rule. The example reviews for a topic are the negative, labelled reviews with that topic in the week's bin, so their count equals `negative_with_topic`.
+
+It needs only the standard library and pandas, and it loads no CDN. The Helldivers 2 and No Man's Sky reviews are frozen: the report, the backtest and `monitor.py` were run on them, so the page never pulls them again. "+ Add game" (or `python3 pipeline.py --add-appid <id>`) tracks another Steam game, and "Fetch & process" pulls that game's newest reviews. `pipeline.py` labels an added game with the team's own code (the codebook's `label()` and `vote_weight()` as in `label_reviews.py`, then `weekly_topics.series()` and `alert_rule.flags()`). It uses the No Man's Sky codebook, which has not been checked against hand labels for any other game, and it stops the series before the day of the last pull, whose reviews are incomplete. If no update date is given, week 0 is only a reference date. `python3 pipeline.py --game hd2` re-runs the scripts for a case-study game without fetching. Review IDs and Steam IDs never reach the page. The JSON endpoints are `/api/meta`, `/api/series?game=hd2&window=120 days&weighting=none`, `/api/reviews?game=hd2&window=120 days&week=0&topic=anti_cheat`, `POST /api/games` and `POST /api/refresh?game=<added game>`.
+
 Tested with Python 3.14.7, pandas 3.0.6 and matplotlib 3.11.2 on macOS.
