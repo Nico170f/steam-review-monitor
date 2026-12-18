@@ -103,7 +103,7 @@ def load_game_data(key):
         eval_summary = read_json_safe(OUT / "nms_label_eval.json", {})
         eval_topics = read_csv_records(OUT / "nms_label_eval_topics.csv")
         profile = read_json_safe(OUT / "nms_profile.json", [])
-        topics_md = ROOT / "TOPICS.md"
+        topics_md = ROOT / "TOPICS_NMS.md"
         title = "No Man's Sky"
         appid = 275850
         subtitle = "Comparison game · 5 update windows"

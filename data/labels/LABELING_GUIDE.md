@@ -5,7 +5,7 @@ The hand labels are our ground truth. We use them to measure precision and recal
 | Game | `--game` | Topics defined in | Keyword patterns | Files in this folder | Status |
 |---|---|---|---|---|---|
 | Helldivers 2 (main case) | `hd2` | `TOPICS_HD2.md` | `topics_hd2.py` | `hd2_label_sample.csv`, `hd2_labels.csv`, `hd2_labels_second.csv` | To label |
-| No Man's Sky (comparison game) | `nms` | `TOPICS.md` | `topics.py` | `next_label_sample.csv`, `next_labels.csv`, `next_labels_second.csv` | Done |
+| No Man's Sky (comparison game) | `nms` | `TOPICS_NMS.md` | `topics.py` | `next_label_sample.csv`, `next_labels.csv`, `next_labels_second.csv` | Done |
 
 Read the game's TOPICS file before you start and keep it open while labeling. Every command below takes `--game`; without it, the scripts use No Man's Sky.
 

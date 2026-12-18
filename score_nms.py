@@ -1,4 +1,4 @@
-"""Score both frozen alert rules once on No Man's Sky, as fixed in NMS_TEST_PLAN.md.
+"""Score both frozen alert rules once on No Man's Sky.
 
     .venv/bin/python score_nms.py
 

@@ -3,7 +3,7 @@
     .venv/bin/python monitor.py --game hd2   Helldivers 2
     .venv/bin/python monitor.py              No Man's Sky (each update window on its own)
 
-Why a second version. The backtest (BACKTEST_HD2.md) found that the weekly rule in alert_rule.py
+Why a second version. The Helldivers 2 backtest (backtest.py) found that the weekly rule in alert_rule.py
 reacted to 1 of 9 Helldivers 2 updates, and named the causes: a ratio test goes blind after one big
 wave (a 2x rise cannot be reached from a high base), weekly bins merge events days apart, only rises
 count so a fix that worked looks like a miss, reviews dated by creation leak text from later edits,

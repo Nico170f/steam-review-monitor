@@ -1,10 +1,10 @@
-"""Review page for checking the No Man's Sky ground truth (see NMS_TEST_PLAN.md).
+"""Review page for checking the No Man's Sky ground truth.
 
     python3 make_nms_check_tool.py
     open data/labels/nms_check_tool.html
 
 Builds one self-contained HTML page from the post text (data/labels/nms_patch_coding.md), the draft
-(data/nms_patch_topics.csv) and the topic definitions (TOPICS.md). It reads no alert output.
+(data/nms_patch_topics.csv) and the topic definitions (TOPICS_NMS.md). It reads no alert output.
 For each version the page shows the post with every quote highlighted next to the draft rows. The
 checker marks each row, answers the judgement calls and adds missing rows; answers are kept in the
 browser under the checker's name and exported as a CSV to send in.
@@ -16,7 +16,7 @@ from pathlib import Path
 
 POSTS = Path("data/labels/nms_patch_coding.md")
 TRUTH = Path("data/nms_patch_topics.csv")
-TOPICS = Path("TOPICS.md")
+TOPICS = Path("TOPICS_NMS.md")
 OUT = Path("data/labels/nms_check_tool.html")
 
 # The judgement calls in data/labels/nms_patch_check.md, by version.

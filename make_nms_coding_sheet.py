@@ -1,11 +1,11 @@
-"""Coding sheet for the No Man's Sky ground truth (see NMS_TEST_PLAN.md).
+"""Coding sheet for the No Man's Sky ground truth.
 
     python3 make_nms_coding_sheet.py
 
 Built from the Steam post text only (data/raw/nms_news.jsonl.gz); it reads no alert output.
 Writes data/labels/nms_patch_coding.md   one section per candidate post, with its cleaned text, to read
        data/labels/nms_patch_coding.csv  one row per candidate, to fill in: is_version, and for each
-                                         topic in TOPICS.md "headline", "listed" or empty, plus a quote
+                                         topic in TOPICS_NMS.md "headline", "listed" or empty, plus a quote
 """
 import csv
 import datetime as dt
@@ -80,7 +80,7 @@ def main():
 
     rows, md = [], ["# No Man's Sky coding sheet", "",
                     "Built from the Steam post text only. Code each version in `nms_patch_coding.csv` "
-                    "(rules in `NMS_TEST_PLAN.md`, topics in `TOPICS.md`). Do not open any No Man's Sky alert output.", ""]
+                    "(topics in `TOPICS_NMS.md`). Do not open any No Man's Sky alert output.", ""]
     for window, vid, titles, status in CANDIDATES:
         found = [posts[t] for t in titles]
         d = min(day(p) for p in found)

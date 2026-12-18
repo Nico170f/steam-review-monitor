@@ -10,11 +10,9 @@ dashboard for a game studio's community manager.
 
 ## Documents
 
-- [Final presentation](docs/Business%20Intelligence%20Final.pptx)
-- [Progress presentation](docs/Business%20Intelligence%20Progress.pptx)
+- [Final presentation](docs/Business%20Intelligence%20Final.pdf)
+- [Progress presentation](docs/Business%20Intelligence%20Progress.pdf)
 - [Proposal](docs/Business%20Intelligence%20Proposal.pdf)
-- [Backtest and error analysis, Helldivers 2](BACKTEST_HD2.md)
-- [Out-of-sample test, No Man's Sky](BACKTEST_NMS.md)
 
 ## Quick start
 
@@ -52,9 +50,7 @@ tabs:
 | `data/` | weekly review counts, Steam news lists, update lists and the two ground-truth files (`helldivers2_patch_topics.csv`, `nms_patch_topics.csv`) |
 | `data/labels/` | hand-label samples, both labellers' files, adjudicated labels, the labelling guide, and the No Man's Sky ground-truth check |
 | `outputs/` | everything the scripts write: topic labels, weekly series, alerts, monitor output, evaluations, figures |
-| `TOPICS_HD2.md`, `TOPICS.md` | topic definitions for Helldivers 2 and No Man's Sky |
-| `BACKTEST_HD2.md` | backtest and error analysis on Helldivers 2 |
-| `NMS_TEST_PLAN.md`, `BACKTEST_NMS.md` | protocol and result of the No Man's Sky test |
+| `TOPICS_HD2.md`, `TOPICS_NMS.md` | topic definitions for Helldivers 2 and No Man's Sky |
 
 ## Pipeline
 
@@ -210,7 +206,6 @@ hits if the top alert were a random topic.
 
 The negative-share baseline fires in the anti-cheat week too, but can't say which topic caused
 it. Weighting by votes or playtime gives the same hits and adds false alarms (5 and 2 quiet-week
-alerts against 0), so the rule runs unweighted. The full analysis, including why each version was
-hit or missed, is in `BACKTEST_HD2.md` and `BACKTEST_NMS.md`.
+alerts against 0), so the rule runs unweighted.
 
 Tested with Python 3.14.7, pandas 3.0.6 and matplotlib 3.11.2 on macOS.

@@ -1,6 +1,6 @@
 # Topic definitions: Helldivers 2
 
-The 14 complaint topics for Helldivers 2 reviews. The keyword patterns for each topic are in `topics_hd2.py`. This file says what each topic means, so hand labels and keyword labels measure the same thing. The general rules are the same as for No Man's Sky (`TOPICS.md`).
+The 14 complaint topics for Helldivers 2 reviews. The keyword patterns for each topic are in `topics_hd2.py`. This file says what each topic means, so hand labels and keyword labels measure the same thing. The general rules are the same as for No Man's Sky (`TOPICS_NMS.md`).
 
 The review window is 19 Jul to 16 Nov 2026. Most of the negative reviews in it came after the switch to Easy Anti-Cheat (EAC) on 20 Oct 2026, which broke most mods. Chinese reviews use nicknames: 箭头 is Arrowhead, 小蓝熊 or 蓝熊 is Easy Anti-Cheat, and 债券 are warbonds.
 

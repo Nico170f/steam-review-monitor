@@ -13,7 +13,7 @@ GAMES = {
         "name": "No Man's Sky",
         "raw": "data/raw/nms_reviews_next.jsonl.gz",
         "codebook": "topics",            # module with NAMES, INFO, LANGS and label()
-        "topics_md": "TOPICS.md",
+        "topics_md": "TOPICS_NMS.md",
         "update": "2018-07-24",          # NEXT; splits the sample into before and after
         "window_end": "2018-10-16",
         "prefix": "next",                # data/labels/next_label_sample.csv and so on
