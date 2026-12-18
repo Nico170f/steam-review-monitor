@@ -1,7 +1,7 @@
 """First profile of the No Man's Sky review windows (one window per update, NEXT is the focus).
 
 Run from the project folder after collect_steam.py:
-  ../.venv/bin/python -I profile_nms.py
+  .venv/bin/python -I src/profile_nms.py
 Reads  data/nms_updates.csv, data/raw/nms_reviews_<update>.jsonl.gz
 Writes outputs/nms_profile.json
 """

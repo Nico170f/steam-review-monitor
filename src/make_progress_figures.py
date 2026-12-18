@@ -1,7 +1,7 @@
 """Progress figures: the weekly baseline next to the three biggest complaint topics around the key update.
 
 Run from the project folder after weekly_topics.py for both games:
-  .venv/bin/python make_progress_figures.py
+  .venv/bin/python src/make_progress_figures.py
 Reads  outputs/<game>_weekly_baseline.csv, outputs/<game>_weekly_topics.csv
 Writes outputs/fig_weekly_topics_hd2.png, outputs/fig_weekly_topics_nms_next.png (300 dpi)
 

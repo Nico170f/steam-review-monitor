@@ -3,8 +3,8 @@
     from alert_rule import alerts
     flagged = alerts(pd.read_csv("outputs/hd2_weekly_topics.csv"))
 
-    .venv/bin/python alert_rule.py              No Man's Sky, writes outputs/nms_alerts.csv
-    .venv/bin/python alert_rule.py --game hd2   Helldivers 2, writes outputs/hd2_alerts.csv
+    .venv/bin/python src/alert_rule.py              No Man's Sky, writes outputs/nms_alerts.csv
+    .venv/bin/python src/alert_rule.py --game hd2   Helldivers 2, writes outputs/hd2_alerts.csv
 
 Input: Nicolai's weekly series (outputs/<game>_weekly_topics.csv from weekly_topics.py), one row
 per window, week, topic and weighting. The rule runs separately for every window, topic and

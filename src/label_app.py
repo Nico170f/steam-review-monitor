@@ -1,7 +1,7 @@
 """Local page for hand labeling the 200 sample reviews, one review at a time.
 
-    .venv/bin/python label_app.py --game hd2 --labeler Casper
-    .venv/bin/python label_app.py --game hd2 --labeler Viktor --second   # the 40 double_label rows
+    .venv/bin/python src/label_app.py --game hd2 --labeler Casper
+    .venv/bin/python src/label_app.py --game hd2 --labeler Viktor --second   # the 40 double_label rows
 
 --game is hd2 (Helldivers 2) or nms (No Man's Sky, the default); see games.py.
 Then open http://127.0.0.1:8765. Every save writes straight to the CSV

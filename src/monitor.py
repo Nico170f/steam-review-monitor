@@ -1,7 +1,7 @@
 """Complaint monitor, version 2: a daily detector, a report for every Steam post, and alert cards.
 
-    .venv/bin/python monitor.py --game hd2   Helldivers 2
-    .venv/bin/python monitor.py              No Man's Sky (each update window on its own)
+    .venv/bin/python src/monitor.py --game hd2   Helldivers 2
+    .venv/bin/python src/monitor.py              No Man's Sky (each update window on its own)
 
 Why a second version. The Helldivers 2 backtest (backtest.py) found that the weekly rule in alert_rule.py
 reacted to 1 of 9 Helldivers 2 updates, and named the causes: a ratio test goes blind after one big

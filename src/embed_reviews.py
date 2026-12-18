@@ -1,7 +1,7 @@
 """Topic labels from multilingual sentence embeddings, for every review in every language.
 
-    .venv/bin/python embed_reviews.py              No Man's Sky
-    .venv/bin/python embed_reviews.py --game hd2   Helldivers 2
+    .venv/bin/python src/embed_reviews.py              No Man's Sky
+    .venv/bin/python src/embed_reviews.py --game hd2   Helldivers 2
 
 The keyword labels only cover English and Simplified Chinese. This step covers the rest:
 1. Embed every review with paraphrase-multilingual-MiniLM-L12-v2, which puts the same meaning in

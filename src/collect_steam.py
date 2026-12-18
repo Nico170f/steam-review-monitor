@@ -6,12 +6,12 @@ Commands
   reviews  every review created in a date window, written as gzipped JSON lines
 
 Examples
-  python collect_steam.py weekly  --appid 553850 --weeks 26 --out data/helldivers2_weekly.csv
-  python collect_steam.py news    --appid 553850 --out data/helldivers2_news.csv --contents data/raw/helldivers2_news.jsonl.gz
-  python collect_steam.py reviews --appid 553850 --days 90 --out data/raw/helldivers2_reviews.jsonl.gz
-  python collect_steam.py weekly  --appid 275850 --start 2016-08-08 --end 2026-11-23 --out data/nms_weekly.csv
-  python collect_steam.py news    --appid 275850 --all --out data/nms_news.csv
-  python collect_steam.py reviews --appid 275850 --start 2018-05-01 --end 2018-11-01 --out data/raw/nms_reviews_next.jsonl.gz
+  python src/collect_steam.py weekly  --appid 553850 --weeks 26 --out data/helldivers2_weekly.csv
+  python src/collect_steam.py news    --appid 553850 --out data/helldivers2_news.csv --contents data/raw/helldivers2_news.jsonl.gz
+  python src/collect_steam.py reviews --appid 553850 --days 90 --out data/raw/helldivers2_reviews.jsonl.gz
+  python src/collect_steam.py weekly  --appid 275850 --start 2016-08-08 --end 2026-11-23 --out data/nms_weekly.csv
+  python src/collect_steam.py news    --appid 275850 --all --out data/nms_news.csv
+  python src/collect_steam.py reviews --appid 275850 --start 2018-05-01 --end 2018-11-01 --out data/raw/nms_reviews_next.jsonl.gz
 
 --start and --end are UTC dates (YYYY-MM-DD); --end is exclusive. Without them, windows count back from now.
 

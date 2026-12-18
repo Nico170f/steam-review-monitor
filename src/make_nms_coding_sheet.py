@@ -1,6 +1,6 @@
 """Coding sheet for the No Man's Sky ground truth.
 
-    python3 make_nms_coding_sheet.py
+    python3 src/make_nms_coding_sheet.py
 
 Built from the Steam post text only (data/raw/nms_news.jsonl.gz); it reads no alert output.
 Writes data/labels/nms_patch_coding.md   one section per candidate post, with its cleaned text, to read

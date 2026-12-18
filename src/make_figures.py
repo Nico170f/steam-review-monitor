@@ -1,6 +1,6 @@
 """Figures for the proposal slides.
 
-Run from the project folder:  ../.venv/bin/python make_figures.py
+Run from the project folder:  .venv/bin/python src/make_figures.py
 Reads  data/helldivers2_weekly.csv  (from collect_steam.py weekly)
 Writes outputs/fig_weekly_reviews.png (300 dpi)
 """

@@ -1,6 +1,6 @@
 """Review page for checking the No Man's Sky ground truth.
 
-    python3 make_nms_check_tool.py
+    python3 src/make_nms_check_tool.py
     open data/labels/nms_check_tool.html
 
 Builds one self-contained HTML page from the post text (data/labels/nms_patch_coding.md), the draft
@@ -16,7 +16,7 @@ from pathlib import Path
 
 POSTS = Path("data/labels/nms_patch_coding.md")
 TRUTH = Path("data/nms_patch_topics.csv")
-TOPICS = Path("TOPICS_NMS.md")
+TOPICS = Path("docs/TOPICS_NMS.md")
 OUT = Path("data/labels/nms_check_tool.html")
 
 # The judgement calls in data/labels/nms_patch_check.md, by version.

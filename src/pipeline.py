@@ -1,14 +1,14 @@
 """Incremental collection + processing pipeline for the Steam review monitor.
 
 Built-in games:
-    python3 pipeline.py --game hd2
-    python3 pipeline.py --game nms
-    python3 pipeline.py --game all
+    python3 src/pipeline.py --game hd2
+    python3 src/pipeline.py --game nms
+    python3 src/pipeline.py --game all
 
 Custom games (by Steam App ID):
-    python3 pipeline.py --add-appid 1091500
-    python3 pipeline.py --add-appid 1091500 --name "Cyberpunk 2077" --days 90
-    python3 pipeline.py --game custom_1091500
+    python3 src/pipeline.py --add-appid 1091500
+    python3 src/pipeline.py --add-appid 1091500 --name "Cyberpunk 2077" --days 90
+    python3 src/pipeline.py --game custom_1091500
 
 The two case-study games ('hd2', 'nms') are frozen: their reviews are the snapshots the report,
 the backtest and monitor.py were run on, so this script never fetches them again. For them it only
@@ -41,7 +41,8 @@ import label_reviews
 import topics
 import weekly_topics
 
-ROOT = Path(__file__).resolve().parent
+SRC = Path(__file__).resolve().parent
+ROOT = SRC.parent
 CUSTOM_REGISTRY = ROOT / "data/custom_games.json"
 
 GAME_SPECS = {
@@ -420,10 +421,10 @@ def run_pipeline(
 
         if g in GAME_SPECS:
             py = sys.executable
-            run_step([py, "clean_reviews.py", "--game", g], log_cb=log_cb)
-            run_step([py, "label_reviews.py", "--game", g], log_cb=log_cb)
-            run_step([py, "weekly_topics.py", "--game", g], log_cb=log_cb)
-            run_step([py, "alert_rule.py", "--game", g], log_cb=log_cb)
+            run_step([py, str(SRC / "clean_reviews.py"), "--game", g], log_cb=log_cb)
+            run_step([py, str(SRC / "label_reviews.py"), "--game", g], log_cb=log_cb)
+            run_step([py, str(SRC / "weekly_topics.py"), "--game", g], log_cb=log_cb)
+            run_step([py, str(SRC / "alert_rule.py"), "--game", g], log_cb=log_cb)
         else:
             spec = load_custom_games()[g]
             process_custom_game(spec, log_cb=log_cb)

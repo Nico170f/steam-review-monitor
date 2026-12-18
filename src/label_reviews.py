@@ -1,7 +1,7 @@
 """Keyword topic labels for every review of one game.
 
-    .venv/bin/python label_reviews.py              No Man's Sky, the five update windows
-    .venv/bin/python label_reviews.py --game hd2   Helldivers 2, the 120-day window
+    .venv/bin/python src/label_reviews.py              No Man's Sky, the five update windows
+    .venv/bin/python src/label_reviews.py --game hd2   Helldivers 2, the 120-day window
 
 Reads  No Man's Sky: data/nms_updates.csv, data/raw/nms_reviews_<update>.jsonl.gz
        Helldivers 2: data/helldivers2_updates.csv, data/raw/helldivers2_reviews_120d.jsonl.gz

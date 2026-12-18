@@ -1,6 +1,6 @@
 """Score both frozen alert rules once on No Man's Sky.
 
-    .venv/bin/python score_nms.py
+    .venv/bin/python src/score_nms.py
 
 Rules, as committed in 9ed402d: the weekly rule (alert_rule.py, unweighted) and the daily monitor
 (monitor.py). Ground truth: data/nms_patch_topics.csv, fixed after two independent checks.

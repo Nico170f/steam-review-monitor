@@ -1,7 +1,7 @@
 """Cleaning step: clean review text and report data quality for one game.
 
-    .venv/bin/python clean_reviews.py              No Man's Sky, the five update windows
-    .venv/bin/python clean_reviews.py --game hd2   Helldivers 2, the 120-day window
+    .venv/bin/python src/clean_reviews.py              No Man's Sky, the five update windows
+    .venv/bin/python src/clean_reviews.py --game hd2   Helldivers 2, the 120-day window
 
 Reads  data/raw/nms_reviews_<update>.jsonl.gz or data/raw/helldivers2_reviews_120d.jsonl.gz
 Writes outputs/<game>_data_quality.json

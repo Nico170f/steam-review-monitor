@@ -1,7 +1,7 @@
 """Error analysis of the Helldivers 2 backtest: why each update was hit or missed, and why
 alerts fired in weeks with no update. Run backtest.py first.
 
-    .venv/bin/python error_analysis.py
+    .venv/bin/python src/error_analysis.py
 
 Reads  outputs/hd2_backtest.csv, hd2_backtest_alerts.csv, hd2_quiet_alerts.csv, hd2_backtest_weekly.csv
        outputs/hd2_backtest_created.json        the same backtest with reviews dated by creation
