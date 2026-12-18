@@ -8,6 +8,14 @@ dashboard for a game studio's community manager.
 - **Out-of-sample test: No Man's Sky** (Steam app 275850). About 45,800 reviews in five update
   windows from 2016 to 2021, 22 versions.
 
+## Documents
+
+- [Final presentation](docs/Business%20Intelligence%20Final.pptx)
+- [Progress presentation](docs/Business%20Intelligence%20Progress.pptx)
+- [Proposal](docs/Business%20Intelligence%20Proposal.pdf)
+- [Backtest and error analysis, Helldivers 2](BACKTEST_HD2.md)
+- [Out-of-sample test, No Man's Sky](BACKTEST_NMS.md)
+
 ## Quick start
 
 All data and outputs are in the repo, so you don't need to download or rebuild anything to look
@@ -34,14 +42,6 @@ tabs:
 | Weekly | review volume with the update time line, weekly topic trends, Steam announcements, and this week's alerts |
 | Reviews | the reviews behind a topic |
 | Validation | keyword precision and recall per topic against the hand labels, labeller agreement, and data caveats |
-
-## Documents
-
-- [Final presentation](docs/Business%20Intelligence%20Final.pptx)
-- [Progress presentation](docs/Business%20Intelligence%20Progress.pptx)
-- [Proposal](docs/Business%20Intelligence%20Proposal.pdf)
-- [Backtest and error analysis, Helldivers 2](BACKTEST_HD2.md)
-- [Out-of-sample test, No Man's Sky](BACKTEST_NMS.md)
 
 ## Folders and files
 
