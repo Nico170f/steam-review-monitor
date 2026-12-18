@@ -1,138 +1,216 @@
 # Steam review monitor
 
-BI team project, Business Intelligence, Fall 2026, Chung-Ang University.
-Team: David Djarahi (team leader), Nicolai Steen Hansen, Viktor Pyndt Tost, Casper Holm Bach.
+Weekly complaint topics from Steam reviews, with an alert rule that flags rising topics and a
+dashboard for a game studio's community manager.
 
-We build weekly complaint topics from Steam reviews. The goal is to help a game studio's community manager decide which player feedback goes to the developers first. The case is **No Man's Sky** (Steam app ID 275850), and the focus is the **NEXT** update from 24 Jul 2018. The Helldivers 2 data from the proposal is kept in `data/` as well.
+- **Main case: Helldivers 2** (Steam app 553850). 42,451 reviews in 30 languages, 19 Jul to
+  16 Nov 2026, nine versions (7.0.0 to 7.2.3).
+- **Out-of-sample test: No Man's Sky** (Steam app 275850). About 45,800 reviews in five update
+  windows from 2016 to 2021, 22 versions.
 
-## Data
+## Quick start
 
-| File | What it is |
-|---|---|
-| `data/nms_updates.csv` | The five updates we study, their dates and the review window pulled for each |
-| `data/nms_news.csv` | Every Steam announcement for No Man's Sky (156 posts, Aug 2016 onwards) |
-| `data/nms_weekly.csv` | Reviews and negative reviews per week since launch |
-| `data/raw/nms_reviews_<update>.jsonl.gz` | Every review written inside one update's window (foundation, atlas_rises, next, beyond, expeditions) |
-| `data/raw/*_meta.json` | Window, pull time, number of reviews and API pages for each raw file |
-| `data/helldivers2_*.csv`, `data/raw/helldivers2_reviews_120d.jsonl.gz` | Helldivers 2 data from the proposal (16 Nov 2026) |
-| `data/helldivers2_updates.csv` | The nine Helldivers 2 versions in the window, major or patch, for the backtest |
-| `data/labels/` | Hand-label samples and labels for both games, and the labeling guide |
-| `outputs/` | Profiles (`*_profile.json`), topic labels, data quality, weekly series and figures |
-
-Update windows (UTC dates; the end date is exclusive):
-
-| Update | Date | Window | Reviews |
-|---|---|---|---|
-| Foundation | 27 Nov 2016 | 4 weeks before to 8 weeks after | 7,091 |
-| Atlas Rises | 11 Aug 2017 | 4 weeks before to 8 weeks after | 5,207 |
-| NEXT (focus) | 24 Jul 2018 | 12 weeks before to 12 weeks after | 18,316 |
-| Beyond | 15 Aug 2019 | 4 weeks before to 8 weeks after | 7,758 |
-| Expeditions | 31 Mar 2021 | 4 weeks before to 8 weeks after | 7,401 |
-
-Pulled on 27 Nov 2026.
-
-The dates come from Steam's announcement posts. NEXT is the exception: the feed has no launch post. The daily review counts in `outputs/nms_profile.json` confirm 24 Jul 2018, with about 80 reviews a day before, 699 on 24 Jul and 1,838 on 25 Jul.
-
-Each raw file has one review per line as JSON, gzipped. Fields: review text, language, `voted_up`, created and updated timestamps, helpful and funny votes, comment count, purchase flags, and the author's playtime and number of reviews.
-
-Things to know about the data:
-
-- It comes from Steam's public `IUserReviewsService/GetAppReviews` and `ISteamNews/GetNewsForApp` APIs. Neither needs a key.
-- We drop each reviewer's Steam ID when we collect and never look up profiles.
-- Steam returns each review as it is today. A review edited later shows its new verdict, and deleted reviews are missing. `nms_profile.json` reports how many reviews were edited.
-- We include reviews that Steam marks as off-topic review activity. None of the No Man's Sky windows is marked, so the counts are the same with or without Steam's filter.
-- Steam's Web API Terms allow 100,000 calls a day. They ask for credit to Valve and a link to Steam, and the data must not be presented as endorsed by Valve.
-
-## How to run
-
-Python 3 with the packages in `requirements.txt`. `collect_steam.py` needs only the standard library.
+All data and outputs are in the repo, so you don't need to download or rebuild anything to look
+at the results.
 
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
+.venv/bin/python dashboard.py --open     # dashboard at http://127.0.0.1:8766
 ```
 
-Collect (about 2 to 4 seconds per API page, since the collector waits 1 second between requests):
+To rerun the whole analysis, see [How to run](#how-to-run).
+
+## Dashboard
+
+`dashboard.py` serves `dashboard_ui.html` on http://127.0.0.1:8766 (`--port` to change it,
+`--open` to open the browser). It needs only the standard library and pandas, and reads the files
+in `outputs/` and `data/`. It opens on Helldivers 2 and can switch to No Man's Sky. It has four
+tabs:
+
+| Tab | Shows |
+|---|---|
+| Triage | the most important complaint topics, which developer team each goes to, the shift before vs. after an update, and the languages |
+| Weekly | review volume with the update time line, weekly topic trends, Steam announcements, and this week's alerts |
+| Reviews | the reviews behind a topic |
+| Validation | keyword precision and recall per topic against the hand labels, labeller agreement, and data caveats |
+
+## Documents
+
+- [Final presentation](docs/Business%20Intelligence%20Final.pptx)
+- [Progress presentation](docs/Business%20Intelligence%20Progress.pptx)
+- [Proposal](docs/Business%20Intelligence%20Proposal.pdf)
+- [Backtest and error analysis, Helldivers 2](BACKTEST_HD2.md)
+- [Out-of-sample test, No Man's Sky](BACKTEST_NMS.md)
+
+## Folders and files
+
+| Path | Contents |
+|---|---|
+| `*.py` (top level) | the scripts. Each one says in its docstring what it reads and writes |
+| `data/raw/` | the reviews and full Steam post texts as gzipped JSON lines, plus `*_meta.json` per pull (window, pull time, pages) |
+| `data/` | weekly review counts, Steam news lists, update lists and the two ground-truth files (`helldivers2_patch_topics.csv`, `nms_patch_topics.csv`) |
+| `data/labels/` | hand-label samples, both labellers' files, adjudicated labels, the labelling guide, and the No Man's Sky ground-truth check |
+| `outputs/` | everything the scripts write: topic labels, weekly series, alerts, monitor output, evaluations, figures |
+| `TOPICS_HD2.md`, `TOPICS.md` | topic definitions for Helldivers 2 and No Man's Sky |
+| `BACKTEST_HD2.md` | backtest and error analysis on Helldivers 2 |
+| `NMS_TEST_PLAN.md`, `BACKTEST_NMS.md` | protocol and result of the No Man's Sky test |
+
+## Pipeline
+
+```mermaid
+flowchart LR
+  A[collect_steam.py<br>reviews, weekly counts, news] --> B[label_reviews.py<br>keyword topics]
+  A --> C[clean_reviews.py<br>data quality]
+  B --> D[weekly_topics.py<br>weekly series + baseline]
+  D --> E[alert_rule.py<br>weekly alerts]
+  B --> F[monitor.py<br>daily detector, alert cards]
+  E --> G[dashboard.py]
+  F --> G
+  B --> H[evaluate_labels.py<br>vs. hand labels]
+  E --> I[backtest.py, error_analysis.py<br>Helldivers 2]
+  E --> J[score_nms.py<br>No Man's Sky]
+  F --> J
+```
+
+| Step | Script | Writes |
+|---|---|---|
+| Collect | `collect_steam.py` | `data/raw/*_reviews_*.jsonl.gz`, `data/*_weekly.csv`, `data/*_news.csv` |
+| Find topics | `explore_topics.py` | `outputs/nmf_topics*.txt` (NMF groups we read to write the codebooks) |
+| Label topics | `label_reviews.py` (codebooks in `topics_hd2.py`, `topics.py`) | `outputs/<game>_topic_labels.csv.gz`, `<game>_topic_counts.csv` |
+| Other languages | `embed_reviews.py` (optional) | `outputs/<game>_embed_labels.csv.gz`, `<game>_embed_eval.json` |
+| Cleaning | `clean_reviews.py` | `outputs/<game>_data_quality.json` |
+| Weekly series | `weekly_topics.py` | `outputs/<game>_weekly_baseline.csv`, `<game>_weekly_topics.csv` |
+| Weekly alerts | `alert_rule.py` | `outputs/<game>_alerts.csv` |
+| Daily monitor | `monitor.py` | `outputs/<game>_monitor_episodes.csv`, `_updates.csv`, `_cards.md` |
+| Hand labels | `make_label_sample.py`, `label_app.py`, `evaluate_labels.py` | `data/labels/<prefix>_*.csv`, `outputs/<game>_label_eval*.json/csv` |
+| Backtest (Helldivers 2) | `backtest.py`, `error_analysis.py` | `outputs/hd2_backtest*`, `hd2_error_*` |
+| Test (No Man's Sky) | `make_nms_coding_sheet.py`, `make_nms_check_tool.py`, `check_nms_evidence.py`, `score_nms.py` | `data/labels/nms_patch_coding.*`, `nms_check_tool.html`, `outputs/nms_score.*` |
+| Figures | `make_progress_figures.py`, `make_figures.py` | `outputs/fig_*.png` |
+
+`<game>` is `hd2` or `nms`. `games.py` holds each game's files, split date and sampling quotas.
+
+## How to run
+
+Python 3 with `requirements.txt` (pandas, matplotlib, scikit-learn). `collect_steam.py` needs only
+the standard library. Every script that takes `--game` uses No Man's Sky when it is left out, so
+pass `--game hd2` for Helldivers 2.
+
+### 1. Collect (optional, the data is in the repo)
+
+The collector waits 1 second between requests, about 2 to 4 seconds per API page.
 
 ```bash
-python3 collect_steam.py news    --appid 275850 --all --out data/nms_news.csv
-python3 collect_steam.py weekly  --appid 275850 --start 2016-08-08 --end 2026-11-23 --out data/nms_weekly.csv
+# Helldivers 2
+python3 collect_steam.py reviews --appid 553850 --start 2026-07-19 --end 2026-11-16 --out data/raw/helldivers2_reviews_120d.jsonl.gz
+python3 collect_steam.py weekly  --appid 553850 --weeks 26 --out data/helldivers2_weekly.csv
+python3 collect_steam.py news    --appid 553850 --count 60 --out data/helldivers2_news.csv --contents data/raw/helldivers2_news.jsonl.gz
+
+# No Man's Sky (one reviews call per window in data/nms_updates.csv)
 python3 collect_steam.py reviews --appid 275850 --start 2018-05-01 --end 2018-10-16 --out data/raw/nms_reviews_next.jsonl.gz
+python3 collect_steam.py weekly  --appid 275850 --start 2016-08-08 --end 2026-11-23 --out data/nms_weekly.csv
+python3 collect_steam.py news    --appid 275850 --all --out data/nms_news.csv --contents data/raw/nms_news.jsonl.gz
 ```
 
-The windows for the other updates are in `data/nms_updates.csv`. Profile the windows:
+On a python.org install of Python on macOS, run `Install Certificates.command` first or set
+`SSL_CERT_FILE=/etc/ssl/cert.pem`, or the requests fail with a certificate error.
+
+### 2. Labels, series, alerts and monitor
 
 ```bash
-.venv/bin/python profile_nms.py
-```
-
-`profile_sample.py` and `make_figures.py` are the Helldivers 2 profile and chart from the proposal.
-
-### Hand labels
-
-We hand label 200 reviews per game. The three scripts take `--game hd2` (Helldivers 2) or `--game nms` (No Man's Sky, the default); `games.py` holds each game's files, split date and sampling quotas. How to label is in `data/labels/LABELING_GUIDE.md`; the topics are defined in `TOPICS_HD2.md` and `TOPICS.md`.
-
-Draw the sample (fixed seed, so it always gives the same reviews; it refuses once labeling has started):
-
-```bash
-.venv/bin/python make_label_sample.py --game hd2
-```
-
-It writes `data/labels/hd2_label_sample.csv` (`next_label_sample.csv` for No Man's Sky): 200 reviews in twelve strata (before/after the key update; English, Simplified Chinese or other; negative/positive), with a weight per row. Label them on a local page (standard library only) at http://127.0.0.1:8765:
-
-```bash
-.venv/bin/python label_app.py --game hd2 --labeler <your name>
-```
-
-Compare the hand labels with the keyword labels (works on a partly labeled file too):
-
-```bash
-.venv/bin/python evaluate_labels.py --game hd2
-```
-
-It writes precision and recall per topic to `outputs/<game>_label_eval_topics.csv`, the totals per language, complaint detection against the negative-review baseline and labeler agreement to `outputs/<game>_label_eval.json`, and every false positive and false negative to `outputs/<game>_label_errors.csv`. Agreement compares the two labelers' original files; rows they disagreed on are settled in `data/labels/<prefix>_labels_adjudicated.csv`, which precision and recall use instead of the first labels (see the labeling guide).
-
-### Cleaning, weekly series and baseline
-
-Run these after `label_reviews.py` for each game (`--game hd2` or `--game nms`):
-
-```bash
-.venv/bin/python clean_reviews.py --game hd2
-.venv/bin/python weekly_topics.py --game hd2
+for g in hd2 nms; do
+  .venv/bin/python label_reviews.py   --game $g
+  .venv/bin/python clean_reviews.py   --game $g
+  .venv/bin/python weekly_topics.py   --game $g
+  .venv/bin/python alert_rule.py      --game $g
+  .venv/bin/python monitor.py         --game $g
+  .venv/bin/python evaluate_labels.py --game $g
+done
 .venv/bin/python make_progress_figures.py
 ```
 
-`clean_reviews.py` writes `outputs/<game>_data_quality.json`: how many reviews are duplicates, empty, under 20 characters, carry Steam formatting tags, were edited more than a day later, have no playtime, were free or refunded, or are in a language without keyword patterns. It also counts how many keyword topics would change if the text were cleaned first (`clean_text()` strips the formatting tags and can be imported).
-
-`weekly_topics.py` writes two tables. `outputs/<game>_weekly_baseline.csv` has one row per week: reviews, the negative share (the baseline), labelled reviews, and the updates and Steam posts in that week. `outputs/<game>_weekly_topics.csv` has one row per week, topic and weighting (`none`, `votes`, `playtime`), with the complaint share, the share of negative reviews and the count behind them. Weeks are 7-day bins counted from the key update, so week 0 starts on the update day. The script's docstring defines both shares and the weights. Helpful votes are counted on the day of the pull, not in the week of the review, so vote weighting can see votes from the future; playtime at review does not have that problem.
-
-`make_progress_figures.py` draws the baseline above the three fastest-growing complaint topics for Helldivers 2 and for the No Man's Sky NEXT window (`outputs/fig_weekly_topics_*.png`).
-
-`data/helldivers2_updates.csv` lists the nine Helldivers 2 versions in the window (7.0.0 to 7.2.3) for the backtest. Steam tags only the six patches as patch notes; the three major updates (7.0.0, 7.1.0 and 7.2.0 with the anti-cheat change) are untagged, so the list marks each as `major` or `patch`.
-
-### Backtest
-
-`data/helldivers2_patch_topics.csv` records which topics each version changed, with a quote from the notes as evidence. It was coded before any alert was computed. `headline` topics are in the post's intro or highlights (or the same-day anti-cheat announcement), `listed` topics only in the body. The full text of each announcement comes from:
+The embedding labels for languages other than English and Chinese need the extra packages:
 
 ```bash
-python3 collect_steam.py news --appid 553850 --count 60 --out data/helldivers2_news.csv --contents data/raw/helldivers2_news.jsonl.gz
+.venv/bin/pip install -r requirements-embed.txt
+.venv/bin/python embed_reviews.py --game hd2
 ```
 
-(On a python.org install of Python on macOS, run `Install Certificates.command` first or set `SSL_CERT_FILE=/etc/ssl/cert.pem`, or the request fails with a certificate error.)
+### 3. Evaluate
 
 ```bash
-.venv/bin/python backtest.py                  # reviews dated by their last edit
-.venv/bin/python backtest.py --date created   # dated by when they were first posted
-.venv/bin/python backtest.py --series team    # stand-in rule on the team series from weekly_topics.py
-.venv/bin/python backtest.py --rule team      # the team pipeline: alert_rule.py on that series (main result)
+# Helldivers 2 backtest
+.venv/bin/python backtest.py --rule team      # main result: alert_rule.py on the team series
+.venv/bin/python backtest.py                  # stand-in rule, reviews dated by last edit
+.venv/bin/python backtest.py --date created   # stand-in rule, reviews dated by first post
+.venv/bin/python backtest.py --series team    # stand-in rule on the team series
+.venv/bin/python error_analysis.py            # after all four
+
+# No Man's Sky test
+python3 check_nms_evidence.py                 # every ground-truth quote is in its post
+.venv/bin/python score_nms.py
 ```
 
-It builds the weekly topic shares (unweighted, vote-weighted, and votes plus reviewer expertise for λ from 0 to 1), runs a stand-in alert rule and the negative-share baseline, and checks the top alert in each update's week against the coded topics. Outputs: `outputs/hd2_backtest_weekly.csv`, `hd2_backtest_alerts.csv`, `hd2_backtest.csv`, `hd2_quiet_alerts.csv` (alerts in weeks with no version, with that week's announcements) and `hd2_backtest.json`. The docstring in `backtest.py` gives the rule and the hit definitions.
+### Hand labelling
 
 ```bash
-.venv/bin/python error_analysis.py   # after backtest.py, both --date versions
+.venv/bin/python make_label_sample.py --game hd2                    # fixed seed, refuses once labelling has started
+.venv/bin/python label_app.py --game hd2 --labeler <name>            # http://127.0.0.1:8765
+.venv/bin/python label_app.py --game hd2 --labeler <name> --second   # the 40 double-labelled rows
 ```
 
-It writes the cause of each hit, miss and quiet-week alert to `outputs/hd2_error_cases.csv`, and the hypothesis checks, a post-hoc rule sensitivity check and the effect of review dating to `outputs/hd2_error_analysis.json`. `BACKTEST_HD2.md` is the write-up.
+How to label is in `data/labels/LABELING_GUIDE.md`.
+
+## Methodology
+
+- **Data.** Steam's public `IUserReviewsService/GetAppReviews` and `ISteamNews/GetNewsForApp`
+  APIs (no key). We drop each reviewer's Steam ID when we collect. Steam returns each review as it
+  is today, so edited reviews show their new text and verdict, and deleted reviews are missing.
+- **Topics.** We found candidate topics with NMF on TF-IDF of English negative reviews, read the
+  groups and the reviews behind them, and wrote a codebook of 14 topics per game. Each topic is a set of keyword patterns for English and Simplified Chinese
+  (about 76% of the Helldivers 2 reviews). A review can have several topics or none. An optional
+  multilingual sentence-embedding model (`paraphrase-multilingual-MiniLM-L12-v2` with one logistic
+  regression per topic) covers the other languages.
+- **Weekly series.** For each week, topic and weighting (none, helpful votes, playtime), the
+  complaint share of the labelled reviews. The **baseline** is the weekly share of negative reviews.
+- **Weekly alert rule** (`alert_rule.py`). A topic alerts when its share is at least 2 times its
+  mean over the previous four full weeks, at least 2 percentage points above it, and carried by at
+  least 10 negative reviews. Topics that grew faster than negative reviews overall rank first.
+- **Daily monitor** (`monitor.py`). A daily detector for rising and falling topics, a report for
+  every Steam post, and alert cards with example reviews. It was designed after the Helldivers 2
+  backtest, so its Helldivers 2 score is post hoc.
+- **Ground truth.** For each version, the topics its patch notes changed, with a quote as
+  evidence: *headline* if the post's intro or highlights name it, *listed* if only the body does.
+  Coded from the post text before any alert was scored, and checked by two people independently.
+
+## Evaluation
+
+Each method is compared with a simple baseline.
+
+**Topic labels vs. 200 hand labels per game** (`evaluate_labels.py`). Two labellers each coded
+40 of the 200 reviews; disagreements were adjudicated.
+
+| | Helldivers 2 | No Man's Sky |
+|---|---|---|
+| Complaint detection, keyword topics (precision / recall) | 0.92 / 0.84 | 0.93 / 0.74 |
+| Complaint detection, baseline: negative review (precision / recall) | 0.80 / 0.91 | 0.78 / 0.82 |
+| Topics, English and Chinese (precision / recall) | 0.68 / 0.77 | 0.71 / 0.65 |
+| Labeller agreement: complaint (kappa) | 1.00 | 0.95 |
+| Labeller agreement: exact same topics | 70% | 85% |
+
+**Alerts vs. patch notes.** A *strict hit* means the top alert in the week of a version names
+one of its headline topics; *lenient* means any topic it changed. Chance is the expected number of
+hits if the top alert were a random topic.
+
+| | Versions | Strict hits | Chance | Notes |
+|---|---|---|---|---|
+| Helldivers 2, weekly rule (`backtest.py --rule team`) | 9 | 1 (7.2.0, anti-cheat) | 1.14 | 1 more lenient hit; 0 alerts in weeks with no update |
+| No Man's Sky, weekly rule (`score_nms.py`) | 22 | 1 | 3.36 (p = 0.98) | |
+| No Man's Sky, daily monitor (`score_nms.py`) | 22 | 2 | 3.36 (p = 0.88) | |
+
+The negative-share baseline fires in the anti-cheat week too, but can't say which topic caused
+it. Weighting by votes or playtime gives the same hits and adds false alarms (5 and 2 quiet-week
+alerts against 0), so the rule runs unweighted. The full analysis, including why each version was
+hit or missed, is in `BACKTEST_HD2.md` and `BACKTEST_NMS.md`.
 
 Tested with Python 3.14.7, pandas 3.0.6 and matplotlib 3.11.2 on macOS.
